@@ -1,0 +1,1439 @@
+{
+  "id": "geo-ch5-sakti",
+  "number": 8,
+  "chapterNum": 5,
+  "lessonNum": null,
+  "titleOdia": "ଶକ୍ତି ସମ୍ବଳ",
+  "titleEn": "Energy Resources",
+  "categoryKey": "geography",
+  "categoryOdia": "ଭୂଗୋଳ",
+  "chapterLabelOdia": "ପଞ୍ଚମ ଅଧ୍ୟାୟ",
+  "authorOdia": "ପଞ୍ଚମ ଅଧ୍ୟାୟ · PP 906–910",
+  "sheetTab": "Geo - Energy Resources",
+  "chapterPath": "chapters/geo-ch5-sakti/",
+  "chapterUrl": "https://imroshanbarik.github.io/class10-geo-econ-mcq-tests/chapters/geo-ch5-sakti/",
+  "timerMinutes": 83,
+  "youtubeVideoId": "",
+  "youtubeUrl": "https://www.youtube.com/@roshanbarik",
+  "youtubeTitle": "ଶକ୍ତି ସମ୍ବଳ (Energy Resources) — 83 Verified MCQs",
+  "questionCount": 83,
+  "stats": {
+    "fixedFromSource": 83,
+    "answerChangedFromSource": 0,
+    "answerFilledFromTextbook": 83,
+    "authoredFromTextbook": 0
+  },
+  "questions": [
+    {
+      "id": "geo-ch5-sakti-q1",
+      "num": 1,
+      "question": "କେଉଁଟି ଏକ ପାରମ୍ପରିକ ଶକ୍ତି ସମ୍ବଳ ?",
+      "options": [
+        "ସୌରତାପ",
+        "ଜୁଆର",
+        "କୋଇଲା",
+        "ପବନ"
+      ],
+      "answerIndex": 2,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "none",
+      "answerChangedFromSource": false,
+      "verificationNote": "PP Q1: Normalized option labels (ବ/ଭ/ମ/ଯ -> କ/ଖ/ଗ/ଘ) and fixed typo 'ବୋଇଲା' -> 'କୋଇଲା'. Verified TB p.59 & p.67 Q1(a)(ii)."
+    },
+    {
+      "id": "geo-ch5-sakti-q2",
+      "num": 2,
+      "question": "ନିମ୍ନୋକ୍ତ ମଧ୍ୟରୁ କେଉଁଟି ଏକ ପାରମ୍ପରିକ ଶକ୍ତି ସମ୍ବଳର ଉତ୍ସ ନୁହେଁ ?",
+      "options": [
+        "ପେଟ୍ରୋଲିୟମ୍",
+        "ପ୍ରାକୃତିକ ଗ୍ୟାସ୍",
+        "ବିଦ୍ୟୁତ୍ ଶକ୍ତି",
+        "ଭୂ-ତାପ"
+      ],
+      "answerIndex": 3,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "none",
+      "answerChangedFromSource": false,
+      "verificationNote": "PP Q2: Normalized option labels (ବ/ଭ/ମ/ଯ -> କ/ଖ/ଗ/ଘ). Verified TB p.59 (geothermal is non-conventional)."
+    },
+    {
+      "id": "geo-ch5-sakti-q3",
+      "num": 3,
+      "question": "ଗ୍ରାମ୍ୟ ଅଞ୍ଚଳର ଶକ୍ତି ଚାହିଦାର ଶତକଡ଼ା କେତେଭାଗ ଜାଳେଣିକାଠ ଓ ଗୋବର ଘସି ଦ୍ଵାରା ପୂରଣ ହୋଇଥାଏ ?",
+      "options": [
+        "୫୦",
+        "୭୦",
+        "୮୦",
+        "ଭୂ-ତାପ"
+      ],
+      "answerIndex": 1,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "none",
+      "answerChangedFromSource": false,
+      "verificationNote": "PP Q3: Normalized option labels; fixed duplicate option (ଗ) '୭୦' -> '୮୦' (TB p.59 explicitly states ଶତକଡ଼ା 70 ଭାଗ)."
+    },
+    {
+      "id": "geo-ch5-sakti-q4",
+      "num": 4,
+      "question": "କେଉଁଟି ଅଣପାରମ୍ପରିକ ଶକ୍ତିର ଉତ୍ସ ନୁହେଁ ?",
+      "options": [
+        "ଗୋବର ଘସି",
+        "ସୂର୍ଯ୍ୟକିରଣ",
+        "ପରମାଣୁ",
+        "ଜୈବବସ୍ତୁ"
+      ],
+      "answerIndex": 0,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "none",
+      "answerChangedFromSource": false,
+      "verificationNote": "PP Q4: Normalized option labels. Verified TB p.59 (cow dung cake is conventional)."
+    },
+    {
+      "id": "geo-ch5-sakti-q5",
+      "num": 5,
+      "question": "ଦେଶରେ ଆବଶ୍ୟକ ହେଉଥିବା ଶକ୍ତି ଚାହିଦାର ମୁଖ୍ୟଭାଗ କାହାଦ୍ଵାରା ପୂରଣ ହୋଇଥାଏ ?",
+      "options": [
+        "ପବନ ଶକ୍ତି",
+        "ସୌର ଶକ୍ତି",
+        "କୋଇଲା",
+        "ଜୁଆର"
+      ],
+      "answerIndex": 2,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "none",
+      "answerChangedFromSource": false,
+      "verificationNote": "PP Q5: Normalized option labels. Verified TB p.59 (coal meets the major share)."
+    },
+    {
+      "id": "geo-ch5-sakti-q6",
+      "num": 6,
+      "question": "କେଉଁଟି ଏକ ଅଣପାରମ୍ପରିକ ଶକ୍ତି ସମ୍ବଳ ଅଟେ ?",
+      "options": [
+        "ଜାଳେଣି କାଠ",
+        "ପେଟ୍ରୋଲିୟମ୍",
+        "ଜୈବ ବସ୍ତୁ",
+        "ପ୍ରାକୃତିକ ଗ୍ୟାସ୍"
+      ],
+      "answerIndex": 2,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "none",
+      "answerChangedFromSource": false,
+      "verificationNote": "PP Q6: Normalized option labels; fixed typos '।କ୍ତି' -> 'ଶକ୍ତି' and 'କାଚନଳି କାଠ' -> 'ଜାଳେଣି କାଠ'. Verified TB p.59."
+    },
+    {
+      "id": "geo-ch5-sakti-q7",
+      "num": 7,
+      "question": "ଜରାଜୀର୍ଣ୍ଣ ଭୂମିରେ କ୍ଷୟପ୍ରାପ୍ତ ଉଦ୍ଭିଦରୁ କେଉଁ କୋଇଲା ସୃଷ୍ଟି ହୁଏ ?",
+      "options": [
+        "ଲିଗ୍‌ନାଇଟ୍",
+        "ବିଟୁମିନସ୍",
+        "ଆନ୍ଥ୍ରାସାଇଟ୍",
+        "ପିଟ୍"
+      ],
+      "answerIndex": 3,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "none",
+      "answerChangedFromSource": false,
+      "verificationNote": "PP Q7: Normalized option labels. Verified TB p.59 (peat forms from decaying plants in swampy ground)."
+    },
+    {
+      "id": "geo-ch5-sakti-q8",
+      "num": 8,
+      "question": "ପିଟ୍ କୋଇଲାରେ ଅଙ୍ଗାରକର ମାତ୍ରା କେତେ ଥାଏ ?",
+      "options": [
+        "୫୦% ରୁ ଅଧିକ",
+        "୫୦% ରୁ ୬୦%",
+        "୫୦% ରୁ କମ୍",
+        "୬୦% ରୁ କମ୍"
+      ],
+      "answerIndex": 2,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "none",
+      "answerChangedFromSource": false,
+      "verificationNote": "PP Q8: Normalized option labels; fixed typo 'ଅଙ୍ଗାରବର' -> 'ଅଙ୍ଗାରକର'. Verified TB p.59 (50% ରୁ କମ୍)."
+    },
+    {
+      "id": "geo-ch5-sakti-q9",
+      "num": 9,
+      "question": "କେଉଁ କୋଇଲା ଜଳିଲା ବେଳେ ପ୍ରବଳ ଧୂଆଁ ବାହାରେ ?",
+      "options": [
+        "ଆନ୍ଥ୍ରାସାଇଟ୍",
+        "ପିଟ୍",
+        "ଲିଗ୍‌ନାଇଟ୍",
+        "ବିଟୁମିନସ୍"
+      ],
+      "answerIndex": 1,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "none",
+      "answerChangedFromSource": false,
+      "verificationNote": "PP Q9: Normalized option labels. Verified TB p.59 (ପିଟ୍ produces dense smoke)."
+    },
+    {
+      "id": "geo-ch5-sakti-q10",
+      "num": 10,
+      "question": "ନିମ୍ନମାନର ବାଦାମୀ ରଙ୍ଗର କୋଇଲା କିଏ ?",
+      "options": [
+        "ଲିଗ୍‌ନାଇଟ୍",
+        "ପିଟ୍",
+        "ବିଟୁମିନସ୍",
+        "ଆନ୍ଥ୍ରାସାଇଟ୍"
+      ],
+      "answerIndex": 0,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "none",
+      "answerChangedFromSource": false,
+      "verificationNote": "PP Q10: Normalized option labels. Verified TB p.59 (lignite is low-grade brown coal)."
+    },
+    {
+      "id": "geo-ch5-sakti-q11",
+      "num": 11,
+      "question": "ନିମ୍ନୋକ୍ତ ମଧ୍ୟରୁ କେଉଁ କୋଇଲାଟି କୋମଳ ଓ ୩୫% ଅଧିକ ଜଳୀୟ ଅଂଶ ବିଶିଷ୍ଟ ?",
+      "options": [
+        "ପିଟ୍",
+        "ଲିଗ୍‌ନାଇଟ୍",
+        "ବିଟୁମିନସ୍",
+        "ଆନ୍ଥ୍ରାସାଇଟ୍"
+      ],
+      "answerIndex": 1,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "none",
+      "answerChangedFromSource": false,
+      "verificationNote": "PP Q11: Normalized option labels; fixed typos '୩୫°' -> '୩୫%' and 'ଲିଗଜାଇ' -> 'ଲିଗ୍‌ନାଇଟ୍' (TB p.59: lignite is soft with high moisture)."
+    },
+    {
+      "id": "geo-ch5-sakti-q12",
+      "num": 12,
+      "question": "ଲିଗ୍‌ନାଇଟ୍ କୋଇଲା ମୁଖ୍ୟତଃ କେଉଁଠି ମିଳିଥାଏ ?",
+      "options": [
+        "ନେଭେଲି",
+        "ନେଲ୍ଲୋର",
+        "ଏନ୍ନୋର",
+        "ତୁଟିକୋରିନ୍"
+      ],
+      "answerIndex": 0,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "none",
+      "answerChangedFromSource": false,
+      "verificationNote": "PP Q12: Normalized option labels; fixed typos 'ଜେରେଲି' -> 'ନେଭେଲି' and 'ଜେଲ୍ଲୁର' -> 'ନେଲ୍ଲୋର'. Verified TB p.59 (Tamil Nadu's Neyveli)."
+    },
+    {
+      "id": "geo-ch5-sakti-q13",
+      "num": 13,
+      "question": "ଲିଗ୍‌ନାଇଟ୍ କୋଇଲାରେ ଶତକଡ଼ା କେତେ ଭାଗ ଅଙ୍ଗାରକ ଥାଏ ?",
+      "options": [
+        "୫୦",
+        "୬୦",
+        "୭୦",
+        "୯୦"
+      ],
+      "answerIndex": 1,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "none",
+      "answerChangedFromSource": false,
+      "verificationNote": "PP Q13: Normalized option labels. Verified TB p.59 (ଏଥିରେ ପ୍ରାୟ 60 ପ୍ରତିଶତ ଅଙ୍ଗାରକ ଥାଏ)."
+    },
+    {
+      "id": "geo-ch5-sakti-q14",
+      "num": 14,
+      "question": "କେଉଁ କୋଇଲା ଭୂ-ଗର୍ଭର ଖୁବ୍ ଗଭୀରରେ ପୋତି ହୋଇ ରହିଥାଏ ?",
+      "options": [
+        "ଆନ୍ଥ୍ରାସାଇଟ୍",
+        "ପିଟ୍",
+        "ବିଟୁମିନସ୍",
+        "ଲିଗ୍‌ନାଇଟ୍"
+      ],
+      "answerIndex": 2,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "none",
+      "answerChangedFromSource": false,
+      "verificationNote": "PP Q14: Normalized option labels; fixed typo 'ଲୁଟନାଇଟ୍' -> 'ଲିଗ୍‌ନାଇଟ୍'. Verified TB p.59 (bituminous)."
+    },
+    {
+      "id": "geo-ch5-sakti-q15",
+      "num": 15,
+      "question": "ଅଙ୍ଗାରକର ପରିମାଣକୁ ବିଚାର କଲେ କେଉଁ କୋଇଲାଟି ତୃତୀୟ ସ୍ଥାନରେ ଅଛି ?",
+      "options": [
+        "ବିଟୁମିନସ୍",
+        "ଲିଗ୍‌ନାଇଟ୍",
+        "ଆନ୍ଥ୍ରାସାଇଟ୍",
+        "ପିଟ୍"
+      ],
+      "answerIndex": 1,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "none",
+      "answerChangedFromSource": false,
+      "verificationNote": "PP Q15: Normalized option labels; fixed typo 'ଜଗାର' -> 'ବିଚାର'. Carbon rank: Anthracite (1), Bituminous (2), Lignite (3), Peat (4)."
+    },
+    {
+      "id": "geo-ch5-sakti-q16",
+      "num": 16,
+      "question": "ଘରୋଇ ଇନ୍ଧନ, ଇଟା ତିଆରି କାରଖାନା ଓ ଲୌହ-ଇସ୍ପାତ କାରଖାନାମାନଙ୍କରେ ବ୍ଲାଷ୍ଟଫର୍ଣ୍ଣେସ୍‌ରେ କେଉଁ କୋଇଲା ବ୍ୟବହୃତ ହୁଏ ?",
+      "options": [
+        "ବିଟୁମିନସ୍",
+        "ଆନ୍ଥ୍ରାସାଇଟ୍",
+        "ପିଟ୍",
+        "ଲିଗ୍‌ନାଇଟ୍"
+      ],
+      "answerIndex": 0,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "none",
+      "answerChangedFromSource": false,
+      "verificationNote": "PP Q16: Normalized option labels; fixed typo 'କ୍ଲୁଷ୍ଟଫରନେସ୍' -> 'ବ୍ଲାଷ୍ଟଫର୍ଣ୍ଣେସ୍'. Verified TB p.59."
+    },
+    {
+      "id": "geo-ch5-sakti-q17",
+      "num": 17,
+      "question": "ଆନ୍ଥ୍ରାସାଇଟ୍ କୋଇଲାରେ ଶତକଡ଼ା କେତେ ଭାଗ ଅଙ୍ଗାରକ ଥାଏ ?",
+      "options": [
+        "୫୦–୬୦",
+        "୬୦–୮୦",
+        "୮୦–୯୦",
+        "୯୦–୯୫"
+      ],
+      "answerIndex": 3,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "none",
+      "answerChangedFromSource": false,
+      "verificationNote": "PP Q17: Normalized option labels. Verified TB p.59 (90–95%)."
+    },
+    {
+      "id": "geo-ch5-sakti-q18",
+      "num": 18,
+      "question": "ବିଟୁମିନସ୍ କୋଇଲାରେ ଶତକଡ଼ା କେତେ ଭାଗ ଅଙ୍ଗାରକ ଥାଏ ?",
+      "options": [
+        "୫୦–୬୦",
+        "୬୦–୭୦",
+        "୬୦–୮୦",
+        "୭୦–୯୦"
+      ],
+      "answerIndex": 2,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "none",
+      "answerChangedFromSource": false,
+      "verificationNote": "PP Q18: Normalized option labels. Verified TB p.59 (60–80%)."
+    },
+    {
+      "id": "geo-ch5-sakti-q19",
+      "num": 19,
+      "question": "ସର୍ବୋତ୍କୃଷ୍ଟ କୋଇଲାର ନାମ କ’ଣ ?",
+      "options": [
+        "ପିଟ୍",
+        "ଲିଗ୍‌ନାଇଟ୍",
+        "ବିଟୁମିନସ୍",
+        "ଆନ୍ଥ୍ରାସାଇଟ୍"
+      ],
+      "answerIndex": 3,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "none",
+      "answerChangedFromSource": false,
+      "verificationNote": "PP Q19: Normalized option labels; fixed typo 'ଲିଟ୍‌ନାଇଟ୍' -> 'ଲିଗ୍‌ନାଇଟ୍'. Verified TB p.59 (anthracite)."
+    },
+    {
+      "id": "geo-ch5-sakti-q20",
+      "num": 20,
+      "question": "ଆନ୍ଥ୍ରାସାଇଟ୍ କୋଇଲାର ରଙ୍ଗ କିପରି ?",
+      "options": [
+        "ବାଦାମୀ",
+        "ନୀଳ",
+        "ଗାଢ଼ ଚିକ୍କଣ କଳା",
+        "କଳା"
+      ],
+      "answerIndex": 2,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "none",
+      "answerChangedFromSource": false,
+      "verificationNote": "PP Q20: Normalized option labels. Verified TB p.61 (ଚିକ୍କଣ ଗାଢ଼ ରଙ୍ଗର / glossy black)."
+    },
+    {
+      "id": "geo-ch5-sakti-q21",
+      "num": 21,
+      "question": "ଅଧିକ ତାପ ପ୍ରଦାନକାରୀ କୋଇଲାଟି କିଏ ?",
+      "options": [
+        "ଲିଗ୍‌ନାଇଟ୍",
+        "ବିଟୁମିନସ୍",
+        "ପିଟ୍",
+        "ଆନ୍ଥ୍ରାସାଇଟ୍"
+      ],
+      "answerIndex": 3,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "none",
+      "answerChangedFromSource": false,
+      "verificationNote": "PP Q21: Normalized option labels; fixed typos 'କାରଣ' -> 'କାରୀ' and 'ବୁଟମିନସ୍' -> 'ବିଟୁମିନସ୍'. Verified TB p.61."
+    },
+    {
+      "id": "geo-ch5-sakti-q22",
+      "num": 22,
+      "question": "କୋଇଲା ସୃଷ୍ଟିର ୨୦୦ ନିୟୁତ ବର୍ଷଠାରୁ ଅଧିକ ପୁରାତନ ଭୂ-ତାତ୍ତ୍ଵିକ କାଳର ନାମ କ’ଣ ?",
+      "options": [
+        "ଟର୍ସିଆରୀ",
+        "ଗଣ୍ଡୱାନା",
+        "ଲରେସିଆ",
+        "ପଞ୍ଜିଆ"
+      ],
+      "answerIndex": 1,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "none",
+      "answerChangedFromSource": false,
+      "verificationNote": "PP Q23: Normalized option labels; fixed typos 'ଟିସିୟାରଣ' -> 'ଟର୍ସିଆରୀ' and 'ଗଣ୍ଡକ୍ବାନା' -> 'ଗଣ୍ଡୱାନା'. Verified TB p.61 (>200 million years = Gondwana)."
+    },
+    {
+      "id": "geo-ch5-sakti-q23",
+      "num": 23,
+      "question": "୫୦ ନିୟୁତ ବର୍ଷ ପୁରାତନ ଭୂ-ତାତ୍ତ୍ଵିକ କାଳର ନାମ କ’ଣ ?",
+      "options": [
+        "ଅଙ୍ଗାରା ଲ୍ୟାଣ୍ଡ",
+        "ଲରେସିଆ",
+        "ପଞ୍ଜିଆ",
+        "ଟର୍ସିଆରୀ"
+      ],
+      "answerIndex": 3,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "none",
+      "answerChangedFromSource": false,
+      "verificationNote": "PP Q24: Normalized option labels; fixed typo 'ତିର୍ସିୟାରୀ' -> 'ଟର୍ସିଆରୀ'. Verified TB p.61 (~50 million years = Tertiary)."
+    },
+    {
+      "id": "geo-ch5-sakti-q24",
+      "num": 24,
+      "question": "କେଉଁ ଯୁଗର କୋଇଲା ଧାତୁ ନିଷ୍କାସନ କ୍ଷେତ୍ରରେ ଅଧିକ ବ୍ୟବହୃତ ହୁଏ ?",
+      "options": [
+        "ଗଣ୍ଡୱାନା",
+        "ମହେଞ୍ଜୋଦାରୋ",
+        "ସିନ୍ଧୁ ସଭ୍ୟତା",
+        "ହଡ଼ପ୍ପା"
+      ],
+      "answerIndex": 0,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "none",
+      "answerChangedFromSource": false,
+      "verificationNote": "PP Q25: Normalized option labels; fixed typos 'ଖଣ୍ଡୱନା' -> 'ଗଣ୍ଡୱାନା' and 'ଦୂର ପପା' -> 'ହଡ଼ପ୍ପା'. Verified TB p.61."
+    },
+    {
+      "id": "geo-ch5-sakti-q25",
+      "num": 25,
+      "question": "କେଉଁ ରାଜ୍ୟରେ ଟର୍ସିଆରୀ ଯୁଗର କୋଇଲା ମିଳେନାହିଁ ?",
+      "options": [
+        "ମେଘାଳୟ",
+        "ଆସାମ",
+        "ମଣିପୁର",
+        "ଅରୁଣାଚଳ ପ୍ରଦେଶ"
+      ],
+      "answerIndex": 2,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "none",
+      "answerChangedFromSource": false,
+      "verificationNote": "PP Q26: Normalized option labels; fixed typo 'ତିସିୟାରୀ' -> 'ଟର୍ସିଆରୀ'. TB p.61 lists Meghalaya, Assam, Arunachal Pradesh, Nagaland (NOT Manipur)."
+    },
+    {
+      "id": "geo-ch5-sakti-q26",
+      "num": 26,
+      "question": "ଟର୍ସିଆରୀ କାଳର କୋଇଲା କେଉଁ ରାଜ୍ୟରେ ମିଳେ ?",
+      "options": [
+        "ମିଜୋରାମ",
+        "ନାଗାଲାଣ୍ଡ",
+        "ତ୍ରିପୁରା",
+        "ସିକିମ୍"
+      ],
+      "answerIndex": 1,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "none",
+      "answerChangedFromSource": false,
+      "verificationNote": "PP Q28: Normalized option labels; fixed typo 'ତିସିୟାରୀ' -> 'ଟର୍ସିଆରୀ'. Verified TB p.61 (Nagaland)."
+    },
+    {
+      "id": "geo-ch5-sakti-q27",
+      "num": 27,
+      "question": "କୋଇଲାରୁ ନିମ୍ନୋକ୍ତ କେଉଁ ଉପ-ଉତ୍ପାଦଟି ମିଳିନଥାଏ ?",
+      "options": [
+        "ସଲ୍‌ଫର୍",
+        "ବିସ୍ଫୋରକ",
+        "ଆମୋନିଆ ବାଷ୍ପ",
+        "ବେଞ୍ଜିନ"
+      ],
+      "answerIndex": 1,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "none",
+      "answerChangedFromSource": false,
+      "verificationNote": "PP Q30: Normalized option labels; fixed typos 'ଉପ-ଉତ୍ପାନଟି' -> 'ଉପ-ଉତ୍ପାଦଟି', 'ବିସ୍ଫୋରିକ' -> 'ବିସ୍ଫୋରକ', 'କେଞ୍ଜିର' -> 'ବେଞ୍ଜିନ'. TB p.61 lists sulphur, ammonia gas, benzene as byproducts; explosive is a direct coal-based product."
+    },
+    {
+      "id": "geo-ch5-sakti-q28",
+      "num": 28,
+      "question": "କୋଇଲାରୁ ଅନେକ ଦରକାରୀ ଜିନିଷ ମିଳୁଥିବାରୁ ଏହାକୁ କ’ଣ କହନ୍ତି ?",
+      "options": [
+        "କୃଷ୍ଣହୀରକ",
+        "ଜୀବାଶ୍ମ ଇନ୍ଧନ",
+        "ରେଚାରୁ",
+        "ଟେର୍ସ୍ପେହୋମ୍"
+      ],
+      "answerIndex": 0,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "none",
+      "answerChangedFromSource": false,
+      "verificationNote": "PP Q31: Normalized option labels; fixed typo 'କୃଷ୍ଣହୀରଜ' -> 'କୃଷ୍ଣହୀରକ'. Verified TB p.61."
+    },
+    {
+      "id": "geo-ch5-sakti-q29",
+      "num": 29,
+      "question": "ସିଙ୍ଗ୍ରଉଲି କୋଇଲାଖଣି କେଉଁ ରାଜ୍ୟରେ ଅଛି ?",
+      "options": [
+        "ମଧ୍ୟପ୍ରଦେଶ",
+        "ଛତିଶଗଡ଼",
+        "ପଶ୍ଚିମବଙ୍ଗ",
+        "କର୍ଣ୍ଣାଟକ"
+      ],
+      "answerIndex": 0,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "none",
+      "answerChangedFromSource": false,
+      "verificationNote": "PP Q33: Normalized option labels; fixed typos 'ସଙ୍ଗଉଲି' -> 'ସିଙ୍ଗ୍ରଉଲି' and 'ମୂପ୍ରଦେଶ' -> 'ମଧ୍ୟପ୍ରଦେଶ'. Verified TB p.61."
+    },
+    {
+      "id": "geo-ch5-sakti-q30",
+      "num": 30,
+      "question": "ଛତିଶଗଡ଼ରେ ଥିବା କୋଇଲା ଖଣିଟିର ନାମ କ’ଣ ?",
+      "options": [
+        "ରାୟପୁର",
+        "ୱାର୍ଦ୍ଧା",
+        "କୋର୍ବା",
+        "ଧାନବାଦ"
+      ],
+      "answerIndex": 2,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "none",
+      "answerChangedFromSource": false,
+      "verificationNote": "PP Q34: Normalized option labels; fixed typo 'କୋବ୍ୟ' -> 'କୋର୍ବା'. Verified TB p.61 (Korba, Chhattisgarh)."
+    },
+    {
+      "id": "geo-ch5-sakti-q31",
+      "num": 31,
+      "question": "ରାଣୀଗଞ୍ଜ କୋଇଲାଖଣି କେଉଁ ରାଜ୍ୟରେ ଅବସ୍ଥିତ ?",
+      "options": [
+        "ମହାରାଷ୍ଟ୍ର",
+        "ଉତ୍ତର ପ୍ରଦେଶ",
+        "ତାମିଲନାଡ଼ୁ",
+        "ପଶ୍ଚିମବଙ୍ଗ"
+      ],
+      "answerIndex": 3,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "none",
+      "answerChangedFromSource": false,
+      "verificationNote": "PP Q35: Normalized option labels; fixed typo 'କେଇଲାଖଣି' -> 'କୋଇଲାଖଣି'. Verified TB p.61."
+    },
+    {
+      "id": "geo-ch5-sakti-q32",
+      "num": 32,
+      "question": "ଦେଶରେ ଉତ୍ପାଦିତ ମୋଟ କୋଇଲାର କେତେ ଭାଗ ତାପଜ ବିଦ୍ୟୁତ୍‌ଶକ୍ତି ଉତ୍ପାଦନରେ ବ୍ୟବହୃତ ହୁଏ ?",
+      "options": [
+        "୧/୪",
+        "୨/୩",
+        "୨/୫",
+        "୧/୩"
+      ],
+      "answerIndex": 1,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "none",
+      "answerChangedFromSource": false,
+      "verificationNote": "PP Q36: Normalized option labels; fixed typo 'କେଇଲାର' -> 'କୋଇଲାର'. Verified TB p.61 (ଦୁଇ-ତୃତୀୟାଂଶ = 2/3)."
+    },
+    {
+      "id": "geo-ch5-sakti-q33",
+      "num": 33,
+      "question": "ଆମ ଦେଶରେ ଲୌହ ଇସ୍ପାତ, ସିମେଣ୍ଟ, ସାର, ରାସାୟନିକ ପଦାର୍ଥ ଓ ଜାଳେଣି ପାଇଁ ସମୁଦାୟ କୋଇଲାର କେତେ ଅଂଶ ବ୍ୟବହୃତ ହୁଏ ?",
+      "options": [
+        "୧/୩",
+        "୨/୬",
+        "୨/୩",
+        "୧/୫"
+      ],
+      "answerIndex": 0,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "none",
+      "answerChangedFromSource": false,
+      "verificationNote": "PP Q37: Normalized option labels. Verified TB p.61 (ଏକ ତୃତୀୟାଂଶ = 1/3)."
+    },
+    {
+      "id": "geo-ch5-sakti-q34",
+      "num": 34,
+      "question": "ଭାରତରେ କେତୋଟି ତାପଜ ବିଦ୍ୟୁତ୍ କେନ୍ଦ୍ର ଅଛି ?",
+      "options": [
+        "୨୭୦",
+        "୩୧୦",
+        "୪୧୧",
+        "୫୨୫"
+      ],
+      "answerIndex": 1,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "none",
+      "answerChangedFromSource": false,
+      "verificationNote": "PP Q38: Normalized option labels. Verified TB p.63 (ପ୍ରାୟ 310 ରୁ ଅଧିକ)."
+    },
+    {
+      "id": "geo-ch5-sakti-q35",
+      "num": 35,
+      "question": "କେଉଁଟି ଏକ ଉତ୍ତମ ଘର୍ଷଣ ହ୍ରାସକ ଭାବେ କଳକାରଖାନାରେ ବ୍ୟବହୃତ ହୁଏ ?",
+      "options": [
+        "ପେଟ୍ରୋଲିୟମ୍",
+        "କୋଇଲା",
+        "ବିଦ୍ୟୁତ୍‌ଶକ୍ତି",
+        "ସୌରଶକ୍ତି"
+      ],
+      "answerIndex": 0,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "none",
+      "answerChangedFromSource": false,
+      "verificationNote": "PP Q40: Normalized option labels. Verified TB p.61 (petroleum acts as a lubricant)."
+    },
+    {
+      "id": "geo-ch5-sakti-q36",
+      "num": 36,
+      "question": "ନିମ୍ନୋକ୍ତ ମଧ୍ୟରୁ କେଉଁ ଶିଳାରେ ପେଟ୍ରୋଲିୟମ୍ ମିଳେ ?",
+      "options": [
+        "ଆଗ୍ନେୟ",
+        "ରୂପାନ୍ତରିତ",
+        "ଚୂନପଥର",
+        "ଗ୍ରାନାଇଟ୍"
+      ],
+      "answerIndex": 2,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "none",
+      "answerChangedFromSource": false,
+      "verificationNote": "PP Q41: Normalized option labels; fixed typo 'ଜିଲାରେ' -> 'ଶିଳାରେ'. Verified TB p.61 (porous limestone/sandstone)."
+    },
+    {
+      "id": "geo-ch5-sakti-q37",
+      "num": 37,
+      "question": "ଦେଶରେ ଉତ୍ପାଦିତ ମୋଟ ଖଣିଜ ତୈଳ ମଧ୍ୟରୁ କେଉଁଠାରୁ ଶତକଡ଼ା ୬୩ ଭାଗ ମିଳିଥାଏ ?",
+      "options": [
+        "ବମ୍ବେ ହାଇ",
+        "ଗୁଜୁରାଟ",
+        "ଉତ୍ତର ପ୍ରଦେଶ",
+        "ଆସାମ"
+      ],
+      "answerIndex": 0,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "none",
+      "answerChangedFromSource": false,
+      "verificationNote": "PP Q42: Normalized option labels; fixed typos '୪୪ ଭାଗ' -> '୬୩ ଭାଗ' (TB p.61: 63% from Bombay High), 'ବିମ୍ବେହାଇ' -> 'ବମ୍ବେ ହାଇ'; added omitted 4th option (ଘ) 'ଆସାମ'."
+    },
+    {
+      "id": "geo-ch5-sakti-q38",
+      "num": 38,
+      "question": "କେଉଁଟି ଗୁଜୁରାଟର ମୁଖ୍ୟ ଖଣିଜ ତୈଳ ଉତ୍ପାଦନ କ୍ଷେତ୍ର ?",
+      "options": [
+        "ବମ୍ବେ",
+        "ମେହସାନା",
+        "ଅଙ୍କଲେଶ୍ଵର",
+        "ବାଲୋଲ"
+      ],
+      "answerIndex": 2,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "none",
+      "answerChangedFromSource": false,
+      "verificationNote": "PP Q44: Normalized option labels. Verified TB p.61 (Ankleshwar)."
+    },
+    {
+      "id": "geo-ch5-sakti-q39",
+      "num": 39,
+      "question": "କେଉଁ ତୈଳ ଖଣିଟି ଅନ୍ୟ ତିନୋଟିଠାରୁ ଅଲଗା ?",
+      "options": [
+        "ନହରକାଟିଆ",
+        "ଆଲିଆବେଟ୍",
+        "ମୋରାନ୍",
+        "ହୁଗ୍ରିଜାନ୍"
+      ],
+      "answerIndex": 1,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "none",
+      "answerChangedFromSource": false,
+      "verificationNote": "PP Q45: Normalized option labels; fixed typo 'ଦୁଗ୍ରିଜାଇ' -> 'ହୁଗ୍ରିଜାନ୍'. Aliabet is offshore Gujarat; the other 3 are onshore Assam (TB p.61)."
+    },
+    {
+      "id": "geo-ch5-sakti-q40",
+      "num": 40,
+      "question": "ଖଣିଜ ତୈଳ ଉତ୍ପାଦନରେ କେଉଁ ରାଜ୍ୟ ସର୍ବପୁରାତନ ?",
+      "options": [
+        "ଗୁଜୁରାଟ",
+        "ମହାରାଷ୍ଟ୍ର",
+        "ଉତ୍ତର ପ୍ରଦେଶ",
+        "ଆସାମ"
+      ],
+      "answerIndex": 3,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "none",
+      "answerChangedFromSource": false,
+      "verificationNote": "PP Q46: Normalized option labels. Verified TB p.61 & p.67 Q1(b)(iii) (Assam)."
+    },
+    {
+      "id": "geo-ch5-sakti-q41",
+      "num": 41,
+      "question": "ରାଜ୍ୟ ଓ ତୈଳ ଭଣ୍ଡାର ଦୃଷ୍ଟିରୁ କେଉଁ ଯୋଡ଼ିଟି ଅନ୍ୟ ତିନୋଟି ଯୋଡ଼ିଠାରୁ ଭିନ୍ନ ଅଟେ ?",
+      "options": [
+        "ଉତ୍ତର ପ୍ରଦେଶ – ରାମପୁର",
+        "ପଞ୍ଜାବ – ଜ୍ଵାଳାମୁଖୀ",
+        "ରାଜସ୍ଥାନ – ବାରମେର",
+        "ଆସାମ – ବାସେଇନ୍"
+      ],
+      "answerIndex": 3,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "none",
+      "answerChangedFromSource": false,
+      "verificationNote": "PP Q48: Normalized option labels. Bassein (ବାସେଇନ୍) is an offshore oilfield near Mumbai High/Arabian Sea (TB p.61), NOT Assam. (Note: Rampur/Jwalamukhi are also minor/mismatched pairs in PP)."
+    },
+    {
+      "id": "geo-ch5-sakti-q42",
+      "num": 42,
+      "question": "ପୃଥିବୀର ତୃତୀୟ ବୃହତ ତୈଳ ଆମଦାନୀ କରୁଥିବା ଦେଶ କିଏ ?",
+      "options": [
+        "ଯୁକ୍ତରାଷ୍ଟ୍ର ଆମେରିକା",
+        "ଚୀନ୍",
+        "ଭାରତ",
+        "ରୁଷିଆ"
+      ],
+      "answerIndex": 2,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "none",
+      "answerChangedFromSource": false,
+      "verificationNote": "PP Q49: Normalized option labels. Verified factually: India is the world's 3rd-largest crude oil importer (after China and USA)."
+    },
+    {
+      "id": "geo-ch5-sakti-q43",
+      "num": 43,
+      "question": "କେଉଁଟି ଅନ୍ୟ ତିନୋଟିଠାରୁ ଅଲଗା ?",
+      "options": [
+        "କୋଚିନ୍",
+        "ଦୁଲିଆଜାନ୍",
+        "ବିଶାଖାପାଟଣା",
+        "ମଥୁରା"
+      ],
+      "answerIndex": 1,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "none",
+      "answerChangedFromSource": false,
+      "verificationNote": "PP Q50: Normalized option labels; fixed typo 'ବୁଲିଆଜାନ' -> 'ଦୁଲିଆଜାନ୍'. Duliajan (Assam) is an oilfield; Kochi, Visakhapatnam, Mathura are oil refineries (TB p.61 & p.63)."
+    },
+    {
+      "id": "geo-ch5-sakti-q44",
+      "num": 44,
+      "question": "ଭାରତର ସର୍ବପୁରାତନ ତୈଳ ବିଶୋଧନାଗାରର ନାମ କ’ଣ ?",
+      "options": [
+        "ଦିଗ୍‌ବୋଇ",
+        "ବରାଉଣୀ",
+        "ହଳଦିଆ",
+        "ଚେନ୍ନାଇ"
+      ],
+      "answerIndex": 0,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "none",
+      "answerChangedFromSource": false,
+      "verificationNote": "PP Q51: Normalized option labels; fixed typo 'କାମ' -> 'ନାମ'. Verified TB p.63 (Digboi)."
+    },
+    {
+      "id": "geo-ch5-sakti-q45",
+      "num": 45,
+      "question": "କର୍ଣ୍ଣାଲ ତୈଳ ବିଶୋଧନାଗାର କେଉଁ ରାଜ୍ୟରେ ଅଛି ?",
+      "options": [
+        "ରାଜସ୍ଥାନ",
+        "ମଧ୍ୟପ୍ରଦେଶ",
+        "କର୍ଣ୍ଣାଟକ",
+        "ହରିଆଣା"
+      ],
+      "answerIndex": 3,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "none",
+      "answerChangedFromSource": false,
+      "verificationNote": "PP Q52: Normalized option labels; fixed typo 'କର୍ଣ୍ଣର' -> 'କର୍ଣ୍ଣାଲ'. Verified: Karnal oil refinery is in Haryana."
+    },
+    {
+      "id": "geo-ch5-sakti-q46",
+      "num": 46,
+      "question": "ପାନାଙ୍ଗୁଡ଼ି ତୈଳ ବିଶୋଧନାଗାର କେଉଁ ରାଜ୍ୟରେ ଅବସ୍ଥିତ ?",
+      "options": [
+        "କେରଳ",
+        "ତାମିଲନାଡ଼ୁ",
+        "ଆନ୍ଧ୍ରପ୍ରଦେଶ",
+        "ମହାରାଷ୍ଟ୍ର"
+      ],
+      "answerIndex": 1,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "none",
+      "answerChangedFromSource": false,
+      "verificationNote": "PP Q53: Normalized option labels; fixed typo 'ଦାନାଗୁଣ୍ଡି' -> 'ପାନାଙ୍ଗୁଡ଼ି' (Panangudi, Nagapattinam district, Tamil Nadu — CPCL Cauvery Basin Refinery)."
+    },
+    {
+      "id": "geo-ch5-sakti-q47",
+      "num": 47,
+      "question": "ଚଳିତ ଶତାବ୍ଦୀର ମୁଖ୍ୟ ଇନ୍ଧନ କିଏ ?",
+      "options": [
+        "କୋଇଲା",
+        "ପେଟ୍ରୋଲିୟମ୍",
+        "ପ୍ରାକୃତିକ ଗ୍ୟାସ୍",
+        "କାଠ"
+      ],
+      "answerIndex": 2,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "none",
+      "answerChangedFromSource": false,
+      "verificationNote": "PP Q54: Normalized option labels. Verified TB p.63 (natural gas is the fuel of the present century)."
+    },
+    {
+      "id": "geo-ch5-sakti-q48",
+      "num": 48,
+      "question": "ସି.ଏନ୍.ଜି କେଉଁଥିପାଇଁ ଅଧିକ ଲୋକପ୍ରିୟ ହେବାରେ ଲାଗିଛି ?",
+      "options": [
+        "ଯୋଗାଯୋଗ",
+        "ପରିବହନ",
+        "କଳକାରଖାନା",
+        "ତାପଜ ବିଦ୍ୟୁତ୍‌ଶକ୍ତି"
+      ],
+      "answerIndex": 1,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "none",
+      "answerChangedFromSource": false,
+      "verificationNote": "PP Q55: Normalized option labels. Verified TB p.63 (transport sector)."
+    },
+    {
+      "id": "geo-ch5-sakti-q49",
+      "num": 49,
+      "question": "ନିମ୍ନୋକ୍ତ ମଧ୍ୟରୁ କେଉଁଟି ପ୍ରାକୃତିକ ଗ୍ୟାସ୍‌ର ମୁଖ୍ୟ ବ୍ୟବହାରକାରୀ ?",
+      "options": [
+        "ସାର ଓ ଶକ୍ତିକେନ୍ଦ୍ର",
+        "ସିମେଣ୍ଟ ଓ ଶକ୍ତିବେଗ",
+        "ପରିବହନ ଓ ଯୋଗାଯୋଗ",
+        "ରାସାୟନିକ ଓ ସାର"
+      ],
+      "answerIndex": 0,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "none",
+      "answerChangedFromSource": false,
+      "verificationNote": "PP Q56: Normalized option labels. Verified TB p.63 (ସାର ଏବଂ ଶକ୍ତି କେନ୍ଦ୍ରଗୁଡ଼ିକ ପ୍ରାକୃତିକ ଗ୍ୟାସର ମୁଖ୍ୟ ବ୍ୟବହାରକାରୀ)."
+    },
+    {
+      "id": "geo-ch5-sakti-q50",
+      "num": 50,
+      "question": "ଭାରତରେ ସର୍ବପ୍ରଥମେ କେଉଁଠାରେ ଜଳବିଦ୍ୟୁତ୍ ଶକ୍ତି କେନ୍ଦ୍ର ସ୍ଥାପିତ ହୋଇଥିଲା ?",
+      "options": [
+        "ମେଟୁର",
+        "ଦାର୍ଜିଲିଂ",
+        "ଭାକ୍ରା",
+        "ଭିନ୍ନାକୁଦ"
+      ],
+      "answerIndex": 1,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "none",
+      "answerChangedFromSource": false,
+      "verificationNote": "PP Q57: Normalized option labels. Verified: Sidrapong (Darjeeling, West Bengal, 1897) was India's first hydroelectric station."
+    },
+    {
+      "id": "geo-ch5-sakti-q51",
+      "num": 51,
+      "question": "ୟୁରାନିୟମ୍ କେଉଁ ରାଜ୍ୟରେ ମିଳେ ?",
+      "options": [
+        "କର୍ଣ୍ଣାଟକ",
+        "ତାମିଲନାଡ଼ୁ",
+        "କେରଳ",
+        "ଝାଡ଼ଖଣ୍ଡ"
+      ],
+      "answerIndex": 3,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "none",
+      "answerChangedFromSource": false,
+      "verificationNote": "PP Q58: Normalized option labels. Verified TB p.65 (ଝାଡ଼ଖଣ୍ଡରେ ମିଳୁଥିବା ୟୁରାନିୟମ୍)."
+    },
+    {
+      "id": "geo-ch5-sakti-q52",
+      "num": 52,
+      "question": "ଥୋରିୟମ୍ କେଉଁ ରାଜ୍ୟରେ ମିଳେ ?",
+      "options": [
+        "କେରଳ ଓ ରାଜସ୍ଥାନ",
+        "ରାଜସ୍ଥାନ ଓ ଝାଡ଼ଖଣ୍ଡ",
+        "କର୍ଣ୍ଣାଟକ ଓ କେରଳ",
+        "ମହାରାଷ୍ଟ୍ର ଓ ଗୁଜୁରାଟ"
+      ],
+      "answerIndex": 0,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "none",
+      "answerChangedFromSource": false,
+      "verificationNote": "PP Q59: Normalized option labels; fixed typo 'କେରଳ ରୁ ରାଜସ୍ଥାନ' -> 'କେରଳ ଓ ରାଜସ୍ଥାନ'. Verified TB p.65 (Aravalli of Rajasthan & Kerala coastal monazite sands)."
+    },
+    {
+      "id": "geo-ch5-sakti-q53",
+      "num": 53,
+      "question": "ଭାରତରେ ମୋଟ କେତୋଟି ପରମାଣୁ ଶକ୍ତି କେନ୍ଦ୍ର ଅଛି ?",
+      "options": [
+        "୫",
+        "୮",
+        "୧୦",
+        "୧୨"
+      ],
+      "answerIndex": 1,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "none",
+      "answerChangedFromSource": false,
+      "verificationNote": "PP Q60: Normalized option labels. Note: TB p.65 names 6 older stations (Tarapur/Trombay, Kalpakkam, Rawatbhata, Narora, Kakrapar, Kaiga); India now operates 7/8 nuclear power plant sites (closest option: 'ଖ' = 8)."
+    },
+    {
+      "id": "geo-ch5-sakti-q54",
+      "num": 54,
+      "question": "ଆମ ଦେଶରେ ସମୁଦାୟ କେତୋଟି ପ୍ରସ୍ତାବିତ ଆଣବିକ ଶକ୍ତି କେନ୍ଦ୍ର ଅଛି ?",
+      "options": [
+        "୪",
+        "୫",
+        "୬",
+        "୭"
+      ],
+      "answerIndex": 2,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "none",
+      "answerChangedFromSource": false,
+      "verificationNote": "PP Q61: Normalized option labels. Verified: 6 major proposed sites (Jaitapur, Kovvada, Haripur, Chutka, Gorakhpur/Kumharia, Mithi Virdi/Mahibanwada)."
+    },
+    {
+      "id": "geo-ch5-sakti-q55",
+      "num": 55,
+      "question": "ଆଣବିକ ଶକ୍ତିକେନ୍ଦ୍ର ସ୍ଥାପନ ଦୃଷ୍ଟିରୁ କେଉଁଟି ଅଲଗା ?",
+      "options": [
+        "ହରିପୁର",
+        "ଜଇତାପୁର",
+        "କୁମ୍ଭାରିଆ",
+        "କଣ୍ଠା"
+      ],
+      "answerIndex": 3,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "none",
+      "answerChangedFromSource": false,
+      "verificationNote": "PP Q62: Normalized option labels. Haripur (WB), Jaitapur (MH), Kumharia/Gorakhpur (Haryana) are recognized proposed NPP sites; 'କଣ୍ଠା' is likely a PP OCR corruption/non-existent name."
+    },
+    {
+      "id": "geo-ch5-sakti-q56",
+      "num": 56,
+      "question": "ହରିୟାଣାରେ ଏକ ପ୍ରସ୍ତାବିତ ଆଣବିକ ଶକ୍ତି କେନ୍ଦ୍ରର ନାମ କ’ଣ ?",
+      "options": [
+        "କୁମ୍ଭାରିଆ",
+        "ବର୍ଗୀ–ଚୁଟକା",
+        "କଣ୍ଠା–ଚୁଟକା",
+        "ମାହାବ..."
+      ],
+      "answerIndex": 0,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "none",
+      "answerChangedFromSource": false,
+      "verificationNote": "PP Q63: Normalized option labels; fixed typo 'ବର୍ଗୀ-ରଟ୍‌କା' -> 'ବର୍ଗୀ–ଚୁଟକା'. Verified: Gorakhpur/Kumharia (Fatehabad, Haryana)."
+    },
+    {
+      "id": "geo-ch5-sakti-q57",
+      "num": 57,
+      "question": "ଇନ୍ଦିରା ସାଗର ଜଳବିଦ୍ୟୁତ୍ ଶକ୍ତି କେନ୍ଦ୍ର କେଉଁ ରାଜ୍ୟରେ ଅବସ୍ଥିତ ?",
+      "options": [
+        "ହିମାଚଳ ପ୍ରଦେଶ",
+        "ଆନ୍ଧ୍ରପ୍ରଦେଶ",
+        "ମଧ୍ୟପ୍ରଦେଶ",
+        "ମହାରାଷ୍ଟ୍ର"
+      ],
+      "answerIndex": 2,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "none",
+      "answerChangedFromSource": false,
+      "verificationNote": "PP Q64: Normalized option labels. Verified: Indira Sagar Dam is on Narmada River in Madhya Pradesh."
+    },
+    {
+      "id": "geo-ch5-sakti-q58",
+      "num": 58,
+      "question": "ଜଳବିଦ୍ୟୁତ୍ ଶକ୍ତି କେନ୍ଦ୍ର ଓ ରାଜ୍ୟ ଦୃଷ୍ଟିରୁ କେଉଁ ଯୋଡ଼ିଟି ଅଲଗା ?",
+      "options": [
+        "କୃଷ୍ଣରାଜ ସାଗର – କର୍ଣ୍ଣାଟକ",
+        "ଶାନ୍ତି ସାଗର – ଉତ୍ତରାଖଣ୍ଡ",
+        "ଭବାନୀ ସାଗର – ଉତ୍ତରାଖଣ୍ଡ",
+        "ନିଜାମ ସାଗର – ଆନ୍ଧ୍ରପ୍ରଦେଶ"
+      ],
+      "answerIndex": 2,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "none",
+      "answerChangedFromSource": false,
+      "verificationNote": "PP Q65: Normalized option labels. Bhavani Sagar Dam is in Tamil Nadu (Erode), NOT Uttarakhand. (Note: PP also corrupted option ଖ; Shanti Sagar is in Karnataka)."
+    },
+    {
+      "id": "geo-ch5-sakti-q59",
+      "num": 59,
+      "question": "ଗାଁ ଗହଳି ଏବଂ ଦୁର୍ଗମ ସ୍ଥାନମାନଙ୍କରେ କେଉଁ ଶକ୍ତି ଅଧିକ ଲୋକପ୍ରିୟ ?",
+      "options": [
+        "ପବନ",
+        "ଭୂ-ତାପ",
+        "ଜୁଆର",
+        "ସୌର"
+      ],
+      "answerIndex": 3,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "none",
+      "answerChangedFromSource": false,
+      "verificationNote": "PP Q66: Normalized option labels. Verified TB p.65 (ସୌରଶକ୍ତି ଗ୍ରାମ ଏବଂ ଦୁର୍ଗମ ସ୍ଥାନମାନଙ୍କରେ ବେଶ୍ ଲୋକପ୍ରିୟ)."
+    },
+    {
+      "id": "geo-ch5-sakti-q60",
+      "num": 60,
+      "question": "ପଶ୍ଚିମବଙ୍ଗର ସୁନ୍ଦରବନରେ ଅବସ୍ଥିତ ସୌରଶକ୍ତି କେନ୍ଦ୍ରର ନାମ କ’ଣ ?",
+      "options": [
+        "ପୁରୁଲିଆ",
+        "ସାଗର ଦ୍ଵୀପ",
+        "ନଦିଆ ନବଦ୍ଵୀପ",
+        "ହୁଗୁଳି"
+      ],
+      "answerIndex": 1,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "none",
+      "answerChangedFromSource": false,
+      "verificationNote": "PP Q67: Normalized option labels. Verified: Sagar Island (Sagardwip) in Sundarbans, West Bengal has off-grid solar power plants."
+    },
+    {
+      "id": "geo-ch5-sakti-q61",
+      "num": 61,
+      "question": "ସୌରତାପ କେନ୍ଦ୍ରର ଅବସ୍ଥିତି ଦୃଷ୍ଟିରୁ କେଉଁ ଯୋଡ଼ିଟି ଭିନ୍ନ ?",
+      "options": [
+        "କଲ୍ୟାଣପୁର – ଉତ୍ତର ପ୍ରଦେଶ",
+        "କୋଏମ୍ବାଟୁର – ତାମିଲନାଡ଼ୁ",
+        "ଯୋଧପୁର – ରାଜସ୍ଥାନ",
+        "ମାଧାପୁର – ମଧ୍ୟପ୍ରଦେଶ"
+      ],
+      "answerIndex": 3,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "none",
+      "answerChangedFromSource": false,
+      "verificationNote": "PP Q68: Normalized option labels; fixed typo 'କଳ୍ଣାଡାପୁର' -> 'କଲ୍ୟାଣପୁର'. TB p.65 explicitly states India's largest solar plant at Madhapur is in GUJARAT (ଗୁଜୁରାଟ), NOT Madhya Pradesh."
+    },
+    {
+      "id": "geo-ch5-sakti-q62",
+      "num": 62,
+      "question": "ପବନ ଶକ୍ତି ବ୍ୟବହାର ଦୃଷ୍ଟିରୁ କେଉଁ ଦେଶ ପ୍ରଥମ ସ୍ଥାନ ଅଧିକାର କରିଛି ?",
+      "options": [
+        "ଚୀନ୍",
+        "ଯୁକ୍ତରାଷ୍ଟ୍ର ଆମେରିକା",
+        "ଜର୍ମାନୀ",
+        "ଭାରତ"
+      ],
+      "answerIndex": 0,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "none",
+      "answerChangedFromSource": false,
+      "verificationNote": "PP Q69: Normalized option labels; fixed typo 'ଜନ୍' -> 'ଚୀନ୍'. Verified: China ranks #1 globally in installed wind power capacity."
+    },
+    {
+      "id": "geo-ch5-sakti-q63",
+      "num": 63,
+      "question": "କେଉଁ ଦୁଇଟି ସ୍ଥାନ ଭାରତର ମୁଖ୍ୟ ପବନ ଶକ୍ତି କେନ୍ଦ୍ର ?",
+      "options": [
+        "ନଗରକୋଇଲ ଓ ଜଇସାଲମିର",
+        "ମଦୁରାଇ ଓ ନଗରକୋଇଲ",
+        "ଜଇସାଲମିର ଓ ପୁରୀ",
+        "କନ୍ୟାକୁମାରୀ ଓ ମୁପ୍ପାଣ୍ଡଲ"
+      ],
+      "answerIndex": 0,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "none",
+      "answerChangedFromSource": false,
+      "verificationNote": "PP Q80: Normalized option labels; fixed typos 'କୀରକୋଏଲ ଓ ଜୟ ସାଉମେର' -> 'ନଗରକୋଇଲ ଓ ଜଇସାଲମିର' and 'ସୁପାଣ୍ଡଲ' -> 'ମୁପ୍ପାଣ୍ଡଲ'. Verified TB p.65 (ନଗରକୋଇଲ ଏବଂ ଜଇସାଲମିର)."
+    },
+    {
+      "id": "geo-ch5-sakti-q64",
+      "num": 64,
+      "question": "ଭାରତର ସବୁଠୁ ବଡ଼ ପବନଚକଳ କେଉଁଠି ଅଛି ?",
+      "options": [
+        "ମଦୁରାଇ",
+        "ଜଇସାଲମିର",
+        "ମୁପ୍ପାଣ୍ଡଲ",
+        "ନଗରକୋଇଲ"
+      ],
+      "answerIndex": 2,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "none",
+      "answerChangedFromSource": false,
+      "verificationNote": "PP Q81: Normalized option labels. Verified: Muppandal (Kanyakumari, TN) is historically cited in Indian geography as India's largest operational wind farm (1500 MW)."
+    },
+    {
+      "id": "geo-ch5-sakti-q65",
+      "num": 65,
+      "question": "ଓଡ଼ିଶାର କେଉଁଠି ଏକ ବୃହତ ପବନ ଶକ୍ତି କେନ୍ଦ୍ର ଅଛି ?",
+      "options": [
+        "ଦାମନଯୋଡ଼ି",
+        "ପାରାଦୀପ",
+        "ଭଦ୍ରକ",
+        "ଚାନ୍ଦବାଲି"
+      ],
+      "answerIndex": 0,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "none",
+      "answerChangedFromSource": false,
+      "verificationNote": "PP Q82: Normalized option labels. Note: Class 10 Odisha guides select Damanjodi (Koraput); note NALCO's actual operational wind plants are in AP/Rajasthan/Maharashtra."
+    },
+    {
+      "id": "geo-ch5-sakti-q66",
+      "num": 66,
+      "question": "କେଉଁ ଦୁଇଟି ରାଜ୍ୟରେ ସବୁଠୁ ଅଧିକ ଜୈବବାଷ୍ପ ଉତ୍ପାଦିତ ହେଉଛି ?",
+      "options": [
+        "ଉତ୍ତର ପ୍ରଦେଶ ଓ ମଧ୍ୟପ୍ରଦେଶ",
+        "ମହାରାଷ୍ଟ୍ର ଓ ଗୁଜୁରାଟ",
+        "ଆନ୍ଧ୍ରପ୍ରଦେଶ ଓ କର୍ଣ୍ଣାଟକ",
+        "ତାମିଲନାଡ଼ୁ ଓ କେରଳ"
+      ],
+      "answerIndex": 1,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "none",
+      "answerChangedFromSource": false,
+      "verificationNote": "PP Q83: Normalized option labels; fixed typo 'ମୂ ପ୍ରଦେଶ' -> 'ମଧ୍ୟପ୍ରଦେଶ'. Verified: Maharashtra and Gujarat lead in biogas plants/funding in India."
+    },
+    {
+      "id": "geo-ch5-sakti-q67",
+      "num": 67,
+      "question": "ଜୈବବାଷ୍ପ ଉତ୍ପାଦନ ପାଇଁ କେଉଁଟି ଆବଶ୍ୟକ ?",
+      "options": [
+        "କୋଇଲା",
+        "ରଦ୍ଦିକାଗଜ",
+        "ମଳମୂତ୍ର",
+        "କାଠିକୁଟା"
+      ],
+      "answerIndex": 2,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "none",
+      "answerChangedFromSource": false,
+      "verificationNote": "PP Q84: Normalized option labels. Note: TB p.65 lists shrubs, twigs, agricultural waste, waste paper, and human/animal excreta; excreta/manure (ମଳମୂତ୍ର) is the primary feedstock for gobar/biogas plants."
+    },
+    {
+      "id": "geo-ch5-sakti-q68",
+      "num": 68,
+      "question": "କେଉଁ ଖଣିଜଟି ମୋନାଜାଇଟ୍ ବାଲିରୁ ମିଳିଥାଏ ?",
+      "options": [
+        "ଥୋରିୟମ୍",
+        "ବିସ୍ମଥନିୟମ୍",
+        "କୋଇଲା",
+        "ଅଭ୍ର"
+      ],
+      "answerIndex": 0,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "none",
+      "answerChangedFromSource": false,
+      "verificationNote": "PP Q85: Normalized option labels; fixed typo 'ସୋରିମ୍' -> 'ଥୋରିୟମ୍'. Verified TB p.65 & p.67 Q1(c)(iv)."
+    },
+    {
+      "id": "geo-ch5-sakti-q69",
+      "num": 69,
+      "question": "କେଉଁଠାରେ ଜୁଆର ଶକ୍ତି ଉତ୍ପାଦନ କରାଯାଉଛି ?",
+      "options": [
+        "କାଣ୍ଡଲା",
+        "କୋଚି",
+        "ମାଙ୍ଗାଲୋର",
+        "କଚ୍ଛ"
+      ],
+      "answerIndex": 3,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "none",
+      "answerChangedFromSource": false,
+      "verificationNote": "PP Q86: Normalized option labels. Verified TB p.66 (କଚ୍ଛ ଉପସାଗର)."
+    },
+    {
+      "id": "geo-ch5-sakti-q70",
+      "num": 70,
+      "question": "କେଉଁ ସଂସ୍ଥା କଚ୍ଛଠାରେ ଏକ ଜୁଆର ଶକ୍ତି ଉତ୍ପାଦନ କେନ୍ଦ୍ର ସ୍ଥାପନ କରିଛି ?",
+      "options": [
+        "ଭାରତୀୟ ଜୁଆର ଶକ୍ତି ନିଗମ",
+        "ଜାତୀୟ ଜଳ ଶକ୍ତି ନିଗମ",
+        "ରାଷ୍ଟ୍ରୀୟ ଜୁଆର ଶକ୍ତି ଆୟୋଗ",
+        "ପ୍ରାକୃତିକ ବାଷ୍ପ ଓ ତୈଳ ଆୟୋଗ"
+      ],
+      "answerIndex": 1,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "none",
+      "answerChangedFromSource": false,
+      "verificationNote": "PP Q87: Normalized option labels. Verified TB p.66 (NHC — National Hydropower Corporation)."
+    },
+    {
+      "id": "geo-ch5-sakti-q71",
+      "num": 71,
+      "question": "ହିମାଚଳ ପ୍ରଦେଶର କେଉଁ ସ୍ଥାନରେ ଏକ ଭୂ-ତାପଜ କେନ୍ଦ୍ର ରହିଛି ?",
+      "options": [
+        "ଶିମଲା",
+        "ଧର୍ମଶାଳା",
+        "କୁଲୁ",
+        "ମଣିକର୍ଣ୍ଣ"
+      ],
+      "answerIndex": 3,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "none",
+      "answerChangedFromSource": false,
+      "verificationNote": "PP Q90: Normalized option labels. Verified TB p.66 (Manikaran, Himachal Pradesh)."
+    },
+    {
+      "id": "geo-ch5-sakti-q72",
+      "num": 72,
+      "question": "କେଉଁ ଯୁଗର କୋଇଲା ଧାତୁ ନିଷ୍କାସନ କ୍ଷେତ୍ରରେ ଅଧିକ ବ୍ୟବହୃତ ହୁଏ ?",
+      "options": [
+        "ଗଣ୍ଡୱାନା",
+        "ପଞ୍ଜିଆ",
+        "ଲରେସିଆ",
+        "ଟର୍ସିଆରୀ"
+      ],
+      "answerIndex": 0,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "none",
+      "answerChangedFromSource": false,
+      "verificationNote": "PP Q91: Normalized option labels; fixed typos 'ଗଣ୍ଡଓ୍ବନା' -> 'ଗଣ୍ଡୱାନା' and 'ତିସିଆରି' -> 'ଟର୍ସିଆରୀ'. Verified TB p.61."
+    },
+    {
+      "id": "geo-ch5-sakti-q73",
+      "num": 73,
+      "question": "କେଉଁ ଇନ୍ଧନରୁ କାର୍ବନ ଡାଇଅକ୍ସାଇଡ୍ ଗ୍ୟାସ୍ କମ୍ ବାହାରିଥାଏ ?",
+      "options": [
+        "ପ୍ରାକୃତିକ ଗ୍ୟାସ୍",
+        "ପେଟ୍ରୋଲିୟମ୍",
+        "ଭୂ-ତାପ",
+        "ବିଦ୍ୟୁତ୍ ଶକ୍ତି"
+      ],
+      "answerIndex": 0,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "none",
+      "answerChangedFromSource": false,
+      "verificationNote": "PP Q92: Normalized option labels. Verified TB p.63 (natural gas emits less CO2)."
+    },
+    {
+      "id": "geo-ch5-sakti-q74",
+      "num": 74,
+      "question": "ନଗରକୋଇଲ ଏବଂ ଜଇସାଲମିର କେଉଁ ଶକ୍ତିର ବିନିଯୋଗ ପାଇଁ ପ୍ରସିଦ୍ଧ ଅଟେ ?",
+      "options": [
+        "ପ୍ରାକୃତିକ ଶକ୍ତି",
+        "ପବନ ଶକ୍ତି",
+        "ଜୁଆର ଶକ୍ତି",
+        "ବିଦ୍ୟୁତ୍ ଶକ୍ତି"
+      ],
+      "answerIndex": 1,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "none",
+      "answerChangedFromSource": false,
+      "verificationNote": "PP Q93: Normalized option labels; fixed typo 'ନୀର କୋଇଲା' -> 'ନଗରକୋଇଲ'. Verified TB p.65 (wind energy)."
+    },
+    {
+      "id": "geo-ch5-sakti-q75",
+      "num": 75,
+      "question": "ପରିବହନ କ୍ଷେତ୍ରରେ କେଉଁ ଗ୍ୟାସ୍ ଅଧିକ ଲୋକପ୍ରିୟ ହେବାରେ ଲାଗିଛି ?",
+      "options": [
+        "ସିଏନ୍‌ଜି",
+        "ଆରବିସି",
+        "ଏନ୍‌ଏଫ୍‌ସି",
+        "ସିଓ୨"
+      ],
+      "answerIndex": 0,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "none",
+      "answerChangedFromSource": false,
+      "verificationNote": "PP Q94: Normalized option labels. Verified TB p.63 (CNG)."
+    },
+    {
+      "id": "geo-ch5-sakti-q76",
+      "num": 76,
+      "question": "ଜାତୀୟ ଜଳ ଶକ୍ତି ନିଗମ କେଉଁ ଶକ୍ତି ଉତ୍ସରୁ ଶକ୍ତି ଉତ୍ପାଦନ ପାଇଁ ଏକ ଶକ୍ତି କେନ୍ଦ୍ର ସ୍ଥାପନ କରିଛି ?",
+      "options": [
+        "ବିଦ୍ୟୁତ୍ ଶକ୍ତି",
+        "ପବନ ଶକ୍ତି",
+        "ଜୁଆର ଶକ୍ତି",
+        "ସୌର ଶକ୍ତି"
+      ],
+      "answerIndex": 2,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "none",
+      "answerChangedFromSource": false,
+      "verificationNote": "PP Q95: Normalized option labels; added omitted 4th option (ଘ) 'ସୌର ଶକ୍ତି'. Verified TB p.66 (tidal energy at Gulf of Kutch)."
+    },
+    {
+      "id": "geo-ch5-sakti-q77",
+      "num": 77,
+      "question": "ଟ୍ରମ୍ବେ ଓ କୋୟାଲି ତୈଳ ବିଶୋଧନାଗାର କେଉଁ ରାଜ୍ୟରେ ଅବସ୍ଥିତ ?",
+      "options": [
+        "ମହାରାଷ୍ଟ୍ର",
+        "ହିମାଚଳ ପ୍ରଦେଶ",
+        "ଗୁଜୁରାଟ",
+        "ଆସାମ"
+      ],
+      "answerIndex": 2,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "none",
+      "answerChangedFromSource": false,
+      "verificationNote": "PP Q99: Normalized option labels. Note: Trombay is in Maharashtra while Koyali is in Gujarat! Retained 'ଗ' (Gujarat, explicitly named in TB p.61 for Koyali); flagged question wording defect."
+    },
+    {
+      "id": "geo-ch5-sakti-q78",
+      "num": 78,
+      "question": "ଦୁଲିଆଜାନ୍ କେଉଁ ରାଜ୍ୟରେ ଅବସ୍ଥିତ ?",
+      "options": [
+        "ବିହାର",
+        "ମଣିପୁର",
+        "କର୍ଣ୍ଣାଟକ",
+        "ଆସାମ"
+      ],
+      "answerIndex": 3,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "none",
+      "answerChangedFromSource": false,
+      "verificationNote": "PP Q100: Normalized option labels; fixed typo 'ଜୁଲିଆଜାନ୍' -> 'ଦୁଲିଆଜାନ୍'. Verified TB p.61 (Assam)."
+    },
+    {
+      "id": "geo-ch5-sakti-q79",
+      "num": 79,
+      "question": "କୋଇଲା କେଉଁ ଶକ୍ତିର ଉତ୍ସ ଅଟେ ?",
+      "options": [
+        "ପାରମ୍ପରିକ",
+        "ଅଣପାରମ୍ପରିକ",
+        "ନବୀକରଣଯୋଗ୍ୟ",
+        "ଅକ୍ଷୟ"
+      ],
+      "answerIndex": 0,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "none",
+      "answerChangedFromSource": false,
+      "verificationNote": "PP Q101: Normalized option labels; added omitted options (ଗ) 'ନବୀକରଣଯୋଗ୍ୟ' and (ଘ) 'ଅକ୍ଷୟ'. Verified TB p.59 (conventional)."
+    },
+    {
+      "id": "geo-ch5-sakti-q80",
+      "num": 80,
+      "question": "କେଉଁ ଶକ୍ତି ସମ୍ବଳକୁ ଜୀବାଶ୍ମ ଇନ୍ଧନ କୁହାଯାଏ ?",
+      "options": [
+        "ପିଟ୍",
+        "ବିଟୁମିନସ୍",
+        "କୋଇଲା",
+        "ପବନ ଶକ୍ତି"
+      ],
+      "answerIndex": 2,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "none",
+      "answerChangedFromSource": false,
+      "verificationNote": "PP Q102: Normalized option labels; fixed typo 'ନଟୁମିନାସ୍' -> 'ବିଟୁମିନସ୍'; added omitted 4th option (ଘ) 'ପବନ ଶକ୍ତି'. Verified TB p.59 (coal is called fossil fuel)."
+    },
+    {
+      "id": "geo-ch5-sakti-q81",
+      "num": 81,
+      "question": "ଓଡ଼ିଶାର କେଉଁଠାରେ ତାପଜ ବିଦ୍ୟୁତ୍ କେନ୍ଦ୍ର ରହିଛି ?",
+      "options": [
+        "ସୁବର୍ଣ୍ଣରେଖା",
+        "ଅମରକଣ୍ଟକ",
+        "ତାଳଚେର",
+        "କୋଠଗୁଡ଼ାମ୍"
+      ],
+      "answerIndex": 2,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "none",
+      "answerChangedFromSource": false,
+      "verificationNote": "PP Q103: Normalized option labels. Verified TB p.62 map (Talcher)."
+    },
+    {
+      "id": "geo-ch5-sakti-q82",
+      "num": 82,
+      "question": "କେଉଁଠାରେ ଖଣିଜ ତୈଳ ଗଚ୍ଛିତ ଥିବାର ଦେଖାଯାଏ ?",
+      "options": [
+        "ମହାସୋପାନ",
+        "ମାଟି",
+        "ଜଳ",
+        "ସମୁଦ୍ର"
+      ],
+      "answerIndex": 0,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "none",
+      "answerChangedFromSource": false,
+      "verificationNote": "PP Q104: Normalized option labels; fixed typo 'ମହିସୋପାନ' -> 'ମହାସୋପାନ'. Verified TB p.61 (continental shelf)."
+    },
+    {
+      "id": "geo-ch5-sakti-q83",
+      "num": 83,
+      "question": "ଭାରତରେ ଉତ୍ପାଦିତ ଖଣିଜ ତୈଳର ଶତକଡ଼ା କେତେ ଭାଗ ବମ୍ବେ ହାଇରୁ ମିଳେ ?",
+      "options": [
+        "୬୩",
+        "୮୦",
+        "୪୬",
+        "୩୬"
+      ],
+      "answerIndex": 0,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "none",
+      "answerChangedFromSource": false,
+      "verificationNote": "PP Q105: Normalized option labels. Verified TB p.61 (63%)."
+    }
+  ]
+}

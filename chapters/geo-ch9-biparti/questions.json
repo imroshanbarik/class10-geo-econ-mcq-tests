@@ -1,0 +1,708 @@
+{
+  "id": "geo-ch9-biparti",
+  "number": 12,
+  "chapterNum": 9,
+  "lessonNum": null,
+  "titleOdia": "ଜଳବାୟୁ ଜନିତ ବିପତ୍ତି ଓ ପରିଚାଳନା",
+  "titleEn": "Climate-related Disasters & Management",
+  "categoryKey": "geography",
+  "categoryOdia": "ଭୂଗୋଳ",
+  "chapterLabelOdia": "ନବମ ଅଧ୍ୟାୟ",
+  "authorOdia": "ନବମ ଅଧ୍ୟାୟ · PP 950–954",
+  "sheetTab": "Geo - Climate-related Disasters & Management",
+  "chapterPath": "chapters/geo-ch9-biparti/",
+  "chapterUrl": "https://imroshanbarik.github.io/class10-geo-econ-mcq-tests/chapters/geo-ch9-biparti/",
+  "timerMinutes": 40,
+  "youtubeVideoId": "",
+  "youtubeUrl": "https://www.youtube.com/@roshanbarik",
+  "youtubeTitle": "ଜଳବାୟୁ ଜନିତ ବିପତ୍ତି ଓ ପରିଚାଳନା (Climate-related Disasters & Management) — 40 Verified MCQs",
+  "questionCount": 40,
+  "stats": {
+    "fixedFromSource": 11,
+    "answerChangedFromSource": 5,
+    "answerFilledFromTextbook": 0,
+    "authoredFromTextbook": 0
+  },
+  "questions": [
+    {
+      "id": "geo-ch9-biparti-q1",
+      "num": 1,
+      "question": "ବିପତ୍ତି କାହାକୁ କୁହାଯାଏ ?",
+      "options": [
+        "ବହୁତ କ୍ଷତିର ସମ୍ଭାବନା ଥିବା ବିପଦପୂର୍ଣ୍ଣ ଅବସ୍ଥା",
+        "କମ୍ କ୍ଷତିର ସମ୍ଭାବନା ଥିବା ବିପଦପୂର୍ଣ୍ଣ ଅବସ୍ଥା",
+        "ଭିତ୍ତିଭୂମି କ୍ଷତିଗ୍ରସ୍ତ",
+        "ଅର୍ଥନୈତିକ କ୍ଷତିଗ୍ରସ୍ତ"
+      ],
+      "answerIndex": 0,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "କ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Verified against standard BSE Odisha definition & PP p.954."
+    },
+    {
+      "id": "geo-ch9-biparti-q2",
+      "num": 2,
+      "question": "କୌଣସି ବିପତ୍ତିର ପ୍ରତିକୂଳ ପ୍ରଭାବ ଯୋଗୁଁ ସମଗ୍ର ଗୋଷ୍ଠୀର ଜୀବନ ଜୀବିକା ଓ ଭିତ୍ତିଭୂମି କ୍ଷତିଗ୍ରସ୍ତ ହେଲେ କ'ଣ କୁହାଯାଏ ?",
+      "options": [
+        "ବିପତ୍ତି",
+        "ବିପର୍ଯ୍ୟୟ",
+        "ଦୁର୍ବିପାକ",
+        "ମନୁଷ୍ୟକୃତ ପ୍ରଭାବ"
+      ],
+      "answerIndex": 1,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଖ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Verified: Disaster (ବିପର୍ଯ୍ୟୟ)."
+    },
+    {
+      "id": "geo-ch9-biparti-q3",
+      "num": 3,
+      "question": "ଉତ୍ପତ୍ତି ଦୃଷ୍ଟିକୋଣରୁ ବିପତ୍ତି କେତେ ପ୍ରକାର ?",
+      "options": [
+        "୨",
+        "୩",
+        "୪",
+        "୫"
+      ],
+      "answerIndex": 0,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "କ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Verified: 2 types — natural (ପ୍ରାକୃତିକ) and man-made (ମନୁଷ୍ୟକୃତ)."
+    },
+    {
+      "id": "geo-ch9-biparti-q4",
+      "num": 4,
+      "question": "ପାଣିପାଗ ଜନିତ ବିପତ୍ତି, ଭୂଚଳନ, ଅଗ୍ନିଉଦ୍‌ଗୀରଣ ଇତ୍ୟାଦି କେଉଁ ପ୍ରକାର ବିପତ୍ତି ଅନ୍ତର୍ଗତ ?",
+      "options": [
+        "ଦୁର୍ବିପାକ",
+        "ବିପତ୍ତି",
+        "ମନୁଷ୍ୟକୃତ",
+        "ପ୍ରାକୃତିକ"
+      ],
+      "answerIndex": 3,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "ଘ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Minor typo fix ('ବିପାତ' → 'ବିପତ୍ତି'). Verified: natural hazards (ପ୍ରାକୃତିକ)."
+    },
+    {
+      "id": "geo-ch9-biparti-q5",
+      "num": 5,
+      "question": "କେଉଁ ବିପତ୍ତି ଯୋଡ଼ି ସାଧାରଣତଃ ଅଧିକ ଭୟାନକ ବିପତ୍ତି ଭାବରେ ଜଣାଯାଏ ?",
+      "options": [
+        "ବନ୍ୟା ଓ ମରୁଡ଼ି",
+        "ବାତ୍ୟା ଓ ବିଜୁଳି",
+        "ମରୁଡ଼ି ଓ ଗ୍ରୀଷ୍ମପ୍ରବାହ",
+        "ବନ୍ୟା ଓ ବାତ୍ୟା"
+      ],
+      "answerIndex": 3,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଘ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Verified: Floods and cyclones (ବନ୍ୟା ଓ ବାତ୍ୟା) are the most devastating twin disasters in Odisha."
+    },
+    {
+      "id": "geo-ch9-biparti-q6",
+      "num": 6,
+      "question": "କେଉଁ ଅଞ୍ଚଳରେ ବନ୍ୟାର ପ୍ରକୋପ ଅଧିକ ଅନୁଭୂତ ହୋଇଥାଏ ?",
+      "options": [
+        "ସମତଳ ଅଞ୍ଚଳ",
+        "ମାଳ ଅଞ୍ଚଳ",
+        "ଉପକୂଳବର୍ତ୍ତୀ ଅଞ୍ଚଳ",
+        "ପାର୍ବତ୍ୟ ଅଞ୍ଚଳ"
+      ],
+      "answerIndex": 2,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଗ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Verified: Coastal areas (ଉପକୂଳବର୍ତ୍ତୀ ଅଞ୍ଚଳ), matches PP p.956."
+    },
+    {
+      "id": "geo-ch9-biparti-q7",
+      "num": 7,
+      "question": "ବନ୍ୟାକୁ ସାଧାରଣତଃ କେତୋଟି ଶ୍ରେଣୀରେ ବିଭକ୍ତ କରାଯାଇଛି ?",
+      "options": [
+        "୨",
+        "୪",
+        "୫",
+        "୬"
+      ],
+      "answerIndex": 2,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଗ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Matches BSE textbook & PP p.955 statement ('ଏହା ସାଧାରଣତଃ ୫ ପ୍ରକାର'). Note: PP p.955–956 lists 6 bullet sub-entries by splitting persistent rain separately."
+    },
+    {
+      "id": "geo-ch9-biparti-q8",
+      "num": 8,
+      "question": "ଉଚ୍ଚ ଜୁଆର ସମୟରେ ସାମୁଦ୍ରିକ ଢେଉ ଉପକୂଳ ଅଞ୍ଚଳକୁ ମାଡ଼ି ଆସି ଯେଉଁ ବନ୍ୟା ସୃଷ୍ଟି ହୋଇଥାଏ, ତାହାକୁ କ'ଣ କହନ୍ତି ?",
+      "options": [
+        "ଉପକୂଳ ବନ୍ୟା",
+        "ଆକସ୍ମିକ ବନ୍ୟା",
+        "ନଦୀ ବନ୍ୟା",
+        "ସହରୀ ବନ୍ୟା"
+      ],
+      "answerIndex": 0,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "କ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Verified: Coastal flood (ଉପକୂଳ ବନ୍ୟା)."
+    },
+    {
+      "id": "geo-ch9-biparti-q9",
+      "num": 9,
+      "question": "ଓଡ଼ିଶାର ଉପକୂଳ କେତେ କି.ମି. ପର୍ଯ୍ୟନ୍ତ ବ୍ୟାପ୍ତ ?",
+      "options": [
+        "୪୮୨ କି.ମି.",
+        "୪୨୮ କି.ମି.",
+        "୨୮୪ କି.ମି.",
+        "୮୪୨ କି.ମି."
+      ],
+      "answerIndex": 0,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "କ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Matches BSE textbook & PP p.956 (482 km). Note: revised Survey of India measurement (2024–25) places Odisha's coastline at ~574.7 km."
+    },
+    {
+      "id": "geo-ch9-biparti-q10",
+      "num": 10,
+      "question": "ଆମ ରାଜ୍ୟରେ ହୋଇଥିବା ନଦୀ ବଢ଼ି ମଧ୍ୟରୁ କେଉଁ ମସିହାଟି ଭିନ୍ନ ?",
+      "options": [
+        "୨୦୦୧",
+        "୨୦୦୩",
+        "୨୦୦୮",
+        "୨୦୧୮"
+      ],
+      "answerIndex": 3,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "ଘ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Fixed duplicate printed option label '(C) ୨୦୧୮' → '(ଘ) ୨୦୧୮'. Major Odisha Mahanadi floods occurred in 2001, 2003, and 2008; 2018 did not see a comparable major Mahanadi flood (Cyclone Titli hit in Oct 2018)."
+    },
+    {
+      "id": "geo-ch9-biparti-q11",
+      "num": 11,
+      "question": "ନଦୀର ଜଳପତ୍ତନକୁ ଆଧାର କରି ବନ୍ୟା ସ୍ଥିତିକୁ କିଏ ଶ୍ରେଣୀ ବିଭାଗ କରିଥାନ୍ତି ?",
+      "options": [
+        "ରାଜ୍ୟ ଜଳ ଆୟୋଗ",
+        "କେନ୍ଦ୍ରୀୟ ଜଳ ଆୟୋଗ",
+        "ନଦୀ ନିଗମ",
+        "ନଦୀ ଜଳ ଆୟୋଗ"
+      ],
+      "answerIndex": 1,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଖ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Verified: Central Water Commission (CWC / କେନ୍ଦ୍ରୀୟ ଜଳ ଆୟୋଗ)."
+    },
+    {
+      "id": "geo-ch9-biparti-q12",
+      "num": 12,
+      "question": "କେଉଁଟି ଝଡ଼ ତୋଫାନର ପ୍ରଭାବ ନୁହେଁ ?",
+      "options": [
+        "ବଡ଼ ବଡ଼ ଗଛ ଉପୁଡ଼ିବା",
+        "କୁଆପଥର ସୃଷ୍ଟି",
+        "ଟିଣ ଘର ଉଡ଼ିଯିବା",
+        "ଛାତ ଘରେ ରହିବା"
+      ],
+      "answerIndex": 3,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଘ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Verified: Staying inside a concrete house is a safety measure, not a storm impact."
+    },
+    {
+      "id": "geo-ch9-biparti-q13",
+      "num": 13,
+      "question": "କୁଆପଥରର ବ୍ୟାସ ସାଧାରଣତଃ କେତେ ସେ.ମି. ଅଟେ ?",
+      "options": [
+        "୫ ସେ.ମି. ରୁ ୧୫ ସେ.ମି.",
+        "୫ ସେ.ମି. ରୁ ୧୦ ସେ.ମି.",
+        "୧୫ ସେ.ମି. ରୁ ୨୫ ସେ.ମି.",
+        "୧୫ ସେ.ମି. ରୁ ୨୦ ସେ.ମି."
+      ],
+      "answerIndex": 0,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "କ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Matches PP printed option A. Note: meteorologically hailstone diameter typically starts at 5 mm (0.5 cm) to 15 cm; PP prints '୫ ସେ.ମି.' instead of '୫ ମି.ମି.'."
+    },
+    {
+      "id": "geo-ch9-biparti-q14",
+      "num": 14,
+      "question": "କୁଆପଥର ସୃଷ୍ଟି ପାଇଁ ବାୟୁସ୍ରୋତ କିପରି ଥିବା ଜଣାଯାଏ ?",
+      "options": [
+        "ବେଗଶାଳୀ ଊର୍ଦ୍ଧ୍ୱଗାମୀ",
+        "ବେଗଶାଳୀ ଅଧଃଗାମୀ",
+        "ଥଣ୍ଡା ବାୟୁ",
+        "ଉଷ୍ଣ ବାୟୁ"
+      ],
+      "answerIndex": 0,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "କ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Verified: Strong updrafts (ବେଗଶାଳୀ ଊର୍ଦ୍ଧ୍ୱଗାମୀ ବାୟୁସ୍ରୋତ) form hailstones."
+    },
+    {
+      "id": "geo-ch9-biparti-q15",
+      "num": 15,
+      "question": "ବିଜୁଳିରୁ ଉତ୍ପନ୍ନ ବିଦ୍ୟୁତ୍ ଶକ୍ତିର ତାପମାତ୍ରା ପ୍ରାୟ କେତେ ?",
+      "options": [
+        "25,000°C",
+        "30,000°C",
+        "35,000°C",
+        "40,000°C"
+      ],
+      "answerIndex": 1,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "ଖ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Clarified wording ('ବିଦ୍ୟୁତ୍ ଶକ୍ତିର ପରିମାଣ' → 'ବିଦ୍ୟୁତ୍ ଶକ୍ତିର ତାପମାତ୍ରା') to match the °C options. Lightning channels reach ~30,000°C."
+    },
+    {
+      "id": "geo-ch9-biparti-q16",
+      "num": 16,
+      "question": "ବିଜୁଳି ସାଧାରଣତଃ କେତେ ପ୍ରକାର ?",
+      "options": [
+        "୨ ପ୍ରକାର",
+        "୩ ପ୍ରକାର",
+        "୪ ପ୍ରକାର",
+        "୫ ପ୍ରକାର"
+      ],
+      "answerIndex": 1,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଖ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Verified: 3 types (intra-cloud, cloud-to-cloud, cloud-to-ground)."
+    },
+    {
+      "id": "geo-ch9-biparti-q17",
+      "num": 17,
+      "question": "କେଉଁ ପ୍ରକାର ବିଜୁଳି ସାଧାରଣତଃ ବିଶେଷ କ୍ଷତିକାରକ ହୋଇଥାଏ ?",
+      "options": [
+        "ମେଘ ଓ ମେଘ ମଧ୍ୟରେ",
+        "ମେଘ ଓ ବାୟୁ ମଧ୍ୟରେ",
+        "ଦମିତ ବାୟୁ ମଧ୍ୟରେ",
+        "ମେଘ ଓ ଭୂମି ମଧ୍ୟରେ"
+      ],
+      "answerIndex": 3,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଘ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Verified: Cloud-to-ground lightning (ମେଘ ଓ ଭୂମି ମଧ୍ୟରେ)."
+    },
+    {
+      "id": "geo-ch9-biparti-q18",
+      "num": 18,
+      "question": "ବିଜୁଳି ଘଡ଼ଘଡ଼ି ବୃଷ୍ଟିପାତ ହେଉଥିବା ଜାଗାଠାରୁ କେତେ କି.ମି. ଦୂରତା ପର୍ଯ୍ୟନ୍ତ ହୋଇଥାଏ ?",
+      "options": [
+        "୫ କି.ମି.",
+        "୧୦ କି.ମି.",
+        "୧୫ କି.ମି.",
+        "୨୦ କି.ମି."
+      ],
+      "answerIndex": 2,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଗ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Verified against PP p.957 (15 km)."
+    },
+    {
+      "id": "geo-ch9-biparti-q19",
+      "num": 19,
+      "question": "ବାତ୍ୟା ଦ୍ୱାରା ପ୍ରଭାବିତ ହେଉଥିବା ଅଞ୍ଚଳମାନଙ୍କ ମଧ୍ୟରୁ କେଉଁଟି ଭିନ୍ନ ?",
+      "options": [
+        "ଆନ୍ଧ୍ରପ୍ରଦେଶ",
+        "ଗୋଆ",
+        "ମହାରାଷ୍ଟ୍ର",
+        "କର୍ଣ୍ଣାଟକ"
+      ],
+      "answerIndex": 0,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "କ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Fixed typo 'କେତୋଟି ଭିନ୍ନ' → 'କେଉଁଟି ଭିନ୍ନ'. Andhra Pradesh lies on the cyclone-prone Bay of Bengal (east) coast; Goa, Maharashtra, and Karnataka are on the west coast."
+    },
+    {
+      "id": "geo-ch9-biparti-q20",
+      "num": 20,
+      "question": "ଚକ୍ରବାତ ସୃଷ୍ଟି ହେବା ପାଇଁ ସମୁଦ୍ର ଜଳପୃଷ୍ଠର ତାପମାତ୍ରା କେତେ ରହିବା ଆବଶ୍ୟକ ?",
+      "options": [
+        "27°C ରୁ ଊର୍ଦ୍ଧ୍ୱ",
+        "27°C ରୁ କମ୍",
+        "25°C ରୁ ଊର୍ଦ୍ଧ୍ୱ",
+        "30°C ରୁ କମ୍"
+      ],
+      "answerIndex": 0,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "କ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Verified: Tropical cyclones require SST ≥ 26.5–27°C."
+    },
+    {
+      "id": "geo-ch9-biparti-q21",
+      "num": 21,
+      "question": "ବାତ୍ୟାର ତାଣ୍ଡବଲୀଳା କେଉଁଠି ସଂଗଠିତ ହୋଇଥାଏ ?",
+      "options": [
+        "ବାତ୍ୟାର ଚକ୍ଷୁର କେନ୍ଦ୍ରରେ",
+        "ଚକ୍ଷୁ ପ୍ରାଚୀରର ଚାରିପଟେ",
+        "ବାତ୍ୟାର ବ୍ୟାସରେ",
+        "କେଉଁଟି ନୁହେଁ"
+      ],
+      "answerIndex": 1,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "ଗ",
+      "answerChangedFromSource": true,
+      "verificationNote": "Wrong printed answer in PP (C: 'ବାତ୍ୟାର ବ୍ୟାସରେ'). Scientifically, the eye is calm and the most violent winds/rain occur around the eyewall ('ଚକ୍ଷୁ ପ୍ରାଚୀରର ଚାରିପଟେ', option ଖ)."
+    },
+    {
+      "id": "geo-ch9-biparti-q22",
+      "num": 22,
+      "question": "ଭାରତୀୟ ଉପମହାଦେଶରେ ହେଉଥିବା ଭୟଙ୍କର ବାତ୍ୟାର ପବନର ବେଗ ଘଣ୍ଟା ପ୍ରତି କେତେ କି.ମି. ଥାଏ ?",
+      "options": [
+        "୧୦୦ ରୁ ୨୦୦ କି.ମି.",
+        "୧୧୮ ରୁ ୨୨୧ କି.ମି.",
+        "୧୫୦ ରୁ ୨୫୦ କି.ମି.",
+        "୨୦୦ କି.ମି. ରୁ ଅଧିକ"
+      ],
+      "answerIndex": 1,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "ଗ",
+      "answerChangedFromSource": true,
+      "verificationNote": "Wrong printed answer in PP (C: '୧୫୦ ରୁ ୨୫୦ କି.ମି.'). Per IMD classification, Very Severe (118–166 km/h) and Extremely Severe Cyclonic Storms (167–221 km/h) span exactly 118–221 km/h (option ଖ)."
+    },
+    {
+      "id": "geo-ch9-biparti-q23",
+      "num": 23,
+      "question": "ଉପମହାଦେଶରେ ହେଉଥିବା ମହାବାତ୍ୟାରେ ପବନର ବେଗ ଘଣ୍ଟା ପ୍ରତି କେତେ କି.ମି. ଥାଏ ?",
+      "options": [
+        "୧୦୦ କି.ମି. ରୁ ଊର୍ଦ୍ଧ୍ୱ",
+        "୧୫୦ କି.ମି. ରୁ ଊର୍ଦ୍ଧ୍ୱ",
+        "୨୨୨ କି.ମି. ରୁ ଊର୍ଦ୍ଧ୍ୱ",
+        "୪୦୦ କି.ମି. ରୁ ଊର୍ଦ୍ଧ୍ୱ"
+      ],
+      "answerIndex": 2,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "ଖ",
+      "answerChangedFromSource": true,
+      "verificationNote": "Wrong printed answer in PP (B: '୧୫୦ କି.ମି. ରୁ ଊର୍ଦ୍ଧ୍ୱ'). IMD defines a Super Cyclonic Storm (ମହାବାତ୍ୟା) as sustained wind speed ≥ 222 km/h (option ଗ)."
+    },
+    {
+      "id": "geo-ch9-biparti-q24",
+      "num": 24,
+      "question": "କେବେ ଓଡ଼ିଶାରେ ମହାବାତ୍ୟା ହୋଇଥିଲା ?",
+      "options": [
+        "୧୯୯୯ ଅକ୍ଟୋବର ୨୯",
+        "୧୯୯୧ ଏପ୍ରିଲ୍ ୩୦",
+        "୧୯୪୨ ଅକ୍ଟୋବର ୧୬",
+        "୨୦୧୯ ମେ ୩"
+      ],
+      "answerIndex": 0,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "କ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Verified: 1999 Odisha Super Cyclone made landfall on 29 October 1999."
+    },
+    {
+      "id": "geo-ch9-biparti-q25",
+      "num": 25,
+      "question": "ଗତ ୧୦୦ ବର୍ଷ ମଧ୍ୟରେ ଓଡ଼ିଶାରେ ସଂଘଟିତ ହୋଇଥିବା ଡିସେମ୍ବର ମାସର ବାତ୍ୟାର ନାମ କ'ଣ ?",
+      "options": [
+        "ତିତ୍‌ଲି",
+        "ୟାସ୍",
+        "ଜୱାଦ",
+        "ଅମ୍ଫାନ"
+      ],
+      "answerIndex": 2,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "ଖ",
+      "answerChangedFromSource": true,
+      "verificationNote": "Wrong printed answer in PP (B: 'ୟାସ୍', which occurred in May 2021). Cyclone Jawad (ଜୱାଦ, option ଗ) occurred in December 2021 (Titli: Oct 2018; Amphan: May 2020)."
+    },
+    {
+      "id": "geo-ch9-biparti-q26",
+      "num": 26,
+      "question": "ବାତ୍ୟା ମୁକାବିଲା କ୍ଷେତ୍ରରେ କେଉଁ ରାଜ୍ୟର ଶୂନ୍ୟ କ୍ଷୟକ୍ଷତି ମିଶନ ଅତ୍ୟନ୍ତ ଉଚ୍ଚକୋଟିର ଓ ଆନ୍ତର୍ଜାତୀୟ ସ୍ତରରେ ପ୍ରଶଂସିତ ?",
+      "options": [
+        "ଆନ୍ଧ୍ରପ୍ରଦେଶ",
+        "ପଶ୍ଚିମବଙ୍ଗ",
+        "ମହାରାଷ୍ଟ୍ର",
+        "ଓଡ଼ିଶା"
+      ],
+      "answerIndex": 3,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଘ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Verified: Odisha's Zero Casualty Mission (led by OSDMA)."
+    },
+    {
+      "id": "geo-ch9-biparti-q27",
+      "num": 27,
+      "question": "ବିଶ୍ୱ ପାଣିପାଗ ସଂସ୍ଥାର ରିପୋର୍ଟ ଅନୁଯାୟୀ କେଉଁ ମସିହାରେ ବିଶ୍ୱରେ ସବୁଠାରୁ ବେଶୀ ତାପମାତ୍ରା ଅନୁଭୂତ ହୋଇଥିଲା ?",
+      "options": [
+        "୧୯୯୮",
+        "୧୯୯୦",
+        "୧୯୯୫",
+        "୨୦୦୦"
+      ],
+      "answerIndex": 0,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "କ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Verified among the given options (1998 was the warmest year of the 20th century per WMO). Note: later years such as 2016, 2023, and 2024 surpassed it."
+    },
+    {
+      "id": "geo-ch9-biparti-q28",
+      "num": 28,
+      "question": "ଗ୍ରୀଷ୍ମପ୍ରବାହରେ ନିରବଚ୍ଛିନ୍ନ କେତେ ତାପମାତ୍ରା ରହିଲେ ବୃକ୍ଷଲତା ଅଧିକ ମାତ୍ରାରେ କ୍ଷତିଗ୍ରସ୍ତ ହୋଇଥାଏ ?",
+      "options": [
+        "40°C",
+        "30°C",
+        "35°C ରୁ ଅଧିକ",
+        "45°C ରୁ ଅଧିକ"
+      ],
+      "answerIndex": 3,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଘ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Verified: Sustained temperature above 45°C (severe heatwave threshold)."
+    },
+    {
+      "id": "geo-ch9-biparti-q29",
+      "num": 29,
+      "question": "ମାତ୍ରାଧିକ ଉତ୍ତାପ ବୃଦ୍ଧିକୁ କ'ଣ କହନ୍ତି ?",
+      "options": [
+        "ମରୁଡ଼ି",
+        "ବନ୍ୟା",
+        "ଗ୍ରୀଷ୍ମ ପ୍ରବାହ",
+        "ଭୂ-କମ୍ପ"
+      ],
+      "answerIndex": 2,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "ଖ",
+      "answerChangedFromSource": true,
+      "verificationNote": "Wrong printed answer in PP (B: 'ବନ୍ୟା' = flood!). Excessive rise in temperature is heatwave ('ଗ୍ରୀଷ୍ମ ପ୍ରବାହ', option ଗ)."
+    },
+    {
+      "id": "geo-ch9-biparti-q30",
+      "num": 30,
+      "question": "ସାଧାରଣତଃ ମରୁଡ଼ିର ପ୍ରକାରଭେଦକୁ କେତୋଟି ଶ୍ରେଣୀରେ ବିଭକ୍ତ କରାଯାଇଛି ?",
+      "options": [
+        "୪ଟି",
+        "୨ଟି",
+        "୩ଟି",
+        "୫ଟି"
+      ],
+      "answerIndex": 0,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "କ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Verified against PP p.958 (4 types: meteorological, hydrological, agricultural, socio-economic)."
+    },
+    {
+      "id": "geo-ch9-biparti-q31",
+      "num": 31,
+      "question": "କୌଣସି ନିର୍ଦ୍ଦିଷ୍ଟ ଅଞ୍ଚଳରେ ହାରାହାରି ବୃଷ୍ଟିପାତ ବିଗତ ୫୦ ବର୍ଷର ବୃଷ୍ଟିପାତ ଠାରୁ ଶତକଡ଼ା ୨୫ ଭାଗ କମ୍ ହେଲେ କେଉଁ ପ୍ରକାର ମରୁଡ଼ି ଜଣାଯାଏ ?",
+      "options": [
+        "ଜଳାଭାବ ଜନିତ ମରୁଡ଼ି",
+        "ଫସଲ ହାନି ଜନିତ ମରୁଡ଼ି",
+        "ପାଗ ଜନିତ ମରୁଡ଼ି",
+        "ଅର୍ଥନୈତିକ ମରୁଡ଼ି"
+      ],
+      "answerIndex": 2,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଗ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Verified against PP p.958 (meteorological drought / ପାଗ ଜନିତ ମରୁଡ଼ି)."
+    },
+    {
+      "id": "geo-ch9-biparti-q32",
+      "num": 32,
+      "question": "ବୃଷ୍ଟିପାତର ପରିମାଣ ଯଥେଷ୍ଟ କମିଗଲେ ଫସଲ ବା ଶସ୍ୟହାନି ହୋଇଥାଏ, ଏହାକୁ କେଉଁ ମରୁଡ଼ି ଭାବେ ଜଣାଯାଏ ?",
+      "options": [
+        "ଜଳାଭାବ ଜନିତ ମରୁଡ଼ି",
+        "ଫସଲ ହାନି ଜନିତ ମରୁଡ଼ି",
+        "ପାଗ ଜନିତ ମରୁଡ଼ି",
+        "ଅର୍ଥନୈତିକ ମରୁଡ଼ି"
+      ],
+      "answerIndex": 1,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଖ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Verified against PP p.958 (agricultural drought / ଫସଲ ହାନି ଜନିତ ମରୁଡ଼ି)."
+    },
+    {
+      "id": "geo-ch9-biparti-q33",
+      "num": 33,
+      "question": "ଭାରତରେ ଶତକଡ଼ା ପ୍ରାୟ କେତେ ଭାଗ ଅଞ୍ଚଳ ମରୁଡ଼ି ପ୍ରବଣ ଭାବେ ଜଣାଯାଏ ?",
+      "options": [
+        "ପ୍ରାୟ ୬୮ ଭାଗ",
+        "ପ୍ରାୟ ୩୮ ଭାଗ",
+        "ପ୍ରାୟ ୫୦ ଭାଗ",
+        "ପ୍ରାୟ ୬୦ ଭାଗ"
+      ],
+      "answerIndex": 0,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "କ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Verified: ~68% of India's cultivable area is vulnerable to drought (NDMA / standard textbook figure)."
+    },
+    {
+      "id": "geo-ch9-biparti-q34",
+      "num": 34,
+      "question": "ଭାରତବର୍ଷରେ ମରୁଡ଼ିର ତୀବ୍ରତା ସାଧାରଣତଃ କାହାଦ୍ୱାରା ପ୍ରଭାବିତ ହୋଇଥାଏ ?",
+      "options": [
+        "ବର୍ଷା ଋତୁରେ କମ୍ ବୃଷ୍ଟିପାତ",
+        "ବର୍ଷା ଋତୁରେ ଅଧିକ ବୃଷ୍ଟିପାତ",
+        "ଅଧିକ ଉତ୍ତାପ ବୃଦ୍ଧି",
+        "ମୌସୁମୀ ବାୟୁର ଆଗମନ"
+      ],
+      "answerIndex": 0,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "କ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Verified: Deficient monsoon rainfall."
+    },
+    {
+      "id": "geo-ch9-biparti-q35",
+      "num": 35,
+      "question": "ମରୁଡ଼ିର ପ୍ରଭାବ ପ୍ରଥମେ କାହା ଉପରେ ପଡ଼ିଥାଏ ?",
+      "options": [
+        "ସ୍ୱାସ୍ଥ୍ୟ",
+        "ବାଣିଜ୍ୟ",
+        "ବୃଷ୍ଟିପାତ",
+        "କୃଷି"
+      ],
+      "answerIndex": 3,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଘ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Verified: Agriculture (କୃଷି)."
+    },
+    {
+      "id": "geo-ch9-biparti-q36",
+      "num": 36,
+      "question": "ଓଡ଼ିଶାରେ ନ'ଅଙ୍କ ଦୁର୍ଭିକ୍ଷ କେଉଁ ମସିହାରେ ହୋଇଥିଲା ?",
+      "options": [
+        "୧୮୬୦",
+        "୧୯୬୦",
+        "୧୮୬୬",
+        "୧୯୬୬"
+      ],
+      "answerIndex": 2,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଗ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Verified: The Great Odisha Famine (Na'anka Durbhiksha) occurred in 1866."
+    },
+    {
+      "id": "geo-ch9-biparti-q37",
+      "num": 37,
+      "question": "ନ'ଅଙ୍କ ଦୁର୍ଭିକ୍ଷ ଦ୍ୱାରା ଉପକୂଳ ଓଡ଼ିଶାର ପ୍ରାୟ କେତେ ଲୋକଙ୍କ ମୃତ୍ୟୁ ହୋଇଥିଲା ?",
+      "options": [
+        "୧୦ ଲକ୍ଷରୁ ଊର୍ଦ୍ଧ୍ୱ",
+        "୫ ଲକ୍ଷରୁ କମ୍",
+        "ଏକ ଲକ୍ଷ",
+        "୨୦ ଲକ୍ଷ"
+      ],
+      "answerIndex": 0,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "କ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Verified: Over 10 lakh (1 million+) people perished."
+    },
+    {
+      "id": "geo-ch9-biparti-q38",
+      "num": 38,
+      "question": "ବର୍ତ୍ତମାନ ସମୟରେ ଦେଶରେ ଦୁର୍ଭିକ୍ଷ ପଡ଼ିବାର ଆଶଙ୍କା କମ୍ କାହିଁକି ?",
+      "options": [
+        "ପ୍ରଚୁର ଖାଦ୍ୟଶସ୍ୟ ସଞ୍ଚିତ",
+        "ପ୍ରଚୁର ଉତ୍ପାଦନ",
+        "ବଣ୍ଟନ ବ୍ୟବସ୍ଥାରେ ତାରତମ୍ୟ",
+        "କେଉଁଟି ନୁହେଁ"
+      ],
+      "answerIndex": 0,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "କ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Minor typo fix ('ଦେଶର' → 'ଦେଶରେ'). Verified: Large buffer food grain stocks (FCI/PDS)."
+    },
+    {
+      "id": "geo-ch9-biparti-q39",
+      "num": 39,
+      "question": "ଓଡ଼ିଶାର ମରୁଡ଼ି ପ୍ରବଣ ଅଞ୍ଚଳ ମଧ୍ୟରୁ କେଉଁଟି ଭିନ୍ନ ?",
+      "options": [
+        "କଟକ",
+        "କଳାହାଣ୍ଡି",
+        "ବଲାଙ୍ଗିର",
+        "କୋରାପୁଟ"
+      ],
+      "answerIndex": 0,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "କ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Verified: Kalahandi, Balangir, and Koraput (KBK) are drought-prone; Cuttack is a coastal/flood-prone district."
+    },
+    {
+      "id": "geo-ch9-biparti-q40",
+      "num": 40,
+      "question": "ଦେଶର ପ୍ରାୟ କେତେ ଅଂଶ ଅଞ୍ଚଳରେ ବର୍ଷକୁ ୭୫ ସେ.ମି. ରୁ କମ୍ ବୃଷ୍ଟିପାତ ଯୋଗୁଁ ମରୁଡ଼ି ପ୍ରବଣ ଭାବେ ଜଣାଯାଏ ?",
+      "options": [
+        "ଅଧା ଅଂଶ",
+        "ଏକ ପଞ୍ଚମାଂଶ",
+        "ଏକ ଚତୁର୍ଥାଂଶ",
+        "ଏକ ତୃତୀୟାଂଶ"
+      ],
+      "answerIndex": 3,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "ଘ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Fixed unit typo in PP ('୭୫୦ ସେ.ମି.' → '୭୫ ସେ.ମି.', i.e. 750 mm). About one-third of India's area receives <75 cm annual rainfall."
+    }
+  ]
+}

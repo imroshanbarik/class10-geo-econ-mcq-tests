@@ -1,0 +1,725 @@
+{
+  "id": "geo-ch7-binirmana",
+  "number": 10,
+  "chapterNum": 7,
+  "lessonNum": null,
+  "titleOdia": "ବିନିର୍ମାଣ ଉଦ୍ୟୋଗ",
+  "titleEn": "Manufacturing Industries",
+  "categoryKey": "geography",
+  "categoryOdia": "ଭୂଗୋଳ",
+  "chapterLabelOdia": "ସପ୍ତମ ଅଧ୍ୟାୟ",
+  "authorOdia": "ସପ୍ତମ ଅଧ୍ୟାୟ · PP 933–935",
+  "sheetTab": "Geo - Manufacturing Industries",
+  "chapterPath": "chapters/geo-ch7-binirmana/",
+  "chapterUrl": "https://imroshanbarik.github.io/class10-geo-econ-mcq-tests/chapters/geo-ch7-binirmana/",
+  "timerMinutes": 41,
+  "youtubeVideoId": "",
+  "youtubeUrl": "https://www.youtube.com/@roshanbarik",
+  "youtubeTitle": "ବିନିର୍ମାଣ ଉଦ୍ୟୋଗ (Manufacturing Industries) — 41 Verified MCQs",
+  "questionCount": 41,
+  "stats": {
+    "fixedFromSource": 8,
+    "answerChangedFromSource": 0,
+    "answerFilledFromTextbook": 0,
+    "authoredFromTextbook": 0
+  },
+  "questions": [
+    {
+      "id": "geo-ch7-binirmana-q1",
+      "num": 1,
+      "question": "କଞ୍ଚାମାଲ ଦୃଷ୍ଟିକୋଣରୁ ବନସ୍ପତି ତେଲ କେଉଁ ଶିଳ୍ପର ଅନ୍ତର୍ଗତ ?",
+      "options": [
+        "ଖଣିଜଭିତ୍ତିକ",
+        "ଜଙ୍ଗଲଭିତ୍ତିକ",
+        "କୃଷିଭିତ୍ତିକ",
+        "ପଶୁଭିତ୍ତିକ"
+      ],
+      "answerIndex": 2,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଗ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Verified against TB p.86 (Agro-based industry)."
+    },
+    {
+      "id": "geo-ch7-binirmana-q2",
+      "num": 2,
+      "question": "ଲୌହ ଓ ଇସ୍ପାତ ପରେ ଭାରତରେ ଦ୍ୱିତୀୟ ଗୁରୁତ୍ୱପୂର୍ଣ୍ଣ ଶିଳ୍ପ କ’ଣ ?",
+      "options": [
+        "ଆଲୁମିନିୟମ୍",
+        "ଭାରୀ ଇଞ୍ଜିନିୟରିଂ",
+        "କାଗଜ",
+        "ଜାହାଜ ନିର୍ମାଣ"
+      ],
+      "answerIndex": 0,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "କ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Verified against TB p.88 (Aluminium industry)."
+    },
+    {
+      "id": "geo-ch7-binirmana-q3",
+      "num": 3,
+      "question": "ମାରୁତି ଉଦ୍ୟୋଗ କେଉଁ ଶିଳ୍ପ ?",
+      "options": [
+        "ରାଷ୍ଟ୍ରାୟତ୍ତ",
+        "ଘରୋଇ",
+        "ଯୌଥ",
+        "ସମବାୟ"
+      ],
+      "answerIndex": 2,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଗ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Verified against TB p.86, which explicitly classifies Maruti Udyog as Joint Sector ('ଯୌଥ' / 'ମିଳିତ ବା ଯୌଥ ଶିଳ୍ପ')."
+    },
+    {
+      "id": "geo-ch7-binirmana-q4",
+      "num": 4,
+      "question": "ସ୍ଥାପନର ସମୟକାଳ ଦୃଷ୍ଟିରୁ କେଉଁଟି ଏକ ଭିନ୍ନ ଲୌହ ଓ ଇସ୍ପାତ କାରଖାନା ?",
+      "options": [
+        "ବୋକାରୋ",
+        "ବର୍ଣ୍ଣପୁର",
+        "ଭିଲାଇ",
+        "ରାଉରକେଲା"
+      ],
+      "answerIndex": 1,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଖ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Verified against TB p.87: Burnpur (IISCO) was set up pre-independence, whereas Rourkela, Bhilai, and Bokaro were all set up post-independence."
+    },
+    {
+      "id": "geo-ch7-binirmana-q5",
+      "num": 5,
+      "question": "ବିହାରର କେଉଁଠାରେ କାଗଜ କଳ ଅଛି ?",
+      "options": [
+        "ନେପାନଗର",
+        "ଡାଲମିଆନଗର",
+        "ବ୍ରଜରାଜନଗର",
+        "ଟିଟାଗଡ଼"
+      ],
+      "answerIndex": 1,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଖ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Verified against TB p.89 (Dalmianagar, Bihar)."
+    },
+    {
+      "id": "geo-ch7-binirmana-q6",
+      "num": 6,
+      "question": "ଭାରତର ସର୍ବପ୍ରଥମ ଲୁହା କାରଖାନା କେଉଁଠାରେ ଅବସ୍ଥିତ ?",
+      "options": [
+        "ରିସ୍ରା",
+        "ମୁମ୍ବାଇ",
+        "ପୋର୍ଟୋନୋଭା",
+        "ଜାମସେଦପୁର"
+      ],
+      "answerIndex": 2,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "ଗ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Fixed Odia typos: 'କାରଖାନ' → 'କାରଖାନା' and option କ 'ରସ୍ପା' → 'ରିସ୍ରା'. Verified answer Porto Novo (1830, Tamil Nadu) against TB p.82 & p.86."
+    },
+    {
+      "id": "geo-ch7-binirmana-q7",
+      "num": 7,
+      "question": "କେଉଁ ଶିଳ୍ପର ସର୍ବଶେଷ ଉତ୍ପାଦ ଅନ୍ୟ ଏକ ଶିଳ୍ପର କଞ୍ଚାମାଲ ରୂପେ ବ୍ୟବହାର ହୋଇଛି ?",
+      "options": [
+        "କ୍ଷୁଦ୍ରଶିଳ୍ପ",
+        "କୁଟୀର ଶିଳ୍ପ",
+        "ଖାଉଟି ଶିଳ୍ପ",
+        "ମୌଳିକ ଶିଳ୍ପ"
+      ],
+      "answerIndex": 3,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଘ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Verified against TB p.84 (Basic industry / ମୌଳିକ ଶିଳ୍ପ)."
+    },
+    {
+      "id": "geo-ch7-binirmana-q8",
+      "num": 8,
+      "question": "ପ୍ରକ୍ରିୟାକରଣ ମାଧ୍ୟମରେ କେଉଁ ଦ୍ରବ୍ୟଟି ଉତ୍ପାଦନ ହୋଇଥାଏ ?",
+      "options": [
+        "କପା",
+        "ଚିନି",
+        "ବକ୍ସାଇଟ୍",
+        "ଲୁହାପଥର"
+      ],
+      "answerIndex": 1,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଖ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Verified against TB p.82 (sugar from sugarcane is a secondary/processed product; others are primary)."
+    },
+    {
+      "id": "geo-ch7-binirmana-q9",
+      "num": 9,
+      "question": "ସ୍ୱାଧୀନତା ପୂର୍ବରୁ କେଉଁ ମସିହାରେ ଭାରତରେ ଲୁହାକାରଖାନା ପ୍ରତିଷ୍ଠା ହୋଇଥିଲା ?",
+      "options": [
+        "1800",
+        "1822",
+        "1830",
+        "1836"
+      ],
+      "answerIndex": 2,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଗ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Verified against TB p.82 & p.86 (Porto Novo iron works, 1830)."
+    },
+    {
+      "id": "geo-ch7-binirmana-q10",
+      "num": 10,
+      "question": "ଭାରତର କେଉଁଠାରେ ପ୍ରଥମ କାର୍ପାସ ଶିଳ୍ପ ପ୍ରତିଷ୍ଠା କରାଯାଇଥିଲା ?",
+      "options": [
+        "ଗୁଜୁରାଟ",
+        "ଦିଗ୍‌ବୋଇ",
+        "ମୁମ୍ବାଇ",
+        "କୋଲକାତା"
+      ],
+      "answerIndex": 2,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଗ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Verified against TB p.82 (Mumbai, 1854)."
+    },
+    {
+      "id": "geo-ch7-binirmana-q11",
+      "num": 11,
+      "question": "ଭାରତର ସର୍ବପ୍ରଥମ କେଉଁ ସ୍ଥାନରେ ଝୋଟ ଶିଳ୍ପ ପ୍ରତିଷ୍ଠା କରାଯାଇଥିଲା ?",
+      "options": [
+        "କୋଲକାତାର ରିସ୍ରା",
+        "ଛତିଶଗଡ଼ର ବାଇଲାଡ଼ିଲା",
+        "ଓଡ଼ିଶାର କେନ୍ଦୁଝର",
+        "ଝାଡ଼ଖଣ୍ଡର ସିଂହଭୂମି"
+      ],
+      "answerIndex": 0,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "କ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Verified against TB p.82 (Rishra near Kolkata, 1855)."
+    },
+    {
+      "id": "geo-ch7-binirmana-q12",
+      "num": 12,
+      "question": "ଆଧୁନିକ ଲୌହ ଶିଳ୍ପର ଭିତ୍ତିପ୍ରସ୍ତର ପଡ଼ିଥିବା ସ୍ଥାନ କେଉଁଠାରେ ଅବସ୍ଥିତ ?",
+      "options": [
+        "କୁଲଟୀ",
+        "ଦୁର୍ଗାପୁର",
+        "ବୋକାରୋ",
+        "ରାଉରକେଲା"
+      ],
+      "answerIndex": 0,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "କ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Verified against TB p.86 (Kulti, West Bengal, 1864)."
+    },
+    {
+      "id": "geo-ch7-binirmana-q13",
+      "num": 13,
+      "question": "କେଉଁଠାରେ ସମ୍ବାଦପତ୍ର ଛପା-କାଗଜ ଉତ୍ପାଦନ କରାଯାଏ ?",
+      "options": [
+        "ହୋସଙ୍ଗାବାଦ",
+        "ନେପାନଗର",
+        "କୋଲକାତା",
+        "ଟିଟାଗଡ଼"
+      ],
+      "answerIndex": 1,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "ଖ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Fixed Odia typo in option କ: source printed 'ହୋମଙ୍ଗାବାଦ' instead of 'ହୋସଙ୍ଗାବାଦ'. Verified answer Nepanagar (MP) against TB p.89."
+    },
+    {
+      "id": "geo-ch7-binirmana-q14",
+      "num": 14,
+      "question": "କେଉଁ ମସିହାରେ ଟିସ୍କୋ ସ୍ଥାପିତ ହେଲା ?",
+      "options": [
+        "1830",
+        "1864",
+        "1905",
+        "1907"
+      ],
+      "answerIndex": 3,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଘ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Verified against TB p.87 (TISCO, Jamshedpur, 1907)."
+    },
+    {
+      "id": "geo-ch7-binirmana-q15",
+      "num": 15,
+      "question": "ଭାରତର କେଉଁ ରାଜ୍ୟରେ ସମସ୍ତ ପ୍ରକାର ରେଳଇଞ୍ଜିନ୍ ତିଆରି ହୁଏ ?",
+      "options": [
+        "ମହାରାଷ୍ଟ୍ର",
+        "ପଶ୍ଚିମବଙ୍ଗ",
+        "ତାମିଲନାଡୁ",
+        "ଆନ୍ଧ୍ରପ୍ରଦେଶ"
+      ],
+      "answerIndex": 1,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଖ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Verified against TB p.89 (Chittaranjan, West Bengal)."
+    },
+    {
+      "id": "geo-ch7-binirmana-q16",
+      "num": 16,
+      "question": "ଉତ୍ତର ପ୍ରଦେଶର କେଉଁଠାରେ ସାମରିକ ବିମାନ ନିର୍ମାଣ କାରଖାନା ରହିଛି ?",
+      "options": [
+        "ମଥୁରା",
+        "ବାରାଣସୀ",
+        "ଆଲ୍ଲାବାଦ",
+        "କାନପୁର"
+      ],
+      "answerIndex": 3,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "ଘ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Added missing possessive suffix ('ଉତ୍ତର ପ୍ରଦେଶ' → 'ଉତ୍ତର ପ୍ରଦେଶର'). Verified against TB p.90 (Kanpur & Lucknow)."
+    },
+    {
+      "id": "geo-ch7-binirmana-q17",
+      "num": 17,
+      "question": "ଗୁଡ଼ଗାଓଁଠାରେ କେଉଁ ଉଦ୍ୟୋଗ ସ୍ଥାପନ ହୋଇଛି ?",
+      "options": [
+        "ଭାରୀ ଇଞ୍ଜିନିୟରିଂ ଶିଳ୍ପ",
+        "ଇସ୍ପାତ ଶିଳ୍ପ",
+        "ମାରୁତି ଉଦ୍ୟୋଗ",
+        "ଆଲୁମିନିୟମ୍ ଶିଳ୍ପ"
+      ],
+      "answerIndex": 2,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଗ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Verified against TB p.90 (Maruti Udyog, Gurgaon)."
+    },
+    {
+      "id": "geo-ch7-binirmana-q18",
+      "num": 18,
+      "question": "କେଉଁ ସ୍ଥାନରେ ଯାତ୍ରୀବାହୀ ରେଳଡ଼ବା ତିଆରି କାରଖାନା ରହିଛି ?",
+      "options": [
+        "ପେରାମ୍ବୁର",
+        "ରାଞ୍ଚି",
+        "ହରିଦ୍ୱାର",
+        "ଚିତ୍ତରଞ୍ଜନ"
+      ],
+      "answerIndex": 0,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "କ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Verified against TB p.89 & p.93 Ex.1(d) (Perambur, Tamil Nadu)."
+    },
+    {
+      "id": "geo-ch7-binirmana-q19",
+      "num": 19,
+      "question": "ଖାଉଟି ଶିଳ୍ପକୁ ଅନ୍ୟ କେଉଁ ଶିଳ୍ପ ନାମରେ ନାମିତ କରାଯାଇଛି ?",
+      "options": [
+        "ମୌଳିକ",
+        "ହାଲୁକା",
+        "ଭାରୀ",
+        "କୁଟୀର"
+      ],
+      "answerIndex": 1,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଖ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Verified against TB p.84 (Light industry / ହାଲୁକା ଶିଳ୍ପ)."
+    },
+    {
+      "id": "geo-ch7-binirmana-q20",
+      "num": 20,
+      "question": "ଭାରତରେ ମୁଣ୍ଡପିଛା କେତେ କି.ଗ୍ରା. ଲୌହଇସ୍ପାତ ବ୍ୟବହୃତ ହେଉଛି ?",
+      "options": [
+        "52 କି.ଗ୍ରା.",
+        "71 କି.ଗ୍ରା.",
+        "42 କି.ଗ୍ରା.",
+        "22 କି.ଗ୍ରା."
+      ],
+      "answerIndex": 1,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଖ",
+      "answerChangedFromSource": false,
+      "verificationNote": "TB p.87 cites the older ~2004 figure of 32 kg/year (not in options). PP updated this question to 71 kg, which matches India's 2019 per-capita steel consumption (~71 kg)."
+    },
+    {
+      "id": "geo-ch7-binirmana-q21",
+      "num": 21,
+      "question": "ଲୁହାକୁ ଶକ୍ତ କରିବା ପାଇଁ ଏଥିରେ କ’ଣ ମିଶାଯାଇଥାଏ ?",
+      "options": [
+        "ନିକେଲ୍ କୋବାଲ୍ଟ",
+        "ସୀସା ଓ ଟିଣ",
+        "ମାଙ୍ଗାନିଜ୍ ଓ କ୍ରୋମାଇଟ୍",
+        "ପ୍ଲାଟିନମ୍ ଓ ସୀସା"
+      ],
+      "answerIndex": 2,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଗ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Verified against TB p.87 (manganese and chromite)."
+    },
+    {
+      "id": "geo-ch7-binirmana-q22",
+      "num": 22,
+      "question": "ଭାରତର ସମସ୍ତ ରାଷ୍ଟ୍ରାୟତ୍ତ ଲୌହଶିଳ୍ପଗୁଡ଼ିକର ପରିଚାଳନା ଦାୟିତ୍ୱ କେଉଁ ସଂସ୍ଥା ବହନ କରୁଛି ?",
+      "options": [
+        "NALCO",
+        "SAIL",
+        "BHEL",
+        "TELCO"
+      ],
+      "answerIndex": 1,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "ଖ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Fixed typos: 'ଲୌହଶିଳ୍ପଗୁଡ଼ିକ' → 'ଲୌହଶିଳ୍ପଗୁଡ଼ିକର' and option ଗ 'BHEI' → 'BHEL'. Verified answer SAIL against TB p.87."
+    },
+    {
+      "id": "geo-ch7-binirmana-q23",
+      "num": 23,
+      "question": "ଭାରତର କେଉଁ କାଗଜ କାରଖାନାରେ ନୋଟ୍ ଛପାକାଗଜ ଉତ୍ପାଦନ ହୁଏ ?",
+      "options": [
+        "ପଶ୍ଚିମବଙ୍ଗର ଟିଟାଗଡ଼",
+        "ମଧ୍ୟପ୍ରଦେଶର ହୋସଙ୍ଗାବାଦ୍",
+        "ବିହାରର ଡାଲମିଆନଗର",
+        "କର୍ଣ୍ଣାଟକର ଭଦ୍ରାବତୀ"
+      ],
+      "answerIndex": 1,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଖ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Verified against TB p.89 (Hoshangabad, MP — currency note paper)."
+    },
+    {
+      "id": "geo-ch7-binirmana-q24",
+      "num": 24,
+      "question": "ବିଦ୍ୟୁତ୍ ଉତ୍ପାଦନ ପାଇଁ ବୃହଦାକାର ଟର୍ବାଇନ୍ ଭାରତରେ କେଉଁଠାରେ ତିଆରି ହୁଏ ?",
+      "options": [
+        "ଝାଡ଼ଖଣ୍ଡର ରାଞ୍ଚି",
+        "ପଶ୍ଚିମବଙ୍ଗର ଦୁର୍ଗାପୁର",
+        "ମଧ୍ୟପ୍ରଦେଶର ଭୋପାଳ",
+        "ଉତ୍ତର ପ୍ରଦେଶର ଲକ୍ଷ୍ନୌ"
+      ],
+      "answerIndex": 2,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଗ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Verified against TB p.89 (BHEL Bhopal and Haridwar)."
+    },
+    {
+      "id": "geo-ch7-binirmana-q25",
+      "num": 25,
+      "question": "ଅଶୋକ ଲେଲାଣ୍ଡ୍ ଟ୍ରକ୍ କାରଖାନା କେଉଁଠାରେ ଅଛି ?",
+      "options": [
+        "ଚେନ୍ନାଇ",
+        "ପୁଣେ",
+        "ଦିଲ୍ଲୀ",
+        "ଚଣ୍ଡିଗଡ଼"
+      ],
+      "answerIndex": 0,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "କ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Fixed spacing typo 'ଅଶୋକ ଲେ ଲ୍ୟାଣ୍ଡ୍' → 'ଅଶୋକ ଲେଲାଣ୍ଡ୍'. Verified against TB p.90 (Chennai)."
+    },
+    {
+      "id": "geo-ch7-binirmana-q26",
+      "num": 26,
+      "question": "ଭାରତୀୟ ସ୍ଥଳସେନାର ଶକ୍ତିମାନ ଟ୍ରକ୍, ନିଶାନ ଓ ଜୋଙ୍ଗାଜିପ କେଉଁଠାରେ ତିଆରି ହୁଏ ?",
+      "options": [
+        "ଲକ୍ଷ୍ନୌ",
+        "ଜବଲପୁର",
+        "ବିଳାସପୁର",
+        "କୋହ୍ଲାପୁର"
+      ],
+      "answerIndex": 1,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଖ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Verified against TB p.90 (Jabalpur)."
+    },
+    {
+      "id": "geo-ch7-binirmana-q27",
+      "num": 27,
+      "question": "ଭାରତରେ କେତେଗୋଟି ସଫ୍ଟୱେୟାର ଟେକ୍ନୋଲୋଜି ପାର୍କ (Software Technology Park) ସ୍ଥାପନ କରାଯାଇଛି ?",
+      "options": [
+        "10",
+        "12",
+        "16",
+        "36"
+      ],
+      "answerIndex": 3,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "ଘ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Cleaned duplicated word 'ପାର୍କ' from PP phrasing. Note: older TB p.91 cites 18 STPs (not in options), current STPI centres exceed 67 (PIB 2025); 36 is the source-updated answer among the given options."
+    },
+    {
+      "id": "geo-ch7-binirmana-q28",
+      "num": 28,
+      "question": "ଦେଶର ଶିଳ୍ପ ଅଭିବୃଦ୍ଧି ହାରକୁ ଅନୁଧ୍ୟାନ କରିବା ପାଇଁ କେଉଁ ସଂସ୍ଥା ଗଠିତ ହୋଇଛି ?",
+      "options": [
+        "CBI",
+        "IPED",
+        "NMCC",
+        "IIC"
+      ],
+      "answerIndex": 2,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଗ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Verified against TB p.91 (NMCC — National Manufacturing Competitiveness Council)."
+    },
+    {
+      "id": "geo-ch7-binirmana-q29",
+      "num": 29,
+      "question": "କାଗଜ ଶିଳ୍ପକୁ କେଉଁ ପ୍ରକାର ଶିଳ୍ପର ମାନ୍ୟତା ଦିଆଯାଇଛି ?",
+      "options": [
+        "କୃଷିଭିତ୍ତିକ",
+        "ଜଙ୍ଗଲଭିତ୍ତିକ",
+        "ପଶୁଭିତ୍ତିକ",
+        "ଖଣିଜଭିତ୍ତିକ"
+      ],
+      "answerIndex": 1,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଖ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Verified against TB p.88 (Forest-based industry)."
+    },
+    {
+      "id": "geo-ch7-binirmana-q30",
+      "num": 30,
+      "question": "ବକ୍ସାଇଟ୍ କେଉଁ ଉଦ୍ୟୋଗର କଞ୍ଚାମାଲ ରୂପେ ବ୍ୟବହୃତ ହୁଏ ?",
+      "options": [
+        "ଲୁହା",
+        "ଆଲୁମିନିୟମ୍",
+        "ତମ୍ବା",
+        "ସିମେଣ୍ଟ"
+      ],
+      "answerIndex": 1,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଖ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Verified against TB p.88 & p.93 Ex.1(a) (Aluminium)."
+    },
+    {
+      "id": "geo-ch7-binirmana-q31",
+      "num": 31,
+      "question": "କେଉଁ ସଂସ୍ଥାଟି ଲୌହଇସ୍ପାତ ଉତ୍ପାଦନ ସହ ସମ୍ପୃକ୍ତ ?",
+      "options": [
+        "SAIL",
+        "OIL",
+        "NALCO",
+        "BALCO"
+      ],
+      "answerIndex": 0,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "କ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Verified against TB p.87 & p.93 Ex.1(b) (SAIL)."
+    },
+    {
+      "id": "geo-ch7-binirmana-q32",
+      "num": 32,
+      "question": "କେଉଁଟି ଏକ ରାଷ୍ଟ୍ରାୟତ୍ତ ସଂସ୍ଥା ନୁହେଁ ?",
+      "options": [
+        "SAIL",
+        "TISCO",
+        "NALCO",
+        "IDCO"
+      ],
+      "answerIndex": 1,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଖ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Verified against TB p.87 & p.93 Ex.1(c) (TISCO is private sector)."
+    },
+    {
+      "id": "geo-ch7-binirmana-q33",
+      "num": 33,
+      "question": "ମହେନ୍ଦ୍ରା ଓ ମହେନ୍ଦ୍ରା କେଉଁ ପ୍ରକାର ଯାନ ନିର୍ମାଣ କରିଥାଏ ?",
+      "options": [
+        "ଦୁଇଚକିଆ",
+        "ତିନିଚକିଆ",
+        "ଚାରିଚକିଆ",
+        "ଆଠ ଚକିଆ"
+      ],
+      "answerIndex": 2,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଗ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Verified against TB p.90 (four-wheelers / ଚାରିଚକିଆ)."
+    },
+    {
+      "id": "geo-ch7-binirmana-q34",
+      "num": 34,
+      "question": "କେଉଁଥିରେ ମଜୁରୀ ଭୋଗୀ ଶ୍ରମିକ ନ ଥାନ୍ତି ?",
+      "options": [
+        "କ୍ଷୁଦ୍ରଶିଳ୍ପ",
+        "କୁଟୀର ଶିଳ୍ପ",
+        "ମୌଳିକ ଶିଳ୍ପ",
+        "ଖାଉଟି ଶିଳ୍ପ"
+      ],
+      "answerIndex": 1,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଖ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Verified against TB p.84 (Cottage industry / କୁଟୀର ଶିଳ୍ପ)."
+    },
+    {
+      "id": "geo-ch7-binirmana-q35",
+      "num": 35,
+      "question": "କେଉଁ ମସିହାରେ ଭାରତରେ ସର୍ବପ୍ରଥମେ ଯନ୍ତ୍ରଦ୍ୱାରା କାଗଜ ପ୍ରସ୍ତୁତ ହୋଇଥିଲା ?",
+      "options": [
+        "1860",
+        "1880",
+        "1904",
+        "1923"
+      ],
+      "answerIndex": 0,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "କ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Verified verbatim against TB p.88 (states 1860). (Historical note: early Serampore paper-mill attempts began in 1812/1832 and Bally Paper Mills in 1867.)"
+    },
+    {
+      "id": "geo-ch7-binirmana-q36",
+      "num": 36,
+      "question": "ରୁଷିଆ ସହାୟତାରେ କେଉଁ ସ୍ଥାନରେ ଲୌହଇସ୍ପାତ କାରଖାନା ପ୍ରତିଷ୍ଠା କରାଯାଇଥିଲା ?",
+      "options": [
+        "ଦୁର୍ଗାପୁର",
+        "ଭିଲାଇ",
+        "ବୋକାରୋ",
+        "ରାଉରକେଲା"
+      ],
+      "answerIndex": 2,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଗ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Verified verbatim against TB p.87 wording: TB writes 'ରୁଷିଆ ସହାୟତାରେ' for Bokaro and 'ତତ୍କାଳୀନ ସୋଭିଏତ୍ ରୁଷ୍ ସହାୟତାରେ' for Bhilai (both received Soviet/Russian assistance)."
+    },
+    {
+      "id": "geo-ch7-binirmana-q37",
+      "num": 37,
+      "question": "କେଉଁ ସଂସ୍ଥା ପରିବେଶ ସଂରକ୍ଷଣ ପାଇଁ ବିଭିନ୍ନ ବ୍ୟବସ୍ଥାମାନ ଗ୍ରହଣ କରିଛି ?",
+      "options": [
+        "TISCO",
+        "NALCO",
+        "TECO",
+        "NTPC"
+      ],
+      "answerIndex": 3,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଘ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Verified against TB p.92 (NTPC)."
+    },
+    {
+      "id": "geo-ch7-binirmana-q38",
+      "num": 38,
+      "question": "କେବେଠାରୁ ଆମ ଦେଶରେ ବିନିର୍ମାଣ ଉଦ୍ୟୋଗର ବିକାଶ ଓ ପ୍ରସାର ଆରମ୍ଭ ହୋଇଛି ?",
+      "options": [
+        "1915",
+        "1951",
+        "1956",
+        "1974"
+      ],
+      "answerIndex": 1,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଖ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Verified against TB p.82 (1951, start of the First Five-Year Plan)."
+    },
+    {
+      "id": "geo-ch7-binirmana-q39",
+      "num": 39,
+      "question": "ନିମ୍ନରେ ଦିଆଯାଇଥିବା ସ୍ଥାନମାନଙ୍କ ମଧ୍ୟରେ କେଉଁ ସ୍ଥାନରେ ଯାତ୍ରୀବାହୀ ରେଳଡ଼ବା ତିଆରି ହୁଏ ?",
+      "options": [
+        "କପୁରତାଲା",
+        "ବାରାଣସୀ",
+        "ପେରାମ୍ବୁର",
+        "କୋଲକାତା"
+      ],
+      "answerIndex": 2,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଗ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Verified against TB p.89 & p.93 Ex.1(d) (names Perambur, Tamil Nadu). (Note: factually RCF Kapurthala also manufactures passenger coaches, though the textbook names only Perambur.)"
+    },
+    {
+      "id": "geo-ch7-binirmana-q40",
+      "num": 40,
+      "question": "ଭାରତର ପ୍ରଥମ ବନ୍ଦର ଭିତ୍ତିକ ଲୌହ ଇସ୍ପାତ କାରଖାନାର ନାମ କ’ଣ ?",
+      "options": [
+        "ବିଶାଖାପାଟଣା",
+        "ମୁମ୍ବାଇ",
+        "କୋଲକାତା",
+        "ପାରାଦ୍ୱୀପ"
+      ],
+      "answerIndex": 0,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "କ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Fixed spacing typo 'ବିଶାଖା ପାଟଣା' → 'ବିଶାଖାପାଟଣା'. Verified against TB p.87 (Visakhapatnam)."
+    },
+    {
+      "id": "geo-ch7-binirmana-q41",
+      "num": 41,
+      "question": "କେଉଁ ମସିହାରେ ଭାରତରେ ପ୍ରଥମ କାର୍ପାସ ଶିଳ୍ପ ସ୍ଥାପିତ ହୋଇଥିଲା ?",
+      "options": [
+        "1950",
+        "1800",
+        "1856",
+        "1854"
+      ],
+      "answerIndex": 3,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "ଘ",
+      "answerChangedFromSource": false,
+      "verificationNote": "FIXED 100-YEAR SOURCE TYPO: PP printed option (d) as '1954' instead of '1854'. Verified against TB p.82 & historically (India's first cotton mill was established in Mumbai in 1854)."
+    }
+  ]
+}

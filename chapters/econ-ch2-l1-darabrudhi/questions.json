@@ -1,0 +1,453 @@
+{
+  "id": "econ-ch2-l1-darabrudhi",
+  "number": 14,
+  "chapterNum": 2,
+  "lessonNum": 1,
+  "titleOdia": "ଦରବୃଦ୍ଧି",
+  "titleEn": "Price Rise",
+  "categoryKey": "economics",
+  "categoryOdia": "ଅର୍ଥନୀତି",
+  "chapterLabelOdia": "ଦ୍ଵିତୀୟ ଅଧ୍ୟାୟ (ପ୍ରଥମ ପାଠ)",
+  "authorOdia": "ଦ୍ଵିତୀୟ ଅଧ୍ୟାୟ (ପ୍ରଥମ ପାଠ) · TB 101–103 / PP 917–922",
+  "sheetTab": "Econ - Price Rise",
+  "chapterPath": "chapters/econ-ch2-l1-darabrudhi/",
+  "chapterUrl": "https://imroshanbarik.github.io/class10-geo-econ-mcq-tests/chapters/econ-ch2-l1-darabrudhi/",
+  "timerMinutes": 25,
+  "youtubeVideoId": "",
+  "youtubeUrl": "https://www.youtube.com/@roshanbarik",
+  "youtubeTitle": "ଦରବୃଦ୍ଧି (Price Rise) — 25 Verified MCQs",
+  "questionCount": 25,
+  "stats": {
+    "fixedFromSource": 0,
+    "answerChangedFromSource": 0,
+    "answerFilledFromTextbook": 0,
+    "authoredFromTextbook": 25
+  },
+  "questions": [
+    {
+      "id": "econ-ch2-l1-darabrudhi-q1",
+      "num": 1,
+      "question": "ଆବଶ୍ୟକୀୟ ସାମଗ୍ରୀ ଓ ସେବାର ଦରଦାମରେ କ୍ରମାଗତ ବୃଦ୍ଧିହାରକୁ କ’ଣ କୁହାଯାଏ ?",
+      "options": [
+        "ଦରବୃଦ୍ଧି ବା ମୁଦ୍ରାସ୍ଫୀତି",
+        "ମୁଦ୍ରା ସଙ୍କୋଚନ",
+        "ଦାରିଦ୍ର୍ୟ",
+        "ବେକାରୀ"
+      ],
+      "answerIndex": 0,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "authored",
+      "answerChangedFromSource": false,
+      "verificationNote": "PP p.917 ଓ p.919: ସାମଗ୍ରୀ ଓ ସେବାର ଦରଦାମ କ୍ରମାଗତ ବୃଦ୍ଧିହାରକୁ ଦରବୃଦ୍ଧି ବା ମୁଦ୍ରାସ୍ଫୀତି କୁହାଯାଏ।"
+    },
+    {
+      "id": "econ-ch2-l1-darabrudhi-q2",
+      "num": 2,
+      "question": "ସାଧାରଣତଃ ଦରବୃଦ୍ଧି କେତୋଟି ପଦ୍ଧତିରେ ନିରୂପଣ କରାଯାଇଥାଏ ?",
+      "options": [
+        "ଗୋଟିଏ",
+        "ଦୁଇଟି",
+        "ତିନୋଟି",
+        "ଚାରୋଟି"
+      ],
+      "answerIndex": 1,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "authored",
+      "answerChangedFromSource": false,
+      "verificationNote": "TB p.101 ଓ Model Set 1 Q22: ପାଇକାରୀ ଦରସୂଚକ ଓ ଖାଉଟି ଦରସୂଚକ (2 ଟି)।"
+    },
+    {
+      "id": "econ-ch2-l1-darabrudhi-q3",
+      "num": 3,
+      "question": "ପାଠ୍ୟପୁସ୍ତକ ଅନୁଯାୟୀ ଆମ ଦେଶରେ ପ୍ରାୟ କେତେଗୋଟି ଦ୍ରବ୍ୟକୁ ପାଇକାରୀ ଦରସୂଚକ (WPI) ପ୍ରସ୍ତୁତ କରିବା ପାଇଁ ବ୍ୟବହାର କରାଯାଏ ?",
+      "options": [
+        "360 ଟି",
+        "420 ଟି",
+        "460 ଟି",
+        "560 ଟି"
+      ],
+      "answerIndex": 2,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "authored",
+      "answerChangedFromSource": false,
+      "verificationNote": "TB p.101 ଓ Model Set 3 Q22: 460 ଟି ଦ୍ରବ୍ୟ (PP p.917 ରେ 470 ଲେଖାଅଛି, TB ତଥ୍ୟ 460 ପ୍ରାମାଣିକ)।"
+    },
+    {
+      "id": "econ-ch2-l1-darabrudhi-q4",
+      "num": 4,
+      "question": "ଦରସୂଚକ ଆକଳନରେ ଏକ ନିର୍ଦ୍ଦିଷ୍ଟ ମୂଳ ବର୍ଷର ଦରସୂଚକକୁ କେତେ ବୋଲି ଧରାଯାଏ ?",
+      "options": [
+        "10",
+        "50",
+        "150",
+        "100"
+      ],
+      "answerIndex": 3,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "authored",
+      "answerChangedFromSource": false,
+      "verificationNote": "TB p.101: ଏକ ନିର୍ଦ୍ଦିଷ୍ଟ ବର୍ଷରେ ଯାହା ଆକଳନ କରାଯାଏ ତାକୁ 100 ବୋଲି ଧରାଯାଏ।"
+    },
+    {
+      "id": "econ-ch2-l1-darabrudhi-q5",
+      "num": 5,
+      "question": "ଯଦି ମୂଳ ବର୍ଷ ତୁଳନାରେ ପର ବର୍ଷ ବିଭିନ୍ନ ଦ୍ରବ୍ୟ ଓ ସେବାର ମୂଲ୍ୟରେ 25 ପ୍ରତିଶତ ବୃଦ୍ଧି ହୁଏ, ତେବେ ଦରସୂଚକ କେତେ ହେବ ?",
+      "options": [
+        "75",
+        "125",
+        "100",
+        "150"
+      ],
+      "answerIndex": 1,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "authored",
+      "answerChangedFromSource": false,
+      "verificationNote": "TB p.101: ମୂଳ ବର୍ଷର 100 ରୁ 25% ବୃଦ୍ଧି ପାଇ ଦରସୂଚକ 125 ହେବ।"
+    },
+    {
+      "id": "econ-ch2-l1-darabrudhi-q6",
+      "num": 6,
+      "question": "ଦେଶର ପାଇକାରୀ ଦରସୂଚକ ବୃଦ୍ଧି ପାଇଲେ ଏହା କେଉଁ କ୍ଷେତ୍ରରେ ପ୍ରତିକୂଳ ପ୍ରଭାବ ପକାଇଥାଏ ?",
+      "options": [
+        "ଉତ୍ପାଦନ କ୍ଷେତ୍ରରେ",
+        "କ୍ରୀଡ଼ା କ୍ଷେତ୍ରରେ",
+        "ପର୍ଯ୍ୟଟନ କ୍ଷେତ୍ରରେ",
+        "ପ୍ରତିରକ୍ଷା କ୍ଷେତ୍ରରେ"
+      ],
+      "answerIndex": 0,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "authored",
+      "answerChangedFromSource": false,
+      "verificationNote": "TB p.101 ଓ PP p.917: ପାଇକାରୀ ଦରସୂଚକ ବୃଦ୍ଧି ଉତ୍ପାଦନ କ୍ଷେତ୍ରରେ ପ୍ରତିକୂଳ ପ୍ରଭାବ ପକାଇଥାଏ।"
+    },
+    {
+      "id": "econ-ch2-l1-darabrudhi-q7",
+      "num": 7,
+      "question": "ଖାଉଟି ଦରସୂଚକ (CPI) ସାଧାରଣତଃ କାହା ଦ୍ୱାରା ବ୍ୟବହୃତ ଦ୍ରବ୍ୟକୁ ନେଇ ପ୍ରସ୍ତୁତ କରାଯାଏ ?",
+      "options": [
+        "ଶିଳ୍ପପତି ଗୋଷ୍ଠୀ",
+        "ବିଦେଶୀ ପର୍ଯ୍ୟଟକ",
+        "ଶ୍ରମିକ ଗୋଷ୍ଠୀ ଓ ସାଧାରଣ ଖାଉଟି",
+        "ମହାଜନ ଗୋଷ୍ଠୀ"
+      ],
+      "answerIndex": 2,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "authored",
+      "answerChangedFromSource": false,
+      "verificationNote": "TB p.101: ଏହା ସାଧାରଣତଃ ବିଭିନ୍ନ ଶ୍ରମିକଗୋଷ୍ଠୀ ବ୍ୟବହାର କରୁଥିବା ଦ୍ରବ୍ୟକୁ ନେଇ ପ୍ରସ୍ତୁତ ହୁଏ।"
+    },
+    {
+      "id": "econ-ch2-l1-darabrudhi-q8",
+      "num": 8,
+      "question": "ବଜାରରେ କୌଣସି ସାମଗ୍ରୀର ଯୋଗାଣ ଅପେକ୍ଷା ଚାହିଦା ଅଧିକ ହେଲେ କି ପ୍ରକାର ପରିସ୍ଥିତି ସୃଷ୍ଟି ହୁଏ ?",
+      "options": [
+        "ଦର ହ୍ରାସ",
+        "ମୁଦ୍ରା ସଙ୍କୋଚନ",
+        "ଦ୍ରବ୍ୟର ଅତିରିକ୍ତ ଯୋଗାଣ",
+        "ଦରବୃଦ୍ଧି"
+      ],
+      "answerIndex": 3,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "authored",
+      "answerChangedFromSource": false,
+      "verificationNote": "TB p.101: ଚାହିଦା ଅନୁଯାୟୀ ପର୍ଯ୍ୟାପ୍ତ ଯୋଗାଣ ସମ୍ଭବ ନ ହେଲେ ଦ୍ରବ୍ୟର ମୂଲ୍ୟ ବୃଦ୍ଧି ଘଟିଥାଏ।"
+    },
+    {
+      "id": "econ-ch2-l1-darabrudhi-q9",
+      "num": 9,
+      "question": "ବେଆଇନ ଭାବେ ଦ୍ରବ୍ୟକୁ ମହଜୁଦ ରଖି ବଜାରରେ କୃତ୍ରିମ ଅଭାବ ସୃଷ୍ଟି କରୁଥିବା ବ୍ୟକ୍ତିଙ୍କୁ କ’ଣ କୁହାଯାଏ ?",
+      "options": [
+        "ଉତ୍ପାଦକ",
+        "ମହଜୁଦକାରୀ",
+        "ଉପଭୋକ୍ତା",
+        "ବିତରକ"
+      ],
+      "answerIndex": 1,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "authored",
+      "answerChangedFromSource": false,
+      "verificationNote": "TB p.101–102: ମହଜୁଦକାରୀ ଓ କଳାବଜାରୀମାନେ କୃତ୍ରିମ ଅଭାବ ସୃଷ୍ଟି କରନ୍ତି।"
+    },
+    {
+      "id": "econ-ch2-l1-darabrudhi-q10",
+      "num": 10,
+      "question": "କେଉଁ ପ୍ରକାରର ଦରବୃଦ୍ଧି ଦେଶର ଅର୍ଥନୀତି ପାଇଁ ମଙ୍ଗଳକର ହୋଇଥାଏ ?",
+      "options": [
+        "ସ୍ୱଳ୍ପ ଦରବୃଦ୍ଧି",
+        "ଅତ୍ୟଧିକ ଦରବୃଦ୍ଧି",
+        "କୃତ୍ରିମ ଦରବୃଦ୍ଧି",
+        "କଳାବଜାରୀ ଦରବୃଦ୍ଧି"
+      ],
+      "answerIndex": 0,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "authored",
+      "answerChangedFromSource": false,
+      "verificationNote": "TB p.102 ଓ PP p.918: ସ୍ୱଳ୍ପ ଦରବୃଦ୍ଧି ଉତ୍ପାଦନକାରୀଙ୍କୁ ଉତ୍ସାହିତ କରେ ଓ ଶ୍ରମିକଙ୍କ ମଜୁରୀ ବୃଦ୍ଧିରେ ସହାୟକ ହୁଏ।"
+    },
+    {
+      "id": "econ-ch2-l1-darabrudhi-q11",
+      "num": 11,
+      "question": "ଉତ୍ପାଦନ କ୍ଷେତ୍ରରେ କଞ୍ଚାମାଲର ଦର, ଶ୍ରମିକ ମଜୁରୀ ଓ ମାଲ ପରିବହନ ଖର୍ଚ୍ଚ ବୃଦ୍ଧି ପାଇଲେ କ’ଣ ଘଟେ ?",
+      "options": [
+        "ଦ୍ରବ୍ୟର ମୂଲ୍ୟ କମିଯାଏ",
+        "ଚାହିଦା ଶୂନ୍ୟ ହୁଏ",
+        "ଦ୍ରବ୍ୟ ଓ ସେବାର ଦର ବୃଦ୍ଧି ହୁଏ",
+        "କର ଛାଡ଼ ମିଳେ"
+      ],
+      "answerIndex": 2,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "authored",
+      "answerChangedFromSource": false,
+      "verificationNote": "TB p.101: ଉତ୍ପାଦନ ଖର୍ଚ୍ଚ ବୃଦ୍ଧି ହେଲେ ଦ୍ରବ୍ୟ ଓ ସେବାର ଦର ବୃଦ୍ଧି ହୁଏ।"
+    },
+    {
+      "id": "econ-ch2-l1-darabrudhi-q12",
+      "num": 12,
+      "question": "ଦରବୃଦ୍ଧି ନିୟନ୍ତ୍ରଣ କରିବା ପାଇଁ ସରକାର ମୁଖ୍ୟତଃ କେତେ ପ୍ରକାର ପଦକ୍ଷେପ ଗ୍ରହଣ କରିଥାଆନ୍ତି ?",
+      "options": [
+        "ଦୁଇ ପ୍ରକାର",
+        "ତିନି ପ୍ରକାର",
+        "ପାଞ୍ଚ ପ୍ରକାର",
+        "ଚାରି ପ୍ରକାର"
+      ],
+      "answerIndex": 3,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "authored",
+      "answerChangedFromSource": false,
+      "verificationNote": "TB p.102 ଓ PP p.918: ମୁଦ୍ରାଗତ ପ୍ରତିକାର, ରାଜସ୍ୱ ସଂକ୍ରାନ୍ତ ପ୍ରତିକାର, ସାଧାରଣ ବଣ୍ଟନ ବ୍ୟବସ୍ଥା ଓ ଶାସନଗତ ଦର ବ୍ୟବସ୍ଥା।"
+    },
+    {
+      "id": "econ-ch2-l1-darabrudhi-q13",
+      "num": 13,
+      "question": "ଭାରତର ସର୍ବୋଚ୍ଚ ବ୍ୟାଙ୍କ କିଏ ?",
+      "options": [
+        "ଷ୍ଟେଟ୍ ବ୍ୟାଙ୍କ ଅଫ୍ ଇଣ୍ଡିଆ",
+        "ଭାରତୀୟ ରିଜର୍ଭ ବ୍ୟାଙ୍କ",
+        "ପଞ୍ଜାବ ନ୍ୟାସନାଲ ବ୍ୟାଙ୍କ",
+        "ୟୁନିୟନ ବ୍ୟାଙ୍କ"
+      ],
+      "answerIndex": 1,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "authored",
+      "answerChangedFromSource": false,
+      "verificationNote": "TB p.102 ଓ TB p.103 ପ୍ରଶ୍ନାବଳୀ: ଭାରତୀୟ ରିଜର୍ଭ ବ୍ୟାଙ୍କ (RBI) ଦେଶର ସର୍ବୋଚ୍ଚ ବ୍ୟାଙ୍କ।"
+    },
+    {
+      "id": "econ-ch2-l1-darabrudhi-q14",
+      "num": 14,
+      "question": "ଦେଶରେ ଦରବୃଦ୍ଧି ସମୟରେ ମୁଦ୍ରା ପ୍ରଚଳନକୁ ସଙ୍କୁଚିତ କରିବାର କ୍ଷମତା କାହାର ଥାଏ ?",
+      "options": [
+        "ଭାରତୀୟ ରିଜର୍ଭ ବ୍ୟାଙ୍କ",
+        "ରାଷ୍ଟ୍ରପତି",
+        "ସର୍ବୋଚ୍ଚ ନ୍ୟାୟାଳୟ",
+        "ଯୋଜନା କମିଶନ"
+      ],
+      "answerIndex": 0,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "authored",
+      "answerChangedFromSource": false,
+      "verificationNote": "TB p.102 ଓ Model Set 1 Q22 (p-130): ମୁଦ୍ରାଗତ ପ୍ରତିକାରରେ RBI ମୁଦ୍ରା ପ୍ରଚଳନକୁ ସଙ୍କୁଚିତ କରିଥାଏ।"
+    },
+    {
+      "id": "econ-ch2-l1-darabrudhi-q15",
+      "num": 15,
+      "question": "ରାଜସ୍ୱ ସଂକ୍ରାନ୍ତ ପ୍ରତିକାର ମାଧ୍ୟମରେ ସରକାର ଦରବୃଦ୍ଧି ରୋକିବା ପାଇଁ କାହା ଉପରେ ବିଭିନ୍ନ ଟିକସ ବସାଇଥାଆନ୍ତି ?",
+      "options": [
+        "ଦାରିଦ୍ର୍ୟ ସୀମାରେଖା ତଳର ଲୋକଙ୍କ ଉପରେ",
+        "ଭୂମିହୀନ କୃଷକଙ୍କ ଉପରେ",
+        "ଉଚ୍ଚ ଆୟକାରୀ ଓ ବିଭିନ୍ନ ଖାଉଟି ଦ୍ରବ୍ୟ ଉପରେ",
+        "ଛାତ୍ରଛାତ୍ରୀଙ୍କ ଉପରେ"
+      ],
+      "answerIndex": 2,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "authored",
+      "answerChangedFromSource": false,
+      "verificationNote": "TB p.102: ଟିକସ ଯୋଗୁଁ ବଳକା ଆୟ ଓ କ୍ରୟଶକ୍ତି କମିଯାଇ ଦରବୃଦ୍ଧି ନିୟନ୍ତ୍ରିତ ହୁଏ।"
+    },
+    {
+      "id": "econ-ch2-l1-darabrudhi-q16",
+      "num": 16,
+      "question": "ସାଧାରଣ ବଣ୍ଟନ ବ୍ୟବସ୍ଥା (PDS) ମୁଖ୍ୟତଃ କେଉଁ ଶ୍ରେଣୀର ଲୋକଙ୍କ ପାଇଁ ଉଦ୍ଦିଷ୍ଟ ?",
+      "options": [
+        "ବଡ଼ ଶିଳ୍ପପତି",
+        "ଉଚ୍ଚ ଆୟକାରୀ ବର୍ଗ",
+        "ବିଦେଶୀ ବ୍ୟବସାୟୀ",
+        "ଗରିବ ବା ଦାରିଦ୍ର୍ୟ ସୀମାରେଖା ତଳର ଲୋକ"
+      ],
+      "answerIndex": 3,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "authored",
+      "answerChangedFromSource": false,
+      "verificationNote": "TB p.102: ଗରିବ ଓ BPL ଲୋକଙ୍କୁ ବଜାର ଦରଠାରୁ କମ୍ ଦାମରେ ଚାଉଳ, ଗହମ, ଚିନି, ତେଲ, କିରୋସିନ୍ ଯୋଗାଇ ଦିଆଯାଏ।"
+    },
+    {
+      "id": "econ-ch2-l1-darabrudhi-q17",
+      "num": 17,
+      "question": "ପାଠ୍ୟପୁସ୍ତକରେ ସାଧାରଣ ବଣ୍ଟନ ବ୍ୟବସ୍ଥାର ଉଦାହରଣ ଭାବେ ଗାଁ ଗହଳରେ ଲୋକମାନଙ୍କୁ କେତେ ଟଙ୍କିଆ ଚାଉଳ ପ୍ରଦାନ କଥା ଉଲ୍ଲେଖ ଅଛି ?",
+      "options": [
+        "ଏକ ଟଙ୍କିଆ",
+        "ଦୁଇ ଟଙ୍କିଆ",
+        "ପାଞ୍ଚ ଟଙ୍କିଆ",
+        "ଦଶ ଟଙ୍କିଆ"
+      ],
+      "answerIndex": 1,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "authored",
+      "answerChangedFromSource": false,
+      "verificationNote": "TB p.102: (ଗାଁ ଗହଳରେ ଲୋକମାନଙ୍କୁ ଦୁଇ ଟଙ୍କିଆ ଚାଉଳ ପ୍ରଦାନ)।"
+    },
+    {
+      "id": "econ-ch2-l1-darabrudhi-q18",
+      "num": 18,
+      "question": "ସରକାର ନିତ୍ୟବ୍ୟବହାର୍ଯ୍ୟ ଦ୍ରବ୍ୟ ଯଥା କିରୋସିନ୍, ଚିନି, ପେଟ୍ରୋଲ, ରନ୍ଧନ ଗ୍ୟାସର ଦର ସ୍ଥିର କରି ସେହି ଦରରେ ବିକ୍ରି କରିବାକୁ ନିର୍ଦ୍ଦେଶ ଦେବାକୁ କ’ଣ କୁହାଯାଏ ?",
+      "options": [
+        "ଶାସନଗତ ଦର ବ୍ୟବସ୍ଥା",
+        "ମୁଦ୍ରାଗତ ପ୍ରତିକାର",
+        "ରାଜସ୍ୱ ପ୍ରତିକାର",
+        "ମୁକ୍ତ ବଜାର ନୀତି"
+      ],
+      "answerIndex": 0,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "authored",
+      "answerChangedFromSource": false,
+      "verificationNote": "TB p.102: ଏହା ଶାସନଗତ ଦର ବ୍ୟବସ୍ଥା (Administered Price Mechanism)।"
+    },
+    {
+      "id": "econ-ch2-l1-darabrudhi-q19",
+      "num": 19,
+      "question": "ନିମ୍ନୋକ୍ତ ମଧ୍ୟରୁ କେଉଁଟି ଏକ ସୌଖୀନ ଦ୍ରବ୍ୟ (Luxury Good) ଅଟେ ?",
+      "options": [
+        "ଚାଉଳ",
+        "ଡାଲି",
+        "ଟି.ଭି. ଓ କାର୍",
+        "ଅଟା"
+      ],
+      "answerIndex": 2,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "authored",
+      "answerChangedFromSource": false,
+      "verificationNote": "PP p.921: ଚାଉଳ, ଡାଲି, ତେଲ, ଅଟା, କିରୋସିନ୍ ନିତ୍ୟବ୍ୟବହାର୍ଯ୍ୟ ଦ୍ରବ୍ୟ; ଟି.ଭି., କାର୍, ଫ୍ରିଜ୍ ସୌଖୀନ ଦ୍ରବ୍ୟ।"
+    },
+    {
+      "id": "econ-ch2-l1-darabrudhi-q20",
+      "num": 20,
+      "question": "ପରୀକ୍ଷା ପ୍ରଦୀପ ଅନୁସାରେ ମୁଦ୍ରାସ୍ଫୀତିକୁ କେତେ ଭାଗରେ ବିଭକ୍ତ କରାଯାଇଛି ?",
+      "options": [
+        "ଦୁଇ ଭାଗରେ",
+        "ତିନି ଭାଗରେ",
+        "ଚାରି ଭାଗରେ",
+        "ପାଞ୍ଚ ଭାଗରେ"
+      ],
+      "answerIndex": 1,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "authored",
+      "answerChangedFromSource": false,
+      "verificationNote": "PP p.918: ଚାହିଦା ଆକର୍ଷଣ ମୁଦ୍ରାସ୍ଫୀତି, ମୂଲ୍ୟ ପ୍ରଣୋଦିତ ମୁଦ୍ରାସ୍ଫୀତି ଓ ଯୋଗାଣ ଅଭିପାତ ମୁଦ୍ରାସ୍ଫୀତି।"
+    },
+    {
+      "id": "econ-ch2-l1-darabrudhi-q21",
+      "num": 21,
+      "question": "ଗୋଟିଏ ଅର୍ଥବ୍ୟବସ୍ଥାରେ ଯେତେବେଳେ ସମୂହ ଚାହିଦା ମୋଟ ଯୋଗାଣ ଠାରୁ ଅଧିକ ହୁଏ, ସେତେବେଳେ କେଉଁ ମୁଦ୍ରାସ୍ଫୀତି ଦେଖାଯାଏ ?",
+      "options": [
+        "ମୂଲ୍ୟ ପ୍ରଣୋଦିତ ମୁଦ୍ରାସ୍ଫୀତି",
+        "ଯୋଗାଣ ଅଭିପାତ ମୁଦ୍ରାସ୍ଫୀତି",
+        "ଚାହିଦା ଆକର୍ଷଣ ମୁଦ୍ରାସ୍ଫୀତି",
+        "ମୁଦ୍ରା ସଙ୍କୋଚନ"
+      ],
+      "answerIndex": 2,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "authored",
+      "answerChangedFromSource": false,
+      "verificationNote": "PP p.918: ସମୂହ ଚାହିଦା > ମୋଟ ଯୋଗାଣ ହେଲେ ଚାହିଦା ଆକର୍ଷଣ ମୁଦ୍ରାସ୍ଫୀତି (Demand-pull inflation) ହୁଏ।"
+    },
+    {
+      "id": "econ-ch2-l1-darabrudhi-q22",
+      "num": 22,
+      "question": "ନିହାତି ଜରୁରୀ ଅତ୍ୟାବଶ୍ୟକ ଦ୍ରବ୍ୟ ଯଥା ପେଟ୍ରୋଲିୟମର ଦରବୃଦ୍ଧି ହେତୁ ସୃଷ୍ଟ ମୁଦ୍ରାସ୍ଫୀତିକୁ କ’ଣ କୁହାଯାଏ ?",
+      "options": [
+        "ଚାହିଦା ଆକର୍ଷଣ ମୁଦ୍ରାସ୍ଫୀତି",
+        "ଯୋଗାଣ ଅଭିପାତ ମୁଦ୍ରାସ୍ଫୀତି",
+        "ମୁକ୍ତ ମୁଦ୍ରାସ୍ଫୀତି",
+        "ସ୍ୱଳ୍ପ ଦରବୃଦ୍ଧି"
+      ],
+      "answerIndex": 1,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "authored",
+      "answerChangedFromSource": false,
+      "verificationNote": "PP p.919 ଓ p.921: ପେଟ୍ରୋଲିୟମ ଭଳି ବିକଳ୍ପହୀନ ଜରୁରୀ ଦ୍ରବ୍ୟର ଦରବୃଦ୍ଧି ଯୋଗାଣ ଅଭିପାତ ମୁଦ୍ରାସ୍ଫୀତି ଅଟେ।"
+    },
+    {
+      "id": "econ-ch2-l1-darabrudhi-q23",
+      "num": 23,
+      "question": "ଅଂଶଧନ ବଜାରରେ ପଞ୍ଜୀକୃତ ହୋଇଥିବା ନିବେଶକଙ୍କ ଅଭିଯୋଗକୁ ପ୍ରଥମେ କେଉଁ ସଂସ୍ଥା ସମୀକ୍ଷା କରେ ?",
+      "options": [
+        "ସେବି (SEBI)",
+        "ରିଜର୍ଭ ବ୍ୟାଙ୍କ",
+        "ସୁପ୍ରିମ କୋର୍ଟ",
+        "ଡାକ ବିଭାଗ"
+      ],
+      "answerIndex": 0,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "authored",
+      "answerChangedFromSource": false,
+      "verificationNote": "PP p.919 ଓ Model Set 1 Q24 (p-130): SEBI ଅଭିଯୋଗ ସମୀକ୍ଷାକାରୀ ସଂସ୍ଥା।"
+    },
+    {
+      "id": "econ-ch2-l1-darabrudhi-q24",
+      "num": 24,
+      "question": "ସେବି (SEBI) ରେ ଅଭିଯୋଗ ଦାଖଲ କରିବା ପାଇଁ ଥିବା କେନ୍ଦ୍ରୀଭୂତ ବ୍ୟବସ୍ଥାର ନାମ କ’ଣ ?",
+      "options": [
+        "ଏସ୍.ଆଇ.ପି. (SIP)",
+        "ପୋର୍ଟଫୋଲିଓ",
+        "ବଣ୍ଡ୍ (Bond)",
+        "ସ୍କୋରସ୍ (SCORES)"
+      ],
+      "answerIndex": 3,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "authored",
+      "answerChangedFromSource": false,
+      "verificationNote": "PP p.920 ଓ p.922: ସେବିରେ ଅଭିଯୋଗ ପ୍ରଚଳନ ପାଇଁ କେନ୍ଦ୍ରୀଭୂତ ବ୍ୟବସ୍ଥା ହେଉଛି ସ୍କୋରସ୍ (SCORES)।"
+    },
+    {
+      "id": "econ-ch2-l1-darabrudhi-q25",
+      "num": 25,
+      "question": "ଜାତୀୟ ସଞ୍ଚୟ ସାର୍ଟିଫିକେଟ୍ (NSC) କେତେ ବର୍ଷ ପାଇଁ କେନ୍ଦ୍ର ସରକାରଙ୍କ ଦ୍ୱାରା ପ୍ରଚଳିତ ଏକ ଅନୁବନ୍ଧନ ପତ୍ର ?",
+      "options": [
+        "3 ବର୍ଷ",
+        "4 ବର୍ଷ",
+        "5 ବର୍ଷ",
+        "7 ବର୍ଷ"
+      ],
+      "answerIndex": 2,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "authored",
+      "answerChangedFromSource": false,
+      "verificationNote": "PP p.921 ଓ Model Set 1 Q23 (p-128): NSC 5 ବର୍ଷିଆ ଯୋଜନା; ଆବଶ୍ୟକ ସ୍ଥଳେ 3 ବର୍ଷ ପରେ ଅପରିପକ୍ୱ ଉଠାଣ ଉଲ୍ଲେଖ ଅଛି।"
+    }
+  ]
+}

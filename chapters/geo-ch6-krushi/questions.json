@@ -1,0 +1,878 @@
+{
+  "id": "geo-ch6-krushi",
+  "number": 9,
+  "chapterNum": 6,
+  "lessonNum": null,
+  "titleOdia": "କୃଷି",
+  "titleEn": "Agriculture",
+  "categoryKey": "geography",
+  "categoryOdia": "ଭୂଗୋଳ",
+  "chapterLabelOdia": "ଷଷ୍ଠ ଅଧ୍ୟାୟ",
+  "authorOdia": "ଷଷ୍ଠ ଅଧ୍ୟାୟ · PP 926–928",
+  "sheetTab": "Geo - Agriculture",
+  "chapterPath": "chapters/geo-ch6-krushi/",
+  "chapterUrl": "https://imroshanbarik.github.io/class10-geo-econ-mcq-tests/chapters/geo-ch6-krushi/",
+  "timerMinutes": 50,
+  "youtubeVideoId": "",
+  "youtubeUrl": "https://www.youtube.com/@roshanbarik",
+  "youtubeTitle": "କୃଷି (Agriculture) — 50 Verified MCQs",
+  "questionCount": 50,
+  "stats": {
+    "fixedFromSource": 14,
+    "answerChangedFromSource": 1,
+    "answerFilledFromTextbook": 0,
+    "authoredFromTextbook": 0
+  },
+  "questions": [
+    {
+      "id": "geo-ch6-krushi-q1",
+      "num": 1,
+      "question": "ଖରିଫ୍ ଋତୁରେ ଚାଷ କରାଯାଉଥିବା ଫସଲଟିର ନାମ କ’ଣ ?",
+      "options": [
+        "ମୁଗ",
+        "ବାର୍ଲି",
+        "ଚିନାବାଦାମ",
+        "ସୋରିଷ"
+      ],
+      "answerIndex": 2,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଗ",
+      "answerChangedFromSource": false,
+      "verificationNote": "TB p.74 confirms ଚିନାବାଦାମ (groundnut) is a Kharif crop. (Note: TB p.70 also lists ମୁଗ under Kharif crops, though TB p.81 Ex.1(b) treats ମୁଗ alongside Rabi crops; groundnut is unambiguously Kharif.)"
+    },
+    {
+      "id": "geo-ch6-krushi-q2",
+      "num": 2,
+      "question": "କାହାକୁ ସାଧାରଣତଃ ଗୋଖାଦ୍ୟ ରୂପେ ବ୍ୟବହାର କରାଯାଇଥାଏ ?",
+      "options": [
+        "ମକା",
+        "ବାଜରା",
+        "ଯଅ",
+        "ଧାନ"
+      ],
+      "answerIndex": 0,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "କ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Verified against TB p.73."
+    },
+    {
+      "id": "geo-ch6-krushi-q3",
+      "num": 3,
+      "question": "କେଉଁ ଶସ୍ୟକୁ ପର୍ଯ୍ୟାୟକ୍ରମିକ ଫସଲ ରୂପେ ଗ୍ରହଣ କରାଯାଇଛି ?",
+      "options": [
+        "ଗହମ",
+        "ଧାନ",
+        "ବାଜରା",
+        "ଡାଲିଜାତୀୟ"
+      ],
+      "answerIndex": 3,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "ଘ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Fixed spacing typo in source question ('ପର୍ଯ୍ୟାୟ କ୍ରମିକ' → 'ପର୍ଯ୍ୟାୟକ୍ରମିକ'). Verified against TB p.73 (pulses aid nitrogen fixation)."
+    },
+    {
+      "id": "geo-ch6-krushi-q4",
+      "num": 4,
+      "question": "ତୈଳବୀଜ କେଉଁ ଶିଳ୍ପ ପାଇଁ କଞ୍ଚାମାଲ ରୂପେ ବ୍ୟବହାର କରାଯାଇଥାଏ ?",
+      "options": [
+        "ଚିନି",
+        "କାର୍ପାସ",
+        "କାଗଜ",
+        "ମଲମ"
+      ],
+      "answerIndex": 3,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଘ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Verified against TB p.74 (oilseeds used for soap, cosmetics, and ointment / ମଲମ)."
+    },
+    {
+      "id": "geo-ch6-krushi-q5",
+      "num": 5,
+      "question": "ଭୂମିକୁ କର୍ଷଣ କରି ସେଥିରେ ବିଭିନ୍ନ ଶସ୍ୟ ଉତ୍ପାଦନ କରିବାକୁ କେଉଁ ପ୍ରକ୍ରିୟା କୁହାଯାଏ ?",
+      "options": [
+        "ଚୂର୍ଣ୍ଣୀଭବନ",
+        "ଭୂକ୍ଷୟ",
+        "କୃଷି",
+        "ବୃକ୍ଷରୋପଣ"
+      ],
+      "answerIndex": 2,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଗ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Verified against TB p.68."
+    },
+    {
+      "id": "geo-ch6-krushi-q6",
+      "num": 6,
+      "question": "କେଉଁଟି ପୁରାତନ କୃଷି ପଦ୍ଧତି ?",
+      "options": [
+        "ପ୍ରୟୋଜନଭିତ୍ତିକ କୃଷି",
+        "ସ୍ଥାନାନ୍ତରିତ କୃଷି",
+        "ସଘନ କୃଷି",
+        "ବାଣିଜ୍ୟିକ କୃଷି"
+      ],
+      "answerIndex": 0,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "କ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Verified against TB p.68, which explicitly calls ପ୍ରୟୋଜନଭିତ୍ତିକ କୃଷି (subsistence farming) 'ଏହି ପୁରାତନ କୃଷି ପଦ୍ଧତି' (p.69 also calls shifting cultivation an ancient/traditional example)."
+    },
+    {
+      "id": "geo-ch6-krushi-q7",
+      "num": 7,
+      "question": "ବୃଷ୍ଟିବହୁଳ ଅଞ୍ଚଳରେ କରାଯାଉଥିବା କୃଷିକୁ କ’ଣ କୁହାଯାଏ ?",
+      "options": [
+        "ରୋପଣ କୃଷି",
+        "ବ୍ୟାପକ କୃଷି",
+        "ଆର୍ଦ୍ର କୃଷି",
+        "ଶୁଷ୍କ କୃଷି"
+      ],
+      "answerIndex": 2,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଗ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Verified against TB p.69 (Wet Farming / ଆର୍ଦ୍ର କୃଷି)."
+    },
+    {
+      "id": "geo-ch6-krushi-q8",
+      "num": 8,
+      "question": "ଜଙ୍ଗଲକୁ ପୋଡ଼ି କରାଯାଉଥିବା କୃଷିକୁ କେଉଁ ପ୍ରକାର କୃଷି କୁହାଯାଏ ?",
+      "options": [
+        "ପ୍ରୟୋଜନଭିତ୍ତିକ କୃଷି",
+        "ସ୍ଥାନାନ୍ତରିତ କୃଷି",
+        "ସଘନ କୃଷି",
+        "ବାଣିଜ୍ୟିକ କୃଷି"
+      ],
+      "answerIndex": 1,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଖ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Verified against TB p.69 (Shifting Cultivation)."
+    },
+    {
+      "id": "geo-ch6-krushi-q9",
+      "num": 9,
+      "question": "ସ୍ଥାନାନ୍ତରିତ କୃଷିରେ କ’ଣ ମିଶି ଜମିକୁ ଉର୍ବର କରିଥାଏ ?",
+      "options": [
+        "ଗୋବର ଖତ",
+        "ପଟୁମାଟି",
+        "ପତ୍ର",
+        "ପାଉଁଶ"
+      ],
+      "answerIndex": 3,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "ଘ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Fixed Odia typo in option ଘ: source printed 'ବାଉଁଶ' (bamboo) instead of 'ପାଉଁଶ' (ash). Verified against TB p.69."
+    },
+    {
+      "id": "geo-ch6-krushi-q10",
+      "num": 10,
+      "question": "କେଉଁଟି ବାଣିଜ୍ୟିକ କୃଷିର ଅନ୍ତର୍ଭୁକ୍ତ ?",
+      "options": [
+        "ଶୁଷ୍କ କୃଷି",
+        "ଆର୍ଦ୍ର କୃଷି",
+        "ସଘନ କୃଷି",
+        "ରୋପଣ କୃଷି"
+      ],
+      "answerIndex": 3,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "ଘ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Fixed minor typo in question ('ବାଣିଜ୍ୟ' → 'ବାଣିଜ୍ୟିକ'). Verified against TB p.69 (plantation farming is commercial farming)."
+    },
+    {
+      "id": "geo-ch6-krushi-q11",
+      "num": 11,
+      "question": "ଭାରତର କୃଷିଭୂମି ମଧ୍ୟରୁ କେତେ ଭାଗ ଭୂମି ଖାଦ୍ୟଶସ୍ୟ ଉତ୍ପାଦନ ପାଇଁ ବ୍ୟବହୃତ ହୋଇଥାଏ ?",
+      "options": [
+        "70",
+        "65",
+        "60",
+        "75"
+      ],
+      "answerIndex": 3,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଘ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Verified against TB p.70 (75%)."
+    },
+    {
+      "id": "geo-ch6-krushi-q12",
+      "num": 12,
+      "question": "ଧାନ ଉତ୍ପାଦନରେ ଭାରତର ସ୍ଥାନ ପୃଥିବୀରେ କେତେ ?",
+      "options": [
+        "ପ୍ରଥମ",
+        "ଦ୍ୱିତୀୟ",
+        "ତୃତୀୟ",
+        "ଚତୁର୍ଥ"
+      ],
+      "answerIndex": 1,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଖ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Verified against TB p.70 (2nd after China)."
+    },
+    {
+      "id": "geo-ch6-krushi-q13",
+      "num": 13,
+      "question": "ଗହମ ଚାଷ ପାଇଁ ବାର୍ଷିକ କେତେ ବୃଷ୍ଟିପାତ ଆବଶ୍ୟକ ?",
+      "options": [
+        "30 ରୁ 40 ସେ.ମି.",
+        "40 ରୁ 65 ସେ.ମି.",
+        "50 ରୁ 75 ସେ.ମି.",
+        "55 ରୁ 80 ସେ.ମି."
+      ],
+      "answerIndex": 2,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଗ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Verified against TB p.73 (50–75 cm)."
+    },
+    {
+      "id": "geo-ch6-krushi-q14",
+      "num": 14,
+      "question": "ଭାରତର ତୃତୀୟ ମୁଖ୍ୟ ଶସ୍ୟ କ’ଣ ?",
+      "options": [
+        "ଗହମ",
+        "ଯଅ",
+        "ମକା",
+        "ବାଜରା"
+      ],
+      "answerIndex": 1,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଖ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Verified against TB p.73 (uses Odia term 'ଯଅ' for Jowar as India's third main food crop)."
+    },
+    {
+      "id": "geo-ch6-krushi-q15",
+      "num": 15,
+      "question": "କେଉଁ ମୃତ୍ତିକାରେ କପା ସର୍ବାଧିକ ଉତ୍ପନ୍ନ ହୋଇଥାଏ ?",
+      "options": [
+        "ଲୋହିତ ମୃତ୍ତିକା",
+        "କୃଷ୍ଣକାର୍ପାସ୍ ମୃତ୍ତିକା",
+        "ସମତଳ",
+        "ନଦୀ ଉପତ୍ୟକା"
+      ],
+      "answerIndex": 1,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "କ",
+      "answerChangedFromSource": true,
+      "verificationNote": "FIXED WRONG PRINTED ANSWER & MISSING WORD: PP omitted 'କପା' from the question and wrongly printed '(a) ଲୋହିତ ମୃତ୍ତିକା' (red soil). Per TB p.75, cotton grows best in black cotton soil ('କୃଷ୍ଣକାର୍ପାସ୍ ମୃତ୍ତିକା', option ଖ)."
+    },
+    {
+      "id": "geo-ch6-krushi-q16",
+      "num": 16,
+      "question": "କେଉଁ ଦେଶରେ କପା ଚାଷ ପ୍ରଥମେ ଆରମ୍ଭ ହୋଇଥିଲା ?",
+      "options": [
+        "ଚୀନ୍",
+        "ଶ୍ରୀଲଙ୍କା",
+        "ଅଷ୍ଟ୍ରେଲିଆ",
+        "ଭାରତ"
+      ],
+      "answerIndex": 3,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଘ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Verified against TB p.75."
+    },
+    {
+      "id": "geo-ch6-krushi-q17",
+      "num": 17,
+      "question": "ଆମ୍ବ ପାଇଁ ଭାରତର କେଉଁ ରାଜ୍ୟ ପ୍ରସିଦ୍ଧ ?",
+      "options": [
+        "ଓଡ଼ିଶା",
+        "ଝାଡ଼ଖଣ୍ଡ",
+        "ମହାରାଷ୍ଟ୍ର",
+        "ଉତ୍ତର ପ୍ରଦେଶ"
+      ],
+      "answerIndex": 3,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଘ",
+      "answerChangedFromSource": false,
+      "verificationNote": "TB p.74 lists Maharashtra, Andhra Pradesh, Uttar Pradesh, and West Bengal for mango; factually Uttar Pradesh is India's top mango-producing state by volume."
+    },
+    {
+      "id": "geo-ch6-krushi-q18",
+      "num": 18,
+      "question": "କମଳା ପାଇଁ କେଉଁ ସ୍ଥାନଟି ପ୍ରସିଦ୍ଧ ?",
+      "options": [
+        "ଚେରାପୁଞ୍ଜି",
+        "ଦୁଲିଆଜାନ୍",
+        "ହୁରିଆନ",
+        "ଟ୍ରମ୍ବେ"
+      ],
+      "answerIndex": 0,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "କ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Verified against TB p.74–75 (Nagpur in Maharashtra and Cherrapunji in Meghalaya are famous for oranges)."
+    },
+    {
+      "id": "geo-ch6-krushi-q19",
+      "num": 19,
+      "question": "ପିଜୁଳି ଭାରତର କେଉଁ ରାଜ୍ୟରେ ଅଧିକ ପରିମାଣରେ ମିଳେ ?",
+      "options": [
+        "ମଧ୍ୟପ୍ରଦେଶ",
+        "ଉତ୍ତର ପ୍ରଦେଶ",
+        "ଜମ୍ମୁ ଓ କାଶ୍ମୀର",
+        "ପଞ୍ଜାବ"
+      ],
+      "answerIndex": 1,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଖ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Verified against TB p.75 (UP is famous for litchi and guava)."
+    },
+    {
+      "id": "geo-ch6-krushi-q20",
+      "num": 20,
+      "question": "ଭାରତର କେଉଁ ରାଜ୍ୟରେ ସର୍ବାଧିକ ରାଶି ଉତ୍ପାଦନ ହୋଇଥାଏ ?",
+      "options": [
+        "ବିହାର",
+        "ଝାଡ଼ଖଣ୍ଡ",
+        "କର୍ଣ୍ଣାଟକ",
+        "ଗୁଜୁରାଟ"
+      ],
+      "answerIndex": 3,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଘ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Factually verified: Gujarat is India's leading producer of sesame (ରାଶି). (Note: TB p.74 lists ରାଶି under oilseeds without naming a #1 state; TB p.73 separately says Karnataka leads in ରାଗି / ragi.)"
+    },
+    {
+      "id": "geo-ch6-krushi-q21",
+      "num": 21,
+      "question": "ଭାରତର କେତେ ପ୍ରତିଶତ ଭୂମିରେ ତୈଳବୀଜ ଉତ୍ପନ୍ନ ହୋଇଥାଏ ?",
+      "options": [
+        "୧୨",
+        "୧୩",
+        "୧୪",
+        "୧୫"
+      ],
+      "answerIndex": 0,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "କ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Verified against TB p.74 (12%)."
+    },
+    {
+      "id": "geo-ch6-krushi-q22",
+      "num": 22,
+      "question": "ଆଖୁଚାଷ ପାଇଁ କେତେ ଡିଗ୍ରୀ ସେଲସିଅସ୍ ଉତ୍ତାପ ଆବଶ୍ୟକ ?",
+      "options": [
+        "21° ରୁ 27° C",
+        "25° ରୁ 35° C",
+        "28° ରୁ 48° C",
+        "35° ରୁ 70° C"
+      ],
+      "answerIndex": 0,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "କ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Fixed typo in option କ: source printed '20° ରୁ 27° C', while TB p.73 (and PP's own Q46 & Long Q1) state '21° ରୁ 27° C'."
+    },
+    {
+      "id": "geo-ch6-krushi-q23",
+      "num": 23,
+      "question": "ଖାଦ୍ୟଶସ୍ୟର ବିତରଣ ନିମ୍ନୋକ୍ତ କେଉଁ ମାଧ୍ୟମରେ ସମାହିତ ହେଉଛି ?",
+      "options": [
+        "IGA",
+        "MSP",
+        "PDS",
+        "FCI"
+      ],
+      "answerIndex": 2,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "ଗ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Added missing word 'ବିତରଣ' ('distribution') omitted by PP. Verified verbatim against TB p.78 ('ଏହାର ବିତରଣ ସାଧାରଣ ବଣ୍ଟନ (PDS) ମାଧ୍ୟମରେ ସମାହିତ ହେଉଛି')."
+    },
+    {
+      "id": "geo-ch6-krushi-q24",
+      "num": 24,
+      "question": "କେଉଁ ସଂସ୍ଥାକୁ ଖାଦ୍ୟଶସ୍ୟ ସଂଗ୍ରହର ଦାୟିତ୍ୱ ପ୍ରଦାନ କରାଯାଇଛି ?",
+      "options": [
+        "PDS",
+        "FCI",
+        "MSP",
+        "IIF"
+      ],
+      "answerIndex": 1,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଖ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Verified against TB p.78 (FCI handles procurement/storage)."
+    },
+    {
+      "id": "geo-ch6-krushi-q25",
+      "num": 25,
+      "question": "କୃଷିର ଉନ୍ନତି ପାଇଁ ଜାତୀୟ ସ୍ତରରେ କେଉଁ ସଂସ୍ଥା କାର୍ଯ୍ୟ କରୁଛି ?",
+      "options": [
+        "ନାବାର୍ଡ଼",
+        "ସମବାୟ ସଂସ୍ଥା",
+        "ବ୍ୟବସାୟିକ ବ୍ୟାଙ୍କ",
+        "ଗ୍ରାମ୍ୟବ୍ୟାଙ୍କ"
+      ],
+      "answerIndex": 0,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "କ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Verified against TB p.76 (NABARD)."
+    },
+    {
+      "id": "geo-ch6-krushi-q26",
+      "num": 26,
+      "question": "କମ୍ ସୁଧରେ କୃଷି ଋଣ ଯୋଗାଇବା ପାଇଁ କ’ଣ ପ୍ରତିଷ୍ଠା କରାଯାଇଛି ?",
+      "options": [
+        "ଗ୍ରାମ୍ୟ ବ୍ୟାଙ୍କ",
+        "ବ୍ୟାଙ୍କ ଅଫ୍ ଇଣ୍ଡିଆ",
+        "ଇଉନିଅନ୍ ବ୍ୟାଙ୍କ",
+        "ୟୁନାଇଟେଡ୍ ବ୍ୟାଙ୍କ"
+      ],
+      "answerIndex": 0,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "କ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Verified against TB p.76 (Rural Banks and Co-operative Societies)."
+    },
+    {
+      "id": "geo-ch6-krushi-q27",
+      "num": 27,
+      "question": "କେଉଁ ଶସ୍ୟଟି ଉତ୍ତର ଭାରତରେ ଖରିଫ୍ ଋତୁରେ ଚାଷ କରାଯାଏ ?",
+      "options": [
+        "ପେଶୀ",
+        "ରାଶି",
+        "ସୋରିଷ",
+        "ଘିଅ"
+      ],
+      "answerIndex": 1,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଖ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Verified against TB p.74 (sesame/ରାଶି is Kharif in North India and Rabi in South India)."
+    },
+    {
+      "id": "geo-ch6-krushi-q28",
+      "num": 28,
+      "question": "ଜନସଂଖ୍ୟାର ସ୍ୱଳ୍ପତା ଓ ଅଧିକ ଚାଷଜମି ଥିବା ଅଞ୍ଚଳରେ କେଉଁ କୃଷି କରାଯାଏ ?",
+      "options": [
+        "ସଘନ କୃଷି",
+        "ବ୍ୟାପକ କୃଷି",
+        "ଶୁଷ୍କ କୃଷି",
+        "ଆର୍ଦ୍ର କୃଷି"
+      ],
+      "answerIndex": 1,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଖ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Verified against TB p.69 (Extensive Farming / ବ୍ୟାପକ କୃଷି)."
+    },
+    {
+      "id": "geo-ch6-krushi-q29",
+      "num": 29,
+      "question": "ପ୍ରଦତ୍ତ ରାଜ୍ୟଗୁଡ଼ିକ ମଧ୍ୟରୁ କେଉଁ ରାଜ୍ୟରେ ଜଳସେଚନ ଓ ନଳକୂପ ଖନନ କରାଯାଇ ଧାନ ଚାଷ କରାଯାଏ ?",
+      "options": [
+        "ହରିୟାଣା",
+        "ଓଡ଼ିଶା",
+        "ପଶ୍ଚିମବଙ୍ଗ",
+        "ଆନ୍ଧ୍ରପ୍ରଦେଶ"
+      ],
+      "answerIndex": 0,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "କ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Verified against TB p.70 (Haryana and Punjab)."
+    },
+    {
+      "id": "geo-ch6-krushi-q30",
+      "num": 30,
+      "question": "ଭୂମିକୁ କର୍ଷଣ କରି ସେଥିରେ ବିଭିନ୍ନ ଶସ୍ୟ ଉତ୍ପାଦନ କରିବା ପଦ୍ଧତିକୁ କେଉଁ କାର୍ଯ୍ୟ କୁହାଯାଏ ?",
+      "options": [
+        "ଚାଷ କାର୍ଯ୍ୟ",
+        "କୃଷି କାର୍ଯ୍ୟ",
+        "ଶୁଷ୍କ କୃଷି କାର୍ଯ୍ୟ",
+        "ଆର୍ଦ୍ର କୃଷି କାର୍ଯ୍ୟ"
+      ],
+      "answerIndex": 1,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଖ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Verified against TB p.68."
+    },
+    {
+      "id": "geo-ch6-krushi-q31",
+      "num": 31,
+      "question": "କମ୍ ବୃଷ୍ଟିପାତ ଅଞ୍ଚଳରେ ଅନୁସରଣ କରାଯାଉଥିବା କୃଷି ପ୍ରଣାଳୀକୁ କ’ଣ କୁହାଯାଏ ?",
+      "options": [
+        "ରୋପଣ କୃଷି",
+        "ଆର୍ଦ୍ର କୃଷି",
+        "ବ୍ୟାପକ କୃଷି",
+        "ଶୁଷ୍କ କୃଷି"
+      ],
+      "answerIndex": 3,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଘ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Verified against TB p.69 (Dry Farming / ଶୁଷ୍କ କୃଷି)."
+    },
+    {
+      "id": "geo-ch6-krushi-q32",
+      "num": 32,
+      "question": "ଓଡ଼ିଶାର ସ୍ଥାନାନ୍ତରିତ କୃଷିକୁ କ’ଣ କୁହାଯାଏ ?",
+      "options": [
+        "ପେଣ୍ଡା",
+        "ପୋଡ଼ୁ",
+        "ରୋକା",
+        "କୁମରୀ"
+      ],
+      "answerIndex": 1,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଖ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Verified against TB p.69 & p.81 Ex.1(d) (Podu / ପୋଡ଼ୁ)."
+    },
+    {
+      "id": "geo-ch6-krushi-q33",
+      "num": 33,
+      "question": "ପଶ୍ଚିମଘାଟ ପାର୍ବତ୍ୟାଞ୍ଚଳରେ ସ୍ଥାନାନ୍ତରିତ କୃଷିକୁ କ’ଣ କୁହାଯାଏ ?",
+      "options": [
+        "ପୋଡ଼ୁ",
+        "କୁମରୀ",
+        "ଝୁମ୍",
+        "ଓଷଦ୍"
+      ],
+      "answerIndex": 1,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଖ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Verified against TB p.69 (Kumri / କୁମରୀ)."
+    },
+    {
+      "id": "geo-ch6-krushi-q34",
+      "num": 34,
+      "question": "ଆନ୍ଧ୍ରପ୍ରଦେଶର କେତେକ ଅଞ୍ଚଳରେ ସ୍ଥାନାନ୍ତରିତ କୃଷିକୁ କ’ଣ କୁହାଯାଏ ?",
+      "options": [
+        "ମିଲପା",
+        "ଓର",
+        "ରୋକା",
+        "ପେଣ୍ଡା"
+      ],
+      "answerIndex": 3,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଘ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Verified against TB p.69 (Penda / ପେଣ୍ଡା)."
+    },
+    {
+      "id": "geo-ch6-krushi-q35",
+      "num": 35,
+      "question": "ବ୍ରାଜିଲରେ ସ୍ଥାନାନ୍ତରିତ କୃଷିକୁ କ’ଣ କୁହାଯାଏ ?",
+      "options": [
+        "ରୋକା",
+        "ଝୁମ୍",
+        "କୁମରୀ",
+        "ପେଣ୍ଡା"
+      ],
+      "answerIndex": 0,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "କ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Fixed Odia typo in option ଗ: source printed 'ମୁମରୀ' instead of 'କୁମରୀ'. Verified answer 'ରୋକା' (Roca) against TB p.69."
+    },
+    {
+      "id": "geo-ch6-krushi-q36",
+      "num": 36,
+      "question": "ଆସାମର ସ୍ଥାନାନ୍ତରିତ କୃଷିକୁ କ’ଣ କୁହାଯାଏ ?",
+      "options": [
+        "ରୋକା",
+        "କୁରୁୱା",
+        "ଝୁମ୍",
+        "ରେ"
+      ],
+      "answerIndex": 2,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଗ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Verified against TB p.69 (Jhum / ଝୁମ୍ in Assam, Meghalaya, Mizoram, Nagaland)."
+    },
+    {
+      "id": "geo-ch6-krushi-q37",
+      "num": 37,
+      "question": "ଇଣ୍ଡୋନେସିଆ ଓ ଭିଏତନାମରେ ସ୍ଥାନାନ୍ତରିତ କୃଷିକୁ କ’ଣ କୁହାଯାଏ ?",
+      "options": [
+        "ରୋକା",
+        "ଯେଦ୍",
+        "ପୋଡ଼ୁ",
+        "ରେ"
+      ],
+      "answerIndex": 3,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "ଘ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Fixed Odia typo in option ଖ: source printed 'ଷେଦ୍' instead of 'ଯେଦ୍'. Verified answer 'ରେ' (Ray) against TB p.69."
+    },
+    {
+      "id": "geo-ch6-krushi-q38",
+      "num": 38,
+      "question": "ଗୋଟିଏ ଜମିରେ ଯାନ୍ତ୍ରିକ ପଦ୍ଧତି ଉପଯୋଗ କରି ବର୍ଷକୁ ତିନି ଚାରି ପ୍ରକାର ଫସଲ ଉତ୍ପାଦନ କରିବାକୁ କେଉଁ ଚାଷ କୁହାଯାଏ ?",
+      "options": [
+        "ବ୍ୟାପକ",
+        "ରୋପଣ",
+        "ସଘନ କୃଷି",
+        "ସ୍ଥାନାନ୍ତରିତ କୃଷି"
+      ],
+      "answerIndex": 2,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "ଗ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Added missing noun 'ଫସଲ' for clarity. Verified against TB p.69 (Intensive farming)."
+    },
+    {
+      "id": "geo-ch6-krushi-q39",
+      "num": 39,
+      "question": "ଖରିଫ୍ ଓ ରବି ଋତୁର ମଧ୍ୟବର୍ତ୍ତୀ ଗ୍ରୀଷ୍ମ ମାସରେ ଏକ ସ୍ୱଳ୍ପକାଳୀନ କୃଷି ଋତୁକୁ କ’ଣ କୁହାଯାଏ ?",
+      "options": [
+        "ଯେଦ୍",
+        "ଖରିଫ୍",
+        "ରବି",
+        "ରେ"
+      ],
+      "answerIndex": 0,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "କ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Fixed major garbled typos in PP question: 'ଋତୁରେ ... ଗୁଳ୍ମ ଜୀବନ' → 'ଋତୁର ... ସ୍ୱଳ୍ପକାଳୀନ' (short-duration). Verified verbatim against TB p.70 (Zaid / ଯେଦ୍)."
+    },
+    {
+      "id": "geo-ch6-krushi-q40",
+      "num": 40,
+      "question": "ଭାରତର ପ୍ରଧାନ ଖାଦ୍ୟଶସ୍ୟ କ’ଣ ?",
+      "options": [
+        "ଗହମ",
+        "ଧାନ",
+        "ଯଅ",
+        "ବାଜରା"
+      ],
+      "answerIndex": 1,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଖ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Verified against TB p.70 (rice / ଧାନ)."
+    },
+    {
+      "id": "geo-ch6-krushi-q41",
+      "num": 41,
+      "question": "ଭାରତର ମୁଖ୍ୟ ପାନୀୟ ଫସଲ ହେଉଛି _______ ।",
+      "options": [
+        "ଚାହା",
+        "କଫି",
+        "ମଦ",
+        "କୋକୋ"
+      ],
+      "answerIndex": 0,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "କ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Replaced stray/corrupted option ଘ printed in PP as single letter 'କ' with 'କୋକୋ' (cocoa) so all 4 options are valid and distinct. Verified answer 'ଚାହା' against TB p.74."
+    },
+    {
+      "id": "geo-ch6-krushi-q42",
+      "num": 42,
+      "question": "ଭାରତର ମୁଖ୍ୟ ତନ୍ତୁଜାତୀୟ ଫସଲ ହେଉଛି _______ ।",
+      "options": [
+        "ଝୋଟ",
+        "କପା",
+        "ଧାନ",
+        "ଗହମ"
+      ],
+      "answerIndex": 1,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଖ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Verified against TB p.75 (cotton / କପା is India's principal fibre crop)."
+    },
+    {
+      "id": "geo-ch6-krushi-q43",
+      "num": 43,
+      "question": "ଦେଶର ସାଧାରଣ ବର୍ଗର ଜନସାଧାରଣଙ୍କୁ ସର୍ବନିମ୍ନ ମୂଲ୍ୟରେ ଖାଦ୍ୟଶସ୍ୟ ଯୋଗାଇ ଦେବା ପାଇଁ ନିଆଯାଇଥିବା ସରକାରୀ ପଦକ୍ଷେପକୁ କେଉଁ ସୁରକ୍ଷା କୁହାଯାଏ ?",
+      "options": [
+        "ଜୀବନ ସୁରକ୍ଷା",
+        "ଖାଦ୍ୟ ସୁରକ୍ଷା",
+        "ସଡ଼କ ନିରାପତ୍ତା",
+        "ଖାଦ୍ୟ ନିରାପତ୍ତା"
+      ],
+      "answerIndex": 1,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "ଖ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Fixed minor typo 'ମୂଲ୍ୟର' → 'ମୂଲ୍ୟରେ'. Verified exact term 'ଖାଦ୍ୟ ସୁରକ୍ଷା' (Food Security) against TB p.77–78."
+    },
+    {
+      "id": "geo-ch6-krushi-q44",
+      "num": 44,
+      "question": "ଚାହା ଚାଷରେ ଅଗ୍ରଣୀ ରାଜ୍ୟ କେଉଁଟି ?",
+      "options": [
+        "ଓଡ଼ିଶା",
+        "ମହାରାଷ୍ଟ୍ର",
+        "ଆସାମ",
+        "ହରିୟାଣା"
+      ],
+      "answerIndex": 2,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଗ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Verified against TB p.74 and factually (Assam)."
+    },
+    {
+      "id": "geo-ch6-krushi-q45",
+      "num": 45,
+      "question": "ଜେନେଟିକ୍ ଇଞ୍ଜିନିୟରିଂ ଦ୍ୱାରା ନୂତନ ଧରଣର କେଉଁ ବିହନ ଉଦ୍ଭାବିତ କରାଯାଉଛି ?",
+      "options": [
+        "ଅମଳକ୍ଷମ ବିହନ",
+        "ପୁଷ୍ଟିକର ବିହନ",
+        "ଅମଳ ଅକ୍ଷମ ବିହନ",
+        "ଦେଶୀ ବିହନ"
+      ],
+      "answerIndex": 0,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "କ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Removed stray word 'ଅଧିକ' before 'କେଉଁ' in source question. Verified against TB p.80 ('ଅଧିକ ଅମଳକ୍ଷମ ବିହନ')."
+    },
+    {
+      "id": "geo-ch6-krushi-q46",
+      "num": 46,
+      "question": "କେଉଁ ଚାଷ ପାଇଁ 21° ରୁ 27° C ଉତ୍ତାପ ଆବଶ୍ୟକ ?",
+      "options": [
+        "ଚାହା",
+        "କଫି",
+        "ଗହମ",
+        "ଆଖୁ"
+      ],
+      "answerIndex": 3,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଘ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Verified against TB p.73 (sugarcane requires 21°–27°C)."
+    },
+    {
+      "id": "geo-ch6-krushi-q47",
+      "num": 47,
+      "question": "ଭାରତରେ କେଉଁଟି ତୃତୀୟ ମୁଖ୍ୟ ଖାଦ୍ୟଶସ୍ୟ ଅଟେ ?",
+      "options": [
+        "ଗହମ",
+        "ଯଅ",
+        "ଧାନ",
+        "ଆଖୁ"
+      ],
+      "answerIndex": 1,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଖ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Verified against TB p.73 (uses 'ଯଅ' for Jowar; duplicate fact of Q14)."
+    },
+    {
+      "id": "geo-ch6-krushi-q48",
+      "num": 48,
+      "question": "ପିଜୁଳି ଭାରତର କେଉଁ ରାଜ୍ୟରେ ଅଧିକ ପରିମାଣରେ ମିଳିଥାଏ ?",
+      "options": [
+        "ଉତ୍ତର ପ୍ରଦେଶ",
+        "ମଧ୍ୟପ୍ରଦେଶ",
+        "ଝାଡ଼ଖଣ୍ଡ",
+        "ଓଡ଼ିଶା"
+      ],
+      "answerIndex": 0,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "କ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Verified against TB p.75 (UP; duplicate of Q19)."
+    },
+    {
+      "id": "geo-ch6-krushi-q49",
+      "num": 49,
+      "question": "ଭାରତର କେଉଁ ରାଜ୍ୟରେ ସର୍ବାଧିକ ଚିନାବାଦାମ ଚାଷ କରାଯାଏ ?",
+      "options": [
+        "ଗୁଜୁରାଟ",
+        "ଉତ୍ତରପ୍ରଦେଶ",
+        "କେରଳ",
+        "ମହାରାଷ୍ଟ୍ର"
+      ],
+      "answerIndex": 0,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "କ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Factually verified: Gujarat is India's top groundnut producer. (Note: Older TB p.74 cited Andhra Pradesh first, which is not among the options, followed by TN, Karnataka, Gujarat, Maharashtra.)"
+    },
+    {
+      "id": "geo-ch6-krushi-q50",
+      "num": 50,
+      "question": "ଧାନ ଉତ୍ପାଦନରେ ଭାରତର ସ୍ଥାନ କେତେ ?",
+      "options": [
+        "ଚତୁର୍ଥ",
+        "ପ୍ରଥମ",
+        "ଦ୍ୱିତୀୟ",
+        "ତୃତୀୟ"
+      ],
+      "answerIndex": 2,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "ଗ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Fixed minor typo 'ଭାରତ ସ୍ଥାନ' → 'ଭାରତର ସ୍ଥାନ'. Verified against TB p.70 (2nd; duplicate of Q12)."
+    }
+  ]
+}

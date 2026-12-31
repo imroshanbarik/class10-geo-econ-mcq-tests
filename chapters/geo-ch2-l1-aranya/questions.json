@@ -1,0 +1,640 @@
+{
+  "id": "geo-ch2-l1-aranya",
+  "number": 4,
+  "chapterNum": 2,
+  "lessonNum": 1,
+  "titleOdia": "ଅରଣ୍ୟ ସମ୍ବଳ",
+  "titleEn": "Forest Resources",
+  "categoryKey": "geography",
+  "categoryOdia": "ଭୂଗୋଳ",
+  "chapterLabelOdia": "ଦ୍ଵିତୀୟ ଅଧ୍ୟାୟ (ପ୍ରଥମ ପାଠ)",
+  "authorOdia": "ଦ୍ଵିତୀୟ ଅଧ୍ୟାୟ (ପ୍ରଥମ ପାଠ) · PP 880–882",
+  "sheetTab": "Geo - Forest Resources",
+  "chapterPath": "chapters/geo-ch2-l1-aranya/",
+  "chapterUrl": "https://imroshanbarik.github.io/class10-geo-econ-mcq-tests/chapters/geo-ch2-l1-aranya/",
+  "timerMinutes": 36,
+  "youtubeVideoId": "",
+  "youtubeUrl": "https://www.youtube.com/@roshanbarik",
+  "youtubeTitle": "ଅରଣ୍ୟ ସମ୍ବଳ (Forest Resources) — 36 Verified MCQs",
+  "questionCount": 36,
+  "stats": {
+    "fixedFromSource": 10,
+    "answerChangedFromSource": 2,
+    "answerFilledFromTextbook": 0,
+    "authoredFromTextbook": 0
+  },
+  "questions": [
+    {
+      "id": "geo-ch2-l1-aranya-q1",
+      "num": 1,
+      "question": "ଜୈବମଣ୍ଡଳରେ ଥିବା ସମସ୍ତ ଉଦ୍ଭିଦ, ପ୍ରାଣୀ ଓ ଅଣୁଜୀବ ବଞ୍ଚି ରହିବା ପାଇଁ ପରସ୍ପର ସହ ସମ୍ପୃକ୍ତ ଓ ନିର୍ଭରଶୀଳ ରହି ପାରସ୍ପରିକ ସହବସ୍ଥାନ ବ୍ୟବସ୍ଥାକୁ କ’ଣ କହନ୍ତି ?",
+      "options": [
+        "ପ୍ରାକୃତିକ ପରିବେଶ",
+        "ପରିସଂସ୍ଥା",
+        "ପରିବୃତ୍ତି",
+        "ଜୈବମଣ୍ଡଳ"
+      ],
+      "answerIndex": 1,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଖ",
+      "answerChangedFromSource": false,
+      "verificationNote": ""
+    },
+    {
+      "id": "geo-ch2-l1-aranya-q2",
+      "num": 2,
+      "question": "କେଉଁଟି ଭୂ-ମଣ୍ଡଳର ଏକ ଅଂଶ ନୁହେଁ ?",
+      "options": [
+        "ଅଶ୍ମମଣ୍ଡଳ",
+        "ବାରିମଣ୍ଡଳ",
+        "ସୌରମଣ୍ଡଳ",
+        "ବାୟୁମଣ୍ଡଳ"
+      ],
+      "answerIndex": 2,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଗ",
+      "answerChangedFromSource": false,
+      "verificationNote": ""
+    },
+    {
+      "id": "geo-ch2-l1-aranya-q3",
+      "num": 3,
+      "question": "ଅରଣ୍ୟ ଓ ବନ୍ୟପ୍ରାଣୀ ନିମ୍ନୋକ୍ତ ମଧ୍ୟରୁ କେଉଁ ସମ୍ବଳ ଅନ୍ତର୍ଭୁକ୍ତ ?",
+      "options": [
+        "ନବୀକରଣ ଅଯୋଗ୍ୟ",
+        "ସାଂସ୍କୃତିକ",
+        "ପ୍ରାକୃତିକ",
+        "ଗଚ୍ଛିତ"
+      ],
+      "answerIndex": 2,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "ଗ",
+      "answerChangedFromSource": false,
+      "verificationNote": "PP Q4 printed duplicate option 'ସାଂସ୍କୃତିକ' for both (ଖ) and (ଗ); corrected (ଗ) to 'ପ୍ରାକୃତିକ' per TB p.24 ('ଅରଣ୍ୟ ଓ ବନ୍ୟ ପ୍ରାଣୀ ପ୍ରକୃତିର ବହୁମୂଲ୍ୟ ଅସରନ୍ତି ବା ଅକ୍ଷୟ ସମ୍ବଳ')."
+    },
+    {
+      "id": "geo-ch2-l1-aranya-q4",
+      "num": 4,
+      "question": "ଭାରତର ସମୁଦାୟ ଆୟତନର ଶତକଡ଼ା ପ୍ରାୟ କେତେଭାଗ ଅରଣ୍ୟ ଆଚ୍ଛାଦିତ ?",
+      "options": [
+        "୨୨.୫",
+        "୨୬.୩",
+        "୨୯.୮",
+        "୩୩.୧"
+      ],
+      "answerIndex": 0,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "କ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Matches TB p.24 (22.5%)."
+    },
+    {
+      "id": "geo-ch2-l1-aranya-q5",
+      "num": 5,
+      "question": "ଜୈବମଣ୍ଡଳ ବାରିମଣ୍ଡଳରେ କେତେ ମିଟର ଗଭୀରତା ପର୍ଯ୍ୟନ୍ତ ବିସ୍ତୃତ ?",
+      "options": [
+        "୯୦୦୦",
+        "୭୦୦୦",
+        "୧୨୦୦୦",
+        "୧୧୦୦୦"
+      ],
+      "answerIndex": 3,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଘ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Matches TB p.24 (11,000 m in hydrosphere)."
+    },
+    {
+      "id": "geo-ch2-l1-aranya-q6",
+      "num": 6,
+      "question": "କେଉଁ ଉଦ୍ଭିଦଟି ଚୀନ୍ ଓ ମଧ୍ୟ ଏସିଆ ଅଞ୍ଚଳରୁ ଆସିଛି ?",
+      "options": [
+        "ବୋରିୟଲ",
+        "ଉଷ୍ଣକ୍ରାନ୍ତୀୟ",
+        "ଉପକ୍ରାନ୍ତୀୟ",
+        "ତୁନ୍ଦ୍ରା"
+      ],
+      "answerIndex": 0,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "କ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Matches TB p.25 (Boreal plants came from China & Central Asia)."
+    },
+    {
+      "id": "geo-ch2-l1-aranya-q7",
+      "num": 7,
+      "question": "ନିମ୍ନୋକ୍ତ ମଧ୍ୟରୁ କେଉଁ ଉଦ୍ଭିଦଟି ଆଫ୍ରିକା ମହାଦେଶ, ଇଣ୍ଡୋନେସିଆ ଓ ମାଲେସିଆ ଅଞ୍ଚଳରୁ ଭାରତକୁ ଆସିଛି ?",
+      "options": [
+        "ସୁନ୍ଦରୀ",
+        "ଦାମାରିକ୍",
+        "ଉଷ୍ଣକ୍ରାନ୍ତୀୟ",
+        "ରୋଜଉଡ୍"
+      ],
+      "answerIndex": 2,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଗ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Matches TB p.25."
+    },
+    {
+      "id": "geo-ch2-l1-aranya-q8",
+      "num": 8,
+      "question": "ନିମ୍ନୋକ୍ତ ମଧ୍ୟରୁ କେଉଁ ରାଜ୍ୟରେ ଅଧିକ ଅରଣ୍ୟ ନାହିଁ ?",
+      "options": [
+        "ମଧ୍ୟପ୍ରଦେଶ",
+        "ଅରୁଣାଚଳ ପ୍ରଦେଶ",
+        "ଛତିଶଗଡ଼",
+        "ଉତ୍ତରପ୍ରଦେଶ"
+      ],
+      "answerIndex": 3,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଘ",
+      "answerChangedFromSource": false,
+      "verificationNote": "TB p.25 lists MP, Arunachal Pradesh & Chhattisgarh as high-forest states."
+    },
+    {
+      "id": "geo-ch2-l1-aranya-q9",
+      "num": 9,
+      "question": "କେଉଁ ରାଜ୍ୟରେ ସର୍ବାଧିକ ଗୁଳ୍ମ ଅରଣ୍ୟ ଦେଖାଯାଏ ?",
+      "options": [
+        "ଅରୁଣାଚଳ ପ୍ରଦେଶ",
+        "ଆନ୍ଧ୍ରପ୍ରଦେଶ",
+        "ଉତ୍ତରାଖଣ୍ଡ",
+        "ପଶ୍ଚିମବଙ୍ଗ"
+      ],
+      "answerIndex": 1,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଖ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Matches TB p.25 ('ଆନ୍ଧ୍ର ପ୍ରଦେଶରେ ସର୍ବାଧିକ ଗୁଳ୍ମ ଅରଣ୍ୟ ଦେଖାଯାଏ')."
+    },
+    {
+      "id": "geo-ch2-l1-aranya-q10",
+      "num": 10,
+      "question": "ସର୍ବନିମ୍ନ ଅରଣ୍ୟ କେଉଁ ରାଜ୍ୟରେ ଅଛି ?",
+      "options": [
+        "ଅରୁଣାଚଳ ପ୍ରଦେଶ",
+        "ହରିୟାଣା",
+        "ତ୍ରିପୁରା",
+        "ଗୋଆ"
+      ],
+      "answerIndex": 1,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "କ",
+      "answerChangedFromSource": true,
+      "verificationNote": "PP Q15 printed wrong answer (କ) ଅରୁଣାଚଳ ପ୍ରଦେଶ; corrected to (ଖ) ହରିୟାଣା per TB p.25 ('ରାଜ୍ୟମାନଙ୍କ ମଧ୍ୟରେ ହରିୟାଣାରେ ସର୍ବନିମ୍ନ ଅରଣ୍ୟ ରହିଛି')."
+    },
+    {
+      "id": "geo-ch2-l1-aranya-q11",
+      "num": 11,
+      "question": "କେଉଁ ଅରଣ୍ୟରୁ କାଷ୍ଠ ସଂଗ୍ରହ ତଥା ପଶୁଚାରଣ ପାଇଁ ସାଧାରଣ ଜନତାଙ୍କୁ ଅନୁମତି ମିଳି ନଥାଏ ?",
+      "options": [
+        "ସୁରକ୍ଷିତ",
+        "ଅବର୍ଗୀକୃତ",
+        "ସଂରକ୍ଷିତ",
+        "ଗୋଷ୍ଠୀ"
+      ],
+      "answerIndex": 2,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଗ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Matches TB p.25 (Reserved Forests)."
+    },
+    {
+      "id": "geo-ch2-l1-aranya-q12",
+      "num": 12,
+      "question": "କେଉଁ ଅରଣ୍ୟକୁ ମୁକ୍ତ ଅରଣ୍ୟ କୁହାଯାଏ ?",
+      "options": [
+        "ଅବର୍ଗୀକୃତ",
+        "ସଂରକ୍ଷିତ",
+        "ସୁରକ୍ଷିତ",
+        "ରାଜ୍ୟ"
+      ],
+      "answerIndex": 0,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "କ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Matches TB p.25 (Unclassified / Open Forests)."
+    },
+    {
+      "id": "geo-ch2-l1-aranya-q13",
+      "num": 13,
+      "question": "ଭାରତରେ ସମ୍ବିଧାନ ଅନୁସାରେ କେଉଁଟି ଅରଣ୍ୟର ଏକ ପ୍ରକାର ଭେଦ ନୁହେଁ ?",
+      "options": [
+        "ରାଜ୍ୟ ଅରଣ୍ୟ",
+        "ଗୋଷ୍ଠୀ ଅରଣ୍ୟ",
+        "ବେସରକାରୀ ଅରଣ୍ୟ",
+        "ସଂରକ୍ଷିତ"
+      ],
+      "answerIndex": 3,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଘ",
+      "answerChangedFromSource": false,
+      "verificationNote": "TB p.26: Constitutional categories are State, Community & Private; Reserved is administrative."
+    },
+    {
+      "id": "geo-ch2-l1-aranya-q14",
+      "num": 14,
+      "question": "ନିମ୍ନୋକ୍ତ କେଉଁ ଅସୁବିଧା ଯୋଗୁଁ କ୍ରାନ୍ତୀୟ ଆର୍ଦ୍ର ଚିରହରିତ୍ ଅରଣ୍ୟର ମୂଲ୍ୟବାନ୍ ବୃକ୍ଷଗୁଡ଼ିକର ସଦୁପଯୋଗ ହେବା କଷ୍ଟକର ହୋଇନଥାଏ ?",
+      "options": [
+        "ଅତ୍ୟଧିକ ତାପମାତ୍ରା",
+        "ଭୀଷଣ ବୃଷ୍ଟି",
+        "ଘଞ୍ଚ ଜଙ୍ଗଲ",
+        "ପରିବହନ ପଥର ଅସୁବିଧା"
+      ],
+      "answerIndex": 0,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "କ",
+      "answerChangedFromSource": false,
+      "verificationNote": "TB p.26 lists heavy rain, dense jungle, and transport difficulty; temperature is not cited."
+    },
+    {
+      "id": "geo-ch2-l1-aranya-q15",
+      "num": 15,
+      "question": "ବାର୍ଷିକ ହାରାହାରି କେତେ ସେ.ମି. ବୃଷ୍ଟିପାତ ଅଞ୍ଚଳରେ କ୍ରାନ୍ତୀୟ ଆର୍ଦ୍ର ଅର୍ଦ୍ଧ-ଚିରହରିତ୍ ଅରଣ୍ୟ ଦେଖାଯାଏ ?",
+      "options": [
+        "୨୫୦ରୁ ଊର୍ଦ୍ଧ୍ବ",
+        "୨୦୦-୨୫୦",
+        "୧୫୦-୨୦୦",
+        "୧୦୦-୧୫୦"
+      ],
+      "answerIndex": 1,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଖ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Matches TB p.26 (200–250 cm)."
+    },
+    {
+      "id": "geo-ch2-l1-aranya-q16",
+      "num": 16,
+      "question": "କ୍ରାନ୍ତୀୟ ଆର୍ଦ୍ର ଅର୍ଦ୍ଧ-ଚିରହରିତ୍ ଅରଣ୍ୟର ବୃକ୍ଷଗୁଡ଼ିକ କେତେ ମିଟର ଉଚ୍ଚ ହୋଇଥାଏ ?",
+      "options": [
+        "୧୦-୨୦",
+        "୧୫-୨୫",
+        "୨୦-୩୦",
+        "୨୫-୩୬"
+      ],
+      "answerIndex": 3,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "ଘ",
+      "answerChangedFromSource": false,
+      "verificationNote": "PP Q25 omitted 'ଅର୍ଦ୍ଧ-' from the stem ('କ୍ରାନ୍ତୀୟ ଆର୍ଦ୍ର ଚିରହରିତ'); TB p.26 gives 24–36 m specifically for Tropical Wet Semi-Evergreen (ଅର୍ଦ୍ଧ-ଚିରହରିତ୍) forest."
+    },
+    {
+      "id": "geo-ch2-l1-aranya-q17",
+      "num": 17,
+      "question": "କେଉଁ ଅରଣ୍ୟର ବୃକ୍ଷଗୁଡ଼ିକ ୨୫ରୁ ୬୦ ମିଟର ଉଚ୍ଚତା ବିଶିଷ୍ଟ ହୋଇଥାନ୍ତି ?",
+      "options": [
+        "କ୍ରାନ୍ତୀୟ ଶୁଷ୍କ ପର୍ଣ୍ଣମୋଚୀ",
+        "କ୍ରାନ୍ତୀୟ ଆର୍ଦ୍ର ଚିରହରିତ୍",
+        "କ୍ରାନ୍ତୀୟ ଆର୍ଦ୍ର ପର୍ଣ୍ଣମୋଚୀ",
+        "କ୍ରାନ୍ତୀୟ ଆର୍ଦ୍ର ଅର୍ଦ୍ଧ-ଚିରହରିତ୍"
+      ],
+      "answerIndex": 2,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "ଗ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Cleaned option labels (ଖ)/(ଘ) formatting and fixed PP typo 'ଚରି ହରିତ' to 'ଚିରହରିତ୍'. Matches TB p.26 (25–60 m)."
+    },
+    {
+      "id": "geo-ch2-l1-aranya-q18",
+      "num": 18,
+      "question": "ମୌସୁମୀ ଅରଣ୍ୟ ବୃକ୍ଷଗୁଡ଼ିକ ଗ୍ରୀଷ୍ମଋତୁ ପୂର୍ବରୁ କେତେ ସପ୍ତାହ ଧରି ପତ୍ର ଝଡ଼ା ଦିଅନ୍ତି ?",
+      "options": [
+        "୬ ରୁ ୮",
+        "୫ ରୁ ୬",
+        "୬ ରୁ ୧୦",
+        "୬ ରୁ ୯"
+      ],
+      "answerIndex": 0,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "କ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Matches TB p.27 (6–8 weeks)."
+    },
+    {
+      "id": "geo-ch2-l1-aranya-q19",
+      "num": 19,
+      "question": "ସିୱାଲିକ୍ ପର୍ବତର ଭାବର ଓ ତରାଇ ଅଞ୍ଚଳରେ କେଉଁ ଅରଣ୍ୟ ଦେଖାଯାଏ ?",
+      "options": [
+        "କ୍ରାନ୍ତୀୟ ଆର୍ଦ୍ର ଚିରହରିତ୍",
+        "ଉପକ୍ରାନ୍ତୀୟ ପାର୍ବତ୍ୟ",
+        "ମୌସୁମୀ",
+        "କ୍ରାନ୍ତୀୟ କଣ୍ଟାବନ ଓ ଗୁଳ୍ମ"
+      ],
+      "answerIndex": 2,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଗ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Matches TB p.27 (Moist Deciduous / Monsoon forest in Bhabar & Terai)."
+    },
+    {
+      "id": "geo-ch2-l1-aranya-q20",
+      "num": 20,
+      "question": "ହିମାଳୟ ପର୍ବତର ପାଦଦେଶରୁ କନ୍ୟାକୁମାରୀ ପର୍ଯ୍ୟନ୍ତ ଦେଶର କେନ୍ଦ୍ରୀୟ ଅଞ୍ଚଳରେ କେଉଁ ଅରଣ୍ୟ ବିସ୍ତୃତ ?",
+      "options": [
+        "କ୍ରାନ୍ତୀୟ ଶୁଷ୍କ ପର୍ଣ୍ଣମୋଚୀ",
+        "କ୍ରାନ୍ତୀୟ ଆର୍ଦ୍ର ଅର୍ଦ୍ଧ-ଚିରହରିତ୍",
+        "କ୍ରାନ୍ତୀୟ ଆର୍ଦ୍ର ପର୍ଣ୍ଣମୋଚୀ",
+        "ଜୁଆରିଆ"
+      ],
+      "answerIndex": 0,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "କ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Matches TB p.27."
+    },
+    {
+      "id": "geo-ch2-l1-aranya-q21",
+      "num": 21,
+      "question": "ସମୁଦାୟ ଅରଣ୍ୟ ଆୟତନର ପ୍ରାୟ କେତେ ଶତାଂଶ ଗୋଷ୍ଠୀ ଅରଣ୍ୟ ?",
+      "options": [
+        "୬.୩",
+        "୫.୩୬",
+        "୪.୯",
+        "୩.୫"
+      ],
+      "answerIndex": 2,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "ଗ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Removed stray 'ଓ' from PP Q30 stem. Matches TB p.26 (4.9%)."
+    },
+    {
+      "id": "geo-ch2-l1-aranya-q22",
+      "num": 22,
+      "question": "ଭାରତରେ ଜୁଆରିଆ ଅରଣ୍ୟର ସଂଖ୍ୟା କେତେ ?",
+      "options": [
+        "୧୫",
+        "୨୦",
+        "୨୫",
+        "୨୮"
+      ],
+      "answerIndex": 3,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଘ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Retained PP Q31 key (ଘ) ୨୮; note that TB p.27 does not state a specific count of tidal forest sites (national notified mangrove site counts vary)."
+    },
+    {
+      "id": "geo-ch2-l1-aranya-q23",
+      "num": 23,
+      "question": "ଗଙ୍ଗାନଦୀ ଓ ବ୍ରହ୍ମପୁତ୍ର ନଦୀର ଯୁଗ୍ମ ତ୍ରିକୋଣଭୂମିରେ କେଉଁ ଅରଣ୍ୟ ଦେଖାଯାଏ ?",
+      "options": [
+        "ମୌସୁମୀ",
+        "ସୁନ୍ଦରବନ",
+        "ପାର୍ବତ୍ୟ ଅରଣ୍ୟ",
+        "କଣ୍ଟାବନ"
+      ],
+      "answerIndex": 1,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଖ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Matches TB p.27."
+    },
+    {
+      "id": "geo-ch2-l1-aranya-q24",
+      "num": 24,
+      "question": "ଓଡ଼ିଶାର ମହାନଦୀ–ବ୍ରାହ୍ମଣୀ–ବୈତରଣୀର ମିଶ୍ରିତ ତ୍ରିକୋଣଭୂମିରେ ଦେଖାଯାଉଥିବା ଜୁଆରିଆ ଅରଣ୍ୟର ନାମ କ’ଣ ?",
+      "options": [
+        "କ୍ଷୁଦ୍ର ସୁନ୍ଦରବନ",
+        "ନଳ ବନ",
+        "କ୍ରାନ୍ତୀୟ କଣ୍ଟାବନ",
+        "ଆର୍ଦ୍ର ନାତିଶୀତୋଷ୍ଣ"
+      ],
+      "answerIndex": 0,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "କ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Matches TB p.27 ('ଏହାକୁ ହେନ୍ତାଳ ବନ ବା କ୍ଷୁଦ୍ର ସୁନ୍ଦର ବନ କୁହାଯାଏ')."
+    },
+    {
+      "id": "geo-ch2-l1-aranya-q25",
+      "num": 25,
+      "question": "ହାରାହାରି ବାର୍ଷିକ ୫୦ରୁ ୭୫ ସେ.ମି. ବୃଷ୍ଟିପାତ ଅଞ୍ଚଳରେ କେଉଁ ଅରଣ୍ୟ ଦେଖାଯାଏ ?",
+      "options": [
+        "ପାର୍ବତ୍ୟ ଅରଣ୍ୟ",
+        "ଜୁଆରିଆ ଅରଣ୍ୟ",
+        "କ୍ରାନ୍ତୀୟ କଣ୍ଟାବନ ଓ ଗୁଳ୍ମ ଅରଣ୍ୟ",
+        "ଉପକ୍ରାନ୍ତୀୟ ଶୁଷ୍କ ଚିରହରିତ୍"
+      ],
+      "answerIndex": 2,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "ଗ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Fixed PP Q36 option (ଗ) typo 'ଶୁଳ୍କ' -> 'ଗୁଳ୍ମ'. Matches TB p.27."
+    },
+    {
+      "id": "geo-ch2-l1-aranya-q26",
+      "num": 26,
+      "question": "ଯେଉଁ ଅରଣ୍ୟ ବର୍ଷ ସାରା ସବୁଜ ପତ୍ର ଦ୍ଵାରା ପରିପୂର୍ଣ୍ଣ ଥାଏ, ତାକୁ କେଉଁ ଅରଣ୍ୟ କୁହନ୍ତି ?",
+      "options": [
+        "ଚିରହରିତ୍",
+        "ମୌସୁମୀ",
+        "ଜୁଆରିଆ",
+        "ଗୁଳ୍ମ"
+      ],
+      "answerIndex": 0,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "କ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Matches TB p.26 box."
+    },
+    {
+      "id": "geo-ch2-l1-aranya-q27",
+      "num": 27,
+      "question": "ଯେଉଁ ଅରଣ୍ୟର ବୃକ୍ଷଗୁଡ଼ିକ ବର୍ଷର ଏକ ନିର୍ଦ୍ଦିଷ୍ଟ ସମୟରେ ପତ୍ର ଝଡ଼ା ଦିଅନ୍ତି, ତାକୁ କେଉଁ ଅରଣ୍ୟ କୁହାଯାଏ ?",
+      "options": [
+        "ସୁନ୍ଦରବନ",
+        "କ୍ଷୁଦ୍ର ସୁନ୍ଦରବନ",
+        "ପର୍ଣ୍ଣମୋଚୀ",
+        "ସୁରକ୍ଷିତ"
+      ],
+      "answerIndex": 2,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଗ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Matches TB p.27."
+    },
+    {
+      "id": "geo-ch2-l1-aranya-q28",
+      "num": 28,
+      "question": "ସୁନ୍ଦରୀ ବୃକ୍ଷର ଅନ୍ୟ ନାମ କ’ଣ ?",
+      "options": [
+        "କାଜୁରିନା",
+        "କାଣ୍ଡାଲା",
+        "ଗରା",
+        "ତୁଣ୍ଡ"
+      ],
+      "answerIndex": 1,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "ଖ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Fixed PP Q39 option (ଗ) OCR typo 'ଗର୍ଭା' -> 'ଗରା' (goran). Retained PP answer (ଖ) କାଣ୍ଡାଲା (a regional term used for mangrove trees, though botanically Heritiera fomes is Sundari/Sundri)."
+    },
+    {
+      "id": "geo-ch2-l1-aranya-q29",
+      "num": 29,
+      "question": "କେଉଁ ବୃକ୍ଷର କାଠରେ ଡଙ୍ଗା ତିଆରି କରାଯାଏ ?",
+      "options": [
+        "ଝାଉଁ",
+        "ରୋଜଉଡ୍",
+        "ଶ୍ଵେତ ଚନ୍ଦନ",
+        "କୁସୁମ"
+      ],
+      "answerIndex": 0,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "କ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Expanded PP typo 'ଶ୍ଵେତ' -> 'ଶ୍ଵେତ ଚନ୍ଦନ' for clarity. Matches TB p.27 ('କାଜୁରିନା ବା ଝାଉଁ ବୃକ୍ଷର କାଠରେ ଡଙ୍ଗା ତିଆରି ହୁଏ')."
+    },
+    {
+      "id": "geo-ch2-l1-aranya-q30",
+      "num": 30,
+      "question": "କେଉଁ ବୃକ୍ଷର ଫୁଲକୁ ଲୁଗା ରଙ୍ଗ କରିବାରେ ବ୍ୟବହାର କରାଯାଏ ?",
+      "options": [
+        "ଚେଷ୍ଟନଟ",
+        "କଦମ",
+        "ତୁନ୍",
+        "ସୁନ୍ଦରୀ"
+      ],
+      "answerIndex": 2,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "କ",
+      "answerChangedFromSource": true,
+      "verificationNote": "PP Q41 printed wrong answer (କ) ଚେଷ୍ଟନଟ; corrected to (ଗ) ତୁନ୍ (Toona ciliata), whose flowers yield a yellow/red dye used to dye cloth."
+    },
+    {
+      "id": "geo-ch2-l1-aranya-q31",
+      "num": 31,
+      "question": "କେଉଁ ଅରଣ୍ୟ ଆଶ୍ରୟ ବଳୟ ପରି କାର୍ଯ୍ୟ କରିଥାଏ ?",
+      "options": [
+        "ମୌସୁମୀ",
+        "ଚିରହରିତ୍",
+        "ଜୁଆରିଆ",
+        "ପାର୍ବତ୍ୟ"
+      ],
+      "answerIndex": 2,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଗ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Matches TB p.27 (Shelter Belt)."
+    },
+    {
+      "id": "geo-ch2-l1-aranya-q32",
+      "num": 32,
+      "question": "ଗଙ୍ଗାନଦୀର ମୁହାଣଠାରୁ ଦକ୍ଷିଣରେ କେଉଁ ନଦୀର ମୁହାଣ ପର୍ଯ୍ୟନ୍ତ ନିମ୍ନଭୂମି ଓ ତ୍ରିକୋଣଭୂମିରେ ଜୁଆରିଆ ଅରଣ୍ୟ ଦେଖାଯାଏ ?",
+      "options": [
+        "ମହାନଦୀ",
+        "କାବେରୀ",
+        "ଗୋଦାବରୀ",
+        "କୃଷ୍ଣା"
+      ],
+      "answerIndex": 1,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଖ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Matches TB p.27."
+    },
+    {
+      "id": "geo-ch2-l1-aranya-q33",
+      "num": 33,
+      "question": "ଓଡ଼ିଶାର ଭିତରକନିକାରେ କେଉଁ ଅରଣ୍ୟ ଦେଖାଯାଏ ?",
+      "options": [
+        "ହେନ୍ତାଳ",
+        "ମୌସୁମୀ",
+        "ଆର୍ଦ୍ର ପର୍ଣ୍ଣମୋଚୀ",
+        "ସୁନ୍ଦରବନ"
+      ],
+      "answerIndex": 0,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "କ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Matches TB p.27."
+    },
+    {
+      "id": "geo-ch2-l1-aranya-q34",
+      "num": 34,
+      "question": "ସହ୍ୟାଦ୍ରିର ବୃଷ୍ଟିଛାୟା ଅଞ୍ଚଳରେ ନିମ୍ନୋକ୍ତ କେଉଁ ଅରଣ୍ୟ ଦେଖାଯାଏ ?",
+      "options": [
+        "କ୍ରାନ୍ତୀୟ କଣ୍ଟାବନ ଓ ଗୁଳ୍ମ",
+        "ଉପକ୍ରାନ୍ତୀୟ ପାର୍ବତ୍ୟ",
+        "ଉପକ୍ରାନ୍ତୀୟ ଶୁଷ୍କ ଚିରହରିତ୍",
+        "ଆର୍ଦ୍ର ପାର୍ବତ୍ୟ"
+      ],
+      "answerIndex": 0,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "କ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Fixed PP Q46 option (ଗ) typo 'ପରିଚିତ' -> 'ଚିରହରିତ୍'. Matches TB p.27."
+    },
+    {
+      "id": "geo-ch2-l1-aranya-q35",
+      "num": 35,
+      "question": "କେଉଁ ଗଛରୁ ଅଠା ସଂଗ୍ରହ କରାଯାଏ ?",
+      "options": [
+        "ଝାଉଁ",
+        "ବାବୁଲ",
+        "ବର",
+        "ପଲାଶ"
+      ],
+      "answerIndex": 1,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଖ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Matches TB p.29 ('ବାବୁଲ ଗଛରୁ ଅଠା ସଂଗ୍ରହ କରାଯାଏ')."
+    },
+    {
+      "id": "geo-ch2-l1-aranya-q36",
+      "num": 36,
+      "question": "ଉପକ୍ରାନ୍ତୀୟ ଆର୍ଦ୍ର ପାଇନ୍ ଅରଣ୍ୟର ମୁଖ୍ୟ ବୃକ୍ଷଟି କିଏ ?",
+      "options": [
+        "ପଲାଶ",
+        "ଅଲିଭ୍",
+        "ଚିର୍",
+        "ଓକ୍"
+      ],
+      "answerIndex": 2,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଗ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Matches TB p.29 ('ଏଠାରେ ଚିର୍ ହେଉଛି ପ୍ରଧାନ ବୃକ୍ଷ')."
+    }
+  ]
+}

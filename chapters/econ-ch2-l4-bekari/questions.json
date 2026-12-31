@@ -1,0 +1,538 @@
+{
+  "id": "econ-ch2-l4-bekari",
+  "number": 17,
+  "chapterNum": 2,
+  "lessonNum": 4,
+  "titleOdia": "ବେକାରୀ",
+  "titleEn": "Unemployment",
+  "categoryKey": "economics",
+  "categoryOdia": "ଅର୍ଥନୀତି",
+  "chapterLabelOdia": "ଦ୍ଵିତୀୟ ଅଧ୍ୟାୟ (ଚତୁର୍ଥ ପାଠ)",
+  "authorOdia": "ଦ୍ଵିତୀୟ ଅଧ୍ୟାୟ (ଚତୁର୍ଥ ପାଠ) · TB 116–118 / PP 966–968",
+  "sheetTab": "Econ - Unemployment",
+  "chapterPath": "chapters/econ-ch2-l4-bekari/",
+  "chapterUrl": "https://imroshanbarik.github.io/class10-geo-econ-mcq-tests/chapters/econ-ch2-l4-bekari/",
+  "timerMinutes": 30,
+  "youtubeVideoId": "",
+  "youtubeUrl": "https://www.youtube.com/@roshanbarik",
+  "youtubeTitle": "ବେକାରୀ (Unemployment) — 30 Verified MCQs",
+  "questionCount": 30,
+  "stats": {
+    "fixedFromSource": 2,
+    "answerChangedFromSource": 0,
+    "answerFilledFromTextbook": 0,
+    "authoredFromTextbook": 0
+  },
+  "questions": [
+    {
+      "id": "econ-ch2-l4-bekari-q1",
+      "num": 1,
+      "question": "ଆମ ଦେଶରେ ପ୍ରଥମ ପଞ୍ଚବାର୍ଷିକ ଯୋଜନା କେବେ ଆରମ୍ଭ ହୋଇଥିଲା ?",
+      "options": [
+        "1950",
+        "1951",
+        "1952",
+        "1953"
+      ],
+      "answerIndex": 1,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଖ",
+      "answerChangedFromSource": false,
+      "verificationNote": "TB p.116: 1951 ମସିହାରେ ପ୍ରଥମ ପଞ୍ଚବାର୍ଷିକ ଯୋଜନା ଆରମ୍ଭ ହୋଇଥିଲା।"
+    },
+    {
+      "id": "econ-ch2-l4-bekari-q2",
+      "num": 2,
+      "question": "1951 ମସିହା ଆରମ୍ଭରେ ଭାରତର ବେକାରୀ ସଂଖ୍ୟା କେତେ ନିୟୁତରେ ପହଞ୍ଚିଥିଲା ?",
+      "options": [
+        "2.3",
+        "2.4",
+        "3.3",
+        "3.4"
+      ],
+      "answerIndex": 2,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଗ",
+      "answerChangedFromSource": false,
+      "verificationNote": "TB p.116 ଓ Model Set 1 Q20 (p-130): 3.3 ନିୟୁତ।"
+    },
+    {
+      "id": "econ-ch2-l4-bekari-q3",
+      "num": 3,
+      "question": "1991 ଜନଗଣନା ଅନୁଯାୟୀ ଆମ ଦେଶରେ ଶ୍ରମିକ ସଂଖ୍ୟା ମୋଟ ଜନସଂଖ୍ୟାର କେତେ ପ୍ରତିଶତ ଥିଲା ?",
+      "options": [
+        "35.6%",
+        "37.6%",
+        "39.6%",
+        "39.8%"
+      ],
+      "answerIndex": 1,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଖ",
+      "answerChangedFromSource": false,
+      "verificationNote": "TB p.116 ଓ Model Set 1 Q19 (p-130): 37.6%।"
+    },
+    {
+      "id": "econ-ch2-l4-bekari-q4",
+      "num": 4,
+      "question": "2011 ମସିହା ଜନଗଣନାରେ ଭାରତର ଶ୍ରମିକଙ୍କ ସଂଖ୍ୟା ମୋଟ ଜନସଂଖ୍ୟାର କେତେ ପ୍ରତିଶତ ଥିଲା ?",
+      "options": [
+        "36.6%",
+        "36.7%",
+        "39.6%",
+        "39.8%"
+      ],
+      "answerIndex": 3,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଘ",
+      "answerChangedFromSource": false,
+      "verificationNote": "2011 ଜନଗଣନା ଅନୁସାରେ ଶ୍ରମିକ ଅଂଶଗ୍ରହଣ ହାର (WPR) 39.8%। (TB p.116 ରେ 2001 ଜନଗଣନା: 39.3% ଉଲ୍ଲେଖ ଅଛି।)"
+    },
+    {
+      "id": "econ-ch2-l4-bekari-q5",
+      "num": 5,
+      "question": "2011 ଜନଗଣନା ଅନୁଯାୟୀ ଦେଶରେ ମହିଳା ଶ୍ରମିକ ସଂଖ୍ୟା କେତେ ପ୍ରତିଶତ ଥିଲା ?",
+      "options": [
+        "20.6%",
+        "25.6%",
+        "30.6%",
+        "35.6%"
+      ],
+      "answerIndex": 1,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଖ",
+      "answerChangedFromSource": false,
+      "verificationNote": "2011 ଜନଗଣନା ଅନୁସାରେ ମହିଳା ଶ୍ରମିକ ହାର 25.51% (ପ୍ରାୟ 25.6%)। (TB p.116 ରେ 2001 ଜନଗଣନା: 25.75%।)"
+    },
+    {
+      "id": "econ-ch2-l4-bekari-q6",
+      "num": 6,
+      "question": "ସାଧାରଣତଃ ନିଯୁକ୍ତି ସମସ୍ୟାର କେତୋଟି ଦିଗ ଥାଏ ?",
+      "options": [
+        "3",
+        "4",
+        "5",
+        "2"
+      ],
+      "answerIndex": 3,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଘ",
+      "answerChangedFromSource": false,
+      "verificationNote": "TB p.116: (i) ପରିମାଣାତ୍ମକ ଓ (ii) ଗୁଣାତ୍ମକ — 2 ଟି ଦିଗ।"
+    },
+    {
+      "id": "econ-ch2-l4-bekari-q7",
+      "num": 7,
+      "question": "ଭାରତରେ ବେକାରୀ ସମସ୍ୟାକୁ କେତୋଟି ଦୃଷ୍ଟିକୋଣରୁ ବିଚାର କରାଯାଏ ?",
+      "options": [
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "answerIndex": 1,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଖ",
+      "answerChangedFromSource": false,
+      "verificationNote": "TB p.116: 3 ଟି ଦୃଷ୍ଟିକୋଣରୁ ବିଚାର କରାଯାଏ।"
+    },
+    {
+      "id": "econ-ch2-l4-bekari-q8",
+      "num": 8,
+      "question": "ଦେଶରେ ଶ୍ରମଶକ୍ତି ଦେଶର ମୋଟ ଜନସଂଖ୍ୟାର କେତେ ଅଂଶ ?",
+      "options": [
+        "କ୍ଷୁଦ୍ର",
+        "ବୃହତ୍ତ",
+        "ମଧ୍ୟମ",
+        "ସମାନ"
+      ],
+      "answerIndex": 0,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "କ",
+      "answerChangedFromSource": false,
+      "verificationNote": "TB p.116: ଦେଶର ଶ୍ରମଶକ୍ତି ଦେଶର ମୋଟ ଜନସଂଖ୍ୟାର ଏକ କ୍ଷୁଦ୍ର ଅଂଶ ଅଟେ।"
+    },
+    {
+      "id": "econ-ch2-l4-bekari-q9",
+      "num": 9,
+      "question": "ସାଧାରଣ ଭାବେ ନିଯୁକ୍ତି ପାଇଥିବା ଶ୍ରମିକମାନଙ୍କର ଉତ୍ପାଦିକା ଶକ୍ତି କିପରି ହୋଇଥାଏ ?",
+      "options": [
+        "କମ୍",
+        "ବେଶୀ",
+        "ସମାନ",
+        "ମଧ୍ୟମ"
+      ],
+      "answerIndex": 0,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "କ",
+      "answerChangedFromSource": false,
+      "verificationNote": "TB p.116: ସାଧାରଣଭାବେ ନିଯୁକ୍ତି ପାଇଥିବା ଶ୍ରମିକମାନଙ୍କର ଉତ୍ପାଦିକା ଶକ୍ତି କମ୍ ବା ସ୍ୱଳ୍ପ।"
+    },
+    {
+      "id": "econ-ch2-l4-bekari-q10",
+      "num": 10,
+      "question": "ଜାତୀୟ ରିପୋର୍ଟ ଅନୁସାରେ ଅନ୍ୟାନ୍ୟ ଉନ୍ନତ ଦେଶମାନଙ୍କ ତୁଳନାରେ ଆମ ଦେଶର କେଉଁ ଶ୍ରମିକ ସଂଖ୍ୟା ବହୁତ କମ୍ ?",
+      "options": [
+        "ପୁରୁଷ",
+        "ମହିଳା",
+        "ବୃଦ୍ଧ",
+        "ଶିଶୁ"
+      ],
+      "answerIndex": 1,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଖ",
+      "answerChangedFromSource": false,
+      "verificationNote": "TB p.116: ମହିଳା ଶ୍ରମିକଙ୍କ ସଂଖ୍ୟା ଅତି କମ୍।"
+    },
+    {
+      "id": "econ-ch2-l4-bekari-q11",
+      "num": 11,
+      "question": "ବେକାରୀକୁ କେତେ ଭାଗରେ ବିଭକ୍ତ କରାଯାଇଛି ?",
+      "options": [
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "answerIndex": 3,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଘ",
+      "answerChangedFromSource": false,
+      "verificationNote": "TB p.117: ଋତୁକାଳୀନ, ପ୍ରଚ୍ଛନ୍ନ, ସଂଘାତଜନିତ, ସଂସ୍ଥାନୀୟ ଓ ପ୍ରାବିଧିକ — 5 ପ୍ରକାର।"
+    },
+    {
+      "id": "econ-ch2-l4-bekari-q12",
+      "num": 12,
+      "question": "ଜଣେ କାର୍ଯ୍ୟକ୍ଷମ ବ୍ୟକ୍ତି ଯଦି କୌଣସି ଉତ୍ପାଦନ କାର୍ଯ୍ୟରେ ନିୟୋଜିତ ନଥାଏ ତାକୁ କ’ଣ କୁହାଯାଏ ?",
+      "options": [
+        "ବେକାରୀ",
+        "ଅର୍ଦ୍ଧବେକାରୀ",
+        "ଚରମ ବେକାରୀ",
+        "ପ୍ରଚ୍ଛନ୍ନ ବେକାରୀ"
+      ],
+      "answerIndex": 0,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "କ",
+      "answerChangedFromSource": false,
+      "verificationNote": "TB p.116: ଉତ୍ପାଦନ କାର୍ଯ୍ୟରେ ନିୟୋଜିତ ନଥିବା କାର୍ଯ୍ୟକ୍ଷମ ବ୍ୟକ୍ତିଙ୍କୁ ବେକାର କୁହାଯାଏ।"
+    },
+    {
+      "id": "econ-ch2-l4-bekari-q13",
+      "num": 13,
+      "question": "ଋତୁକାଳୀନ ବେକାରୀ କେଉଁଠାରେ ଦେଖାଯାଆନ୍ତି ?",
+      "options": [
+        "ଶିଳ୍ପ",
+        "କୃଷି",
+        "ଖଣିଜ",
+        "ସହରାଞ୍ଚଳ"
+      ],
+      "answerIndex": 1,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଖ",
+      "answerChangedFromSource": false,
+      "verificationNote": "TB p.117: କୃଷି ମୌସୁମୀ ଉପରେ ନିର୍ଭରଶୀଳ ହେତୁ କୃଷିକ୍ଷେତ୍ରରେ ଋତୁକାଳୀନ ବେକାରୀ ଦେଖାଯାଏ।"
+    },
+    {
+      "id": "econ-ch2-l4-bekari-q14",
+      "num": 14,
+      "question": "କେଉଁ ପ୍ରକାର ଦେଶରେ ଋତୁକାଳୀନ ବେକାରୀ ଅଧିକ ଦେଖାଯାଆନ୍ତି ?",
+      "options": [
+        "ଶିଳ୍ପୋନ୍ନତ",
+        "କୃଷିପ୍ରଧାନ",
+        "ଗ୍ରୀଷ୍ମପ୍ରଧାନ",
+        "ଶୀତପ୍ରଧାନ"
+      ],
+      "answerIndex": 1,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଖ",
+      "answerChangedFromSource": false,
+      "verificationNote": "TB p.117: ଭାରତ ଭଳି କୃଷିପ୍ରଧାନ ଦେଶରେ ଋତୁକାଳୀନ ବେକାରୀ ଅଧିକ।"
+    },
+    {
+      "id": "econ-ch2-l4-bekari-q15",
+      "num": 15,
+      "question": "କେଉଁ ଦେଶରେ ସଂସ୍ଥାନୀୟ ବେକାରୀ ଦେଖାଯାଆନ୍ତି ?",
+      "options": [
+        "ଭାରତ",
+        "ଇଂଲଣ୍ଡ",
+        "ଜାପାନ",
+        "ଆମେରିକା"
+      ],
+      "answerIndex": 0,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "କ",
+      "answerChangedFromSource": false,
+      "verificationNote": "TB p.117: ଭାରତ ଭଳି ବିକାଶୋନ୍ମୁଖୀ ଦେଶରେ ସଂସ୍ଥାନୀୟ ବେକାରୀ ଦେଖାଯାଏ।"
+    },
+    {
+      "id": "econ-ch2-l4-bekari-q16",
+      "num": 16,
+      "question": "କେଉଁ ଅଞ୍ଚଳରେ ପ୍ରାବିଧିକ ବେକାରୀ ଅଧିକ ଦେଖାଯାଆନ୍ତି ?",
+      "options": [
+        "ଗ୍ରାମାଞ୍ଚଳ",
+        "ଶିଳ୍ପାଞ୍ଚଳ",
+        "ସହରାଞ୍ଚଳ",
+        "କେନ୍ଦ୍ରାଞ୍ଚଳ"
+      ],
+      "answerIndex": 2,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଗ",
+      "answerChangedFromSource": false,
+      "verificationNote": "TB p.117: ଶିକ୍ଷାର ପ୍ରସାର ଅଧିକ ହେତୁ ସହରାଞ୍ଚଳରେ ପ୍ରାବିଧିକ ବେକାରୀଙ୍କ ସଂଖ୍ୟା ଅଧିକ।"
+    },
+    {
+      "id": "econ-ch2-l4-bekari-q17",
+      "num": 17,
+      "question": "କେଉଁ ଦେଶରେ ସଂସ୍ଥାନୀୟ ବେକାରୀ ଦେଖାଯାଆନ୍ତି ?",
+      "options": [
+        "ବିକଶିତ ଦେଶ",
+        "ବିକାଶୋନ୍ମୁଖୀ ଦେଶ",
+        "ନିମ୍ନ ଆୟ",
+        "ଉଚ୍ଚ ଆୟ"
+      ],
+      "answerIndex": 1,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "ଖ",
+      "answerChangedFromSource": false,
+      "verificationNote": "TB p.117 ଅନୁଯାୟୀ ବିକାଶୋନ୍ମୁଖୀ ଦେଶ (PP ର ‘ବିକାଶୋନ୍ମୁଖୀ’ ରେ ‘ଦେଶ’ ଯୋଡ଼ାଗଲା)।"
+    },
+    {
+      "id": "econ-ch2-l4-bekari-q18",
+      "num": 18,
+      "question": "ରିକ୍ସାଚାଳକ କେଉଁ ବେକାରୀର ଅନ୍ତର୍ଗତ ?",
+      "options": [
+        "ଋତୁକାଳୀନ",
+        "ପ୍ରଚ୍ଛନ୍ନ",
+        "ପ୍ରାବିଧିକ",
+        "ସଂସ୍ଥାନୀୟ"
+      ],
+      "answerIndex": 1,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଖ",
+      "answerChangedFromSource": false,
+      "verificationNote": "TB p.117: ଆବଶ୍ୟକତାରୁ ଅଧିକ ରିକ୍ସାଚାଳକ ନିୟୋଜିତ ଥିବାରୁ ଏହା ପ୍ରଚ୍ଛନ୍ନ ବେକାରୀର ଉଦାହରଣ।"
+    },
+    {
+      "id": "econ-ch2-l4-bekari-q19",
+      "num": 19,
+      "question": "ପୁଞ୍ଜି ଅଭାବରେ ନିଯୁକ୍ତି ବାଧାପ୍ରାପ୍ତ ହେଲେ କେଉଁ ପ୍ରକାର ବେକାରୀ ସୃଷ୍ଟି ହୁଅନ୍ତି ?",
+      "options": [
+        "ପ୍ରଚ୍ଛନ୍ନ",
+        "ପ୍ରାବିଧିକ",
+        "ଅର୍ଦ୍ଧ",
+        "ସଂସ୍ଥାନୀୟ"
+      ],
+      "answerIndex": 3,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଘ",
+      "answerChangedFromSource": false,
+      "verificationNote": "TB p.117: ସମ୍ବଳ ବା ପୁଞ୍ଜି ଅଭାବରୁ ସୃଷ୍ଟ ବେକାରୀ ହେଉଛି ସଂସ୍ଥାନୀୟ ବେକାରୀ।"
+    },
+    {
+      "id": "econ-ch2-l4-bekari-q20",
+      "num": 20,
+      "question": "ଶିଳ୍ପୋନ୍ନତ ଦେଶରେ କେଉଁ ପ୍ରକାର ବେକାରୀ ଦେଖାଯାଆନ୍ତି ?",
+      "options": [
+        "ପ୍ରଚ୍ଛନ୍ନ",
+        "ପ୍ରାବିଧିକ",
+        "ସଂସ୍ଥାନୀୟ",
+        "ସଂଘାତଜନିତ"
+      ],
+      "answerIndex": 3,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଘ",
+      "answerChangedFromSource": false,
+      "verificationNote": "TB p.117: ସଂଘାତଜନିତ ବେକାରୀ ମୁଖ୍ୟତଃ ଶିଳ୍ପୋନ୍ନତ ଦେଶରେ ଦେଖାଯାଏ।"
+    },
+    {
+      "id": "econ-ch2-l4-bekari-q21",
+      "num": 21,
+      "question": "ଶିକ୍ଷାଗତ ଯୋଗ୍ୟତା ଥାଇ ମଧ୍ୟ ଅନେକ ଲୋକ କର୍ମନିଯୁକ୍ତି ନ ପାଇଲେ କେଉଁ ବେକାରୀ ସୃଷ୍ଟି ହୁଅନ୍ତି ?",
+      "options": [
+        "ଅର୍ଦ୍ଧବେକାରୀ",
+        "ପ୍ରଚ୍ଛନ୍ନ",
+        "ପ୍ରାବିଧିକ",
+        "ସଂସ୍ଥାନୀୟ"
+      ],
+      "answerIndex": 2,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଗ",
+      "answerChangedFromSource": false,
+      "verificationNote": "TB p.117 ରେ ଶିକ୍ଷିତ ବେକାରୀକୁ ପ୍ରାବିଧିକ ବେକାରୀ ଅନ୍ତର୍ଗତ ଦର୍ଶାଯାଇଛି।"
+    },
+    {
+      "id": "econ-ch2-l4-bekari-q22",
+      "num": 22,
+      "question": "ଶିଳ୍ପ କ୍ଷେତ୍ରରେ ନୂତନ ପ୍ରଯୁକ୍ତିବିଦ୍ୟାର ବିକାଶ ହେଲେ କେଉଁ ବେକାରୀ ସଂଖ୍ୟା ବଢ଼ିଥାଏ ?",
+      "options": [
+        "ପ୍ରଚ୍ଛନ୍ନ",
+        "ସଂଘାତଜନିତ",
+        "ସଂସ୍ଥାନୀୟ",
+        "ଋତୁକାଳୀନ"
+      ],
+      "answerIndex": 1,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଖ",
+      "answerChangedFromSource": false,
+      "verificationNote": "TB p.117 ଅନୁସାରେ ନୂତନ ପ୍ରଯୁକ୍ତିବିଦ୍ୟା ଯୋଗୁଁ ଶ୍ରମିକ ଛଟେଇ ହୋଇ ସଂଘାତଜନିତ ବେକାରୀ ସୃଷ୍ଟି ହୁଏ।"
+    },
+    {
+      "id": "econ-ch2-l4-bekari-q23",
+      "num": 23,
+      "question": "ଭାରତ ପରି ଅଧିକ ଜନସଂଖ୍ୟା ବିଶିଷ୍ଟ ଦେଶ ପାଇଁ କେଉଁ ବେକାରୀ କ୍ଷତିକାରକ ?",
+      "options": [
+        "ପ୍ରଚ୍ଛନ୍ନ",
+        "ଋତୁକାଳୀନ",
+        "ସଂସ୍ଥାନୀୟ",
+        "ସଂଘାତଜନିତ"
+      ],
+      "answerIndex": 2,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଗ",
+      "answerChangedFromSource": false,
+      "verificationNote": "PP ଉତ୍ତର C (ସଂସ୍ଥାନୀୟ) ରଖାଗଲା; ସୂଚନାଯୋଗ୍ୟ ଯେ TB p.117 ରେ ଏହି ବାକ୍ୟଟି ‘ପ୍ରାବିଧିକ ବେକାରୀ’ (ଯନ୍ତ୍ରପାତି ବ୍ୟବହାର) ଅଧୀନରେ ଅଛି, ଯାହା ବିକଳ୍ପରେ ନାହିଁ।"
+    },
+    {
+      "id": "econ-ch2-l4-bekari-q24",
+      "num": 24,
+      "question": "ଭାରତରେ କୃଷି କାର୍ଯ୍ୟ କେଉଁ ଭିତ୍ତିକ ହୋଇଥାଏ ?",
+      "options": [
+        "ଶିକ୍ଷାଭିତ୍ତିକ",
+        "ଶ୍ରମଭିତ୍ତିକ",
+        "ଋତୁଭିତ୍ତିକ",
+        "ଅର୍ଥଭିତ୍ତିକ"
+      ],
+      "answerIndex": 2,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଗ",
+      "answerChangedFromSource": false,
+      "verificationNote": "TB p.116: କୃଷି ଭାରତରେ ଋତୁଭିତ୍ତିକ ହୋଇଥିବା ହେତୁ ଗ୍ରାମାଞ୍ଚଳରେ ବେକାରୀ ଅଧିକ।"
+    },
+    {
+      "id": "econ-ch2-l4-bekari-q25",
+      "num": 25,
+      "question": "ନିମ୍ନ ମଧ୍ୟରୁ କେଉଁଟି ବେକାରୀ ଦୂରୀକରଣ କାର୍ଯ୍ୟକ୍ରମ ଅଟେ ?",
+      "options": [
+        "PMRY",
+        "NGO",
+        "LPEO",
+        "FEED"
+      ],
+      "answerIndex": 0,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "କ",
+      "answerChangedFromSource": false,
+      "verificationNote": "TB p.114: ପ୍ରଧାନମନ୍ତ୍ରୀ ରୋଜଗାର ଯୋଜନା (PMRY, 1993)।"
+    },
+    {
+      "id": "econ-ch2-l4-bekari-q26",
+      "num": 26,
+      "question": "ରାଜ୍ୟ ସରକାର ସ୍କୁଲ ମାନଙ୍କରେ କେଉଁ ଶିକ୍ଷାର ଆରମ୍ଭ କରିଛନ୍ତି ?",
+      "options": [
+        "ଶାରୀରିକ ଶିକ୍ଷା",
+        "ଧନ୍ଦାମୂଳକ ଶିକ୍ଷା",
+        "ଇଂରେଜୀ ଶିକ୍ଷା",
+        "ଲାଇବ୍ରେରୀ"
+      ],
+      "answerIndex": 1,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଖ",
+      "answerChangedFromSource": false,
+      "verificationNote": "TB p.118: ରାଜ୍ୟ ସରକାର ସ୍କୁଲ ଶିକ୍ଷାରେ ଧନ୍ଦାମୂଳକ ବୈଷୟିକ ଶିକ୍ଷାକୁ ସାମିଲ କରିଛନ୍ତି।"
+    },
+    {
+      "id": "econ-ch2-l4-bekari-q27",
+      "num": 27,
+      "question": "ଆମ ଦେଶରେ କାହାକୁ ତାଲିମ ଦେବା ପାଇଁ ଧନ୍ଦାମୂଳକ ତାଲିମ କେନ୍ଦ୍ରମାନ ସ୍ଥାପନ କରାଯାଇଛି ?",
+      "options": [
+        "ଶିକ୍ଷକ",
+        "କୃଷକ",
+        "ଡାକ୍ତର",
+        "ବେକାରୀ"
+      ],
+      "answerIndex": 3,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଘ",
+      "answerChangedFromSource": false,
+      "verificationNote": "TB p.118: ବେକାରମାନଙ୍କୁ ତାଲିମ ଦେବା ପାଇଁ ବିଭିନ୍ନ ଧନ୍ଦାମୂଳକ କେନ୍ଦ୍ର ସ୍ଥାପିତ।"
+    },
+    {
+      "id": "econ-ch2-l4-bekari-q28",
+      "num": 28,
+      "question": "କୃଷିକ୍ଷେତ୍ରରେ ଆଧୁନିକ ଯନ୍ତ୍ରପାତି ବ୍ୟବହାର ହେବା ଦ୍ୱାରା କାହାର ନିଯୁକ୍ତି ହ୍ରାସ ପାଇଆସୁଛି ?",
+      "options": [
+        "ବୈଜ୍ଞାନିକ",
+        "ଶିକ୍ଷକ",
+        "ଶ୍ରମିକ",
+        "ଉଦ୍ଭାବକ"
+      ],
+      "answerIndex": 2,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଗ",
+      "answerChangedFromSource": false,
+      "verificationNote": "TB p.117: ଟ୍ରାକ୍ଟର ଓ କମ୍ପ୍ୟୁଟର ପ୍ରଚଳନ ପରଠାରୁ ଶ୍ରମିକ ନିଯୁକ୍ତି ହ୍ରାସ ପାଉଛି।"
+    },
+    {
+      "id": "econ-ch2-l4-bekari-q29",
+      "num": 29,
+      "question": "ସଂସ୍ଥାନୀୟ ବେକାରୀ ସଂଖ୍ୟା କେଉଁଠି ଅଧିକ ?",
+      "options": [
+        "ଶ୍ରୀଲଙ୍କା",
+        "ଚୀନ୍",
+        "ଜାପାନ",
+        "ଜର୍ମାନୀ"
+      ],
+      "answerIndex": 0,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "କ",
+      "answerChangedFromSource": false,
+      "verificationNote": "PP ର ‘ଜର୍ମାନ’ କୁ ‘ଜର୍ମାନୀ’ କରାଗଲା। ଶ୍ରୀଲଙ୍କା ଏକ ବିକାଶୋନ୍ମୁଖୀ ଦେଶ ହୋଇଥିବାରୁ ସେଠାରେ ସଂସ୍ଥାନୀୟ ବେକାରୀ ଅଧିକ।"
+    },
+    {
+      "id": "econ-ch2-l4-bekari-q30",
+      "num": 30,
+      "question": "ଭାରତ ପରି ବିକାଶୋନ୍ମୁଖୀ ଦେଶରେ କେଉଁ ସମସ୍ୟା ଆର୍ଥିକ ପ୍ରଗତିର ମୁଖ୍ୟ ପ୍ରତିବନ୍ଧକ ଅଟେ ?",
+      "options": [
+        "ବିପତ୍ତି ଓ ବିପର୍ଯ୍ୟୟ",
+        "ବେକାରୀ",
+        "ଶିକ୍ଷା",
+        "ସ୍ୱାସ୍ଥ୍ୟ"
+      ],
+      "answerIndex": 1,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଖ",
+      "answerChangedFromSource": false,
+      "verificationNote": "TB p.116: ଭାରତ ଭଳି ବିକାଶୋନ୍ମୁଖୀ ଦେଶରେ ବେକାରୀ ଆର୍ଥିକ ପ୍ରଗତିର ଏକ ମୁଖ୍ୟ ପ୍ରତିବନ୍ଧକ।"
+    }
+  ]
+}

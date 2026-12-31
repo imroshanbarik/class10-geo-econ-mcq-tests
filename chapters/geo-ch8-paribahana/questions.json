@@ -1,0 +1,878 @@
+{
+  "id": "geo-ch8-paribahana",
+  "number": 11,
+  "chapterNum": 8,
+  "lessonNum": null,
+  "titleOdia": "ପରିବହନ, ଯୋଗାଯୋଗ ଓ ବାଣିଜ୍ୟ",
+  "titleEn": "Transport, Communication & Trade",
+  "categoryKey": "geography",
+  "categoryOdia": "ଭୂଗୋଳ",
+  "chapterLabelOdia": "ଅଷ୍ଟମ ଅଧ୍ୟାୟ",
+  "authorOdia": "ଅଷ୍ଟମ ଅଧ୍ୟାୟ · PP 941–944",
+  "sheetTab": "Geo - Transport Communication & Trade",
+  "chapterPath": "chapters/geo-ch8-paribahana/",
+  "chapterUrl": "https://imroshanbarik.github.io/class10-geo-econ-mcq-tests/chapters/geo-ch8-paribahana/",
+  "timerMinutes": 50,
+  "youtubeVideoId": "",
+  "youtubeUrl": "https://www.youtube.com/@roshanbarik",
+  "youtubeTitle": "ପରିବହନ, ଯୋଗାଯୋଗ ଓ ବାଣିଜ୍ୟ (Transport, Communication & Trade) — 50 Verified MCQs",
+  "questionCount": 50,
+  "stats": {
+    "fixedFromSource": 14,
+    "answerChangedFromSource": 2,
+    "answerFilledFromTextbook": 0,
+    "authoredFromTextbook": 0
+  },
+  "questions": [
+    {
+      "id": "geo-ch8-paribahana-q1",
+      "num": 1,
+      "question": "ଦେଶର ଆର୍ଥିକ ଅବସ୍ଥାକୁ ସୁଦୃଢ଼ କରିବାରେ ସହାୟକ ହେଉଥିବା ସମସ୍ତ ସମ୍ବଳକୁ କ'ଣ କୁହାଯାଏ ?",
+      "options": [
+        "ଆଧାରିକ ସଂରଚନା",
+        "ବିକଶିତ ସମ୍ବଳ",
+        "ଅର୍ଥନୈତିକ ଅନୁଷ୍ଠାନ",
+        "ସାଂସ୍କୃତିକ ସମ୍ବଳ"
+      ],
+      "answerIndex": 0,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "କ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Verified against BSE Odisha Textbook p.100."
+    },
+    {
+      "id": "geo-ch8-paribahana-q2",
+      "num": 2,
+      "question": "ନିମ୍ନଲିଖିତ ମଧ୍ୟରୁ କେଉଁଟି ପରିବହନ ଆଧାରିକ ସଂରଚନାର ଏକ ମାଧ୍ୟମ ନୁହେଁ ?",
+      "options": [
+        "ରେଳପଥ",
+        "ଟେଲିଫୋନ୍",
+        "ବନ୍ଦର",
+        "ସଡ଼କପଥ"
+      ],
+      "answerIndex": 1,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "ଘ",
+      "answerChangedFromSource": true,
+      "verificationNote": "PP had garbled stem/option D ('ନଦୀପଥର ସଂରଚନା...' and '(d) ଉତ୍ତମ ଆଧାରିକ', printed key D). Reconstructed from BSE Textbook p.100: railways, roads, and ports are transport infrastructure, whereas telephone is a communication medium."
+    },
+    {
+      "id": "geo-ch8-paribahana-q3",
+      "num": 3,
+      "question": "କେଉଁଟି ଯୋଗାଯୋଗର ମାଧ୍ୟମ ନୁହେଁ ?",
+      "options": [
+        "ଟେଲିଭିଜନ୍",
+        "ଇଣ୍ଟରନେଟ୍",
+        "ଟେଲିଫୋନ୍",
+        "ବିମାନବନ୍ଦର"
+      ],
+      "answerIndex": 3,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "କ",
+      "answerChangedFromSource": true,
+      "verificationNote": "PP had duplicate options (a) ଟେଲିଭିଜନ୍ / (b) ଦୂରଦର୍ଶନ, garbled (c) ପରିବହନ/ଇଣ୍ଟରନେଟ୍, and wrong printed answer (A). Cleaned per BSE Textbook p.100 & 110–111; airport (ବିମାନବନ୍ଦର) is a transport facility, not a communication medium."
+    },
+    {
+      "id": "geo-ch8-paribahana-q4",
+      "num": 4,
+      "question": "ଭାରତରେ କ'ଣ ନିର୍ମାଣର ବହୁପୁରାତନ ପ୍ରମାଣ ହରପ୍ପା ଓ ମହେଞ୍ଜୋଦାରୋ ସଭ୍ୟତାରୁ ମିଳିଥାଏ ?",
+      "options": [
+        "ମେସୋପଟାମିଆ",
+        "ମୋଗଲ ସଭ୍ୟତା",
+        "ମିଶର ସଭ୍ୟତା",
+        "ସଡ଼କପଥ ନିର୍ମାଣ"
+      ],
+      "answerIndex": 3,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "ଘ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Minor grammar fix ('ନିର୍ମାଣ' → 'ନିର୍ମାଣର'). Verified against BSE Textbook p.101."
+    },
+    {
+      "id": "geo-ch8-paribahana-q5",
+      "num": 5,
+      "question": "କେଉଁ ଶାସକଙ୍କ ଅମଳରେ ଗ୍ରାଣ୍ଡ୍‌ଟ୍ରଙ୍କ୍ ରୋଡ୍ ନିର୍ମାଣ କରାଯାଇଥିଲା ?",
+      "options": [
+        "ନାଦିରଶାହା",
+        "ଜାହାଙ୍ଗୀର",
+        "ଶେରଶାହା",
+        "ଆକବର"
+      ],
+      "answerIndex": 2,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଗ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Verified against BSE Textbook p.101 (Sher Shah Suri)."
+    },
+    {
+      "id": "geo-ch8-paribahana-q6",
+      "num": 6,
+      "question": "ବର୍ତ୍ତମାନ ଭାରତର ସମୁଦାୟ ସଡ଼କ ପଥର ଦୈର୍ଘ୍ୟ କେତେ କିଲୋମିଟର ?",
+      "options": [
+        "୫୯.୩୨ ଲକ୍ଷ",
+        "୩୦.୦୨ ଲକ୍ଷ",
+        "୬୨.୫ ଲକ୍ଷ",
+        "୪୨.୧୩ ଲକ୍ଷ"
+      ],
+      "answerIndex": 0,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "କ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Matches BSE Textbook p.101 (59.32 lakh km). Note: recent MoRTH data (2024–25) reports India's total road network at ~66.7 lakh km."
+    },
+    {
+      "id": "geo-ch8-paribahana-q7",
+      "num": 7,
+      "question": "ସଡ଼କପଥ ପରିବହନ ବ୍ୟବସ୍ଥାରେ ଭାରତର ସ୍ଥାନ ପୃଥିବୀରେ କେତେ ?",
+      "options": [
+        "ପ୍ରଥମ",
+        "ଦ୍ୱିତୀୟ",
+        "ତୃତୀୟ",
+        "ଚତୁର୍ଥ"
+      ],
+      "answerIndex": 1,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଖ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Verified against BSE Textbook p.101 (2nd largest in the world after USA)."
+    },
+    {
+      "id": "geo-ch8-paribahana-q8",
+      "num": 8,
+      "question": "ରାଜ୍ୟଗୁଡ଼ିକର ରାଜଧାନୀ, ପ୍ରଧାନ ସହର, ଶିଳ୍ପ ଓ ଖଣିଜ ଅଞ୍ଚଳ ଏବଂ ବନ୍ଦରଗୁଡ଼ିକୁ ସଂଯୋଗ କରୁଥିବା ସଡ଼କପଥ କେଉଁ ଶ୍ରେଣୀର ?",
+      "options": [
+        "ଜାତୀୟ ରାଜପଥ",
+        "ରାଜ୍ୟ ରାଜପଥ",
+        "ମୁଖ୍ୟ ଜିଲ୍ଲା ସଡ଼କପଥ",
+        "ସୀମାନ୍ତ ସଡ଼କ ପଥ"
+      ],
+      "answerIndex": 0,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "କ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Verified against BSE Textbook p.101."
+    },
+    {
+      "id": "geo-ch8-paribahana-q9",
+      "num": 9,
+      "question": "ଭାରତରେ କେତେ ଦୈର୍ଘ୍ୟର ଜାତୀୟ ରାଜପଥ ଅଛି ?",
+      "options": [
+        "୧ ଲକ୍ଷ ୪୨ ହଜାର କି.ମି.",
+        "୧ ଲକ୍ଷ ୫୦ ହଜାର କି.ମି.",
+        "୨ ଲକ୍ଷ କି.ମି.",
+        "୧ ଲକ୍ଷ ୩୦ ହଜାର କି.ମି."
+      ],
+      "answerIndex": 0,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "କ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Matches BSE Textbook p.101 (~1.42 lakh km). Note: recent MoRTH data puts NH length at ~1.46 lakh km."
+    },
+    {
+      "id": "geo-ch8-paribahana-q10",
+      "num": 10,
+      "question": "କେଉଁ ଜାତୀୟ ରାଜପଥ କୋଲକାତାରୁ ବାହାରି ଆମ ରାଜ୍ୟର ରାଜଧାନୀ ଭୁବନେଶ୍ୱର ଦେଇ ଚେନ୍ନାଇ ପର୍ଯ୍ୟନ୍ତ ଯାଇଛି ?",
+      "options": [
+        "୪୪ ନମ୍ବର",
+        "୫ ନମ୍ବର",
+        "୧୬ ନମ୍ବର",
+        "୬ ନମ୍ବର"
+      ],
+      "answerIndex": 2,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଗ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Verified against BSE Textbook p.101. NH-16 was formerly known as NH-5."
+    },
+    {
+      "id": "geo-ch8-paribahana-q11",
+      "num": 11,
+      "question": "କୋଲକାତାରୁ ବାହାରି ଆସନସୋଲ୍, କାନପୁର, ଦିଲ୍ଲୀ ଆଦି ସହର ଦେଇ ଅମୃତସର ପର୍ଯ୍ୟନ୍ତ ଯାଇଥିବା ରାସ୍ତାର ନାମ କ'ଣ ?",
+      "options": [
+        "କଲିକତାରୁ-ଚେନ୍ନାଇ",
+        "ପୁଣେ-ସୋଲାପୁର",
+        "କୁରୁକ୍ଷେତ୍ର-ଆମ୍ବେଲା",
+        "ଗ୍ରାଣ୍ଡ୍-ଟ୍ରଙ୍କ୍ ରୋଡ୍"
+      ],
+      "answerIndex": 3,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "ଘ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Fixed typo in option (b) 'ସୋଲୋପୁର' → 'ସୋଲାପୁର'. Verified against BSE Textbook p.101."
+    },
+    {
+      "id": "geo-ch8-paribahana-q12",
+      "num": 12,
+      "question": "ଭାରତର ଦୀର୍ଘତମ ଜାତୀୟ ରାଜପଥ NH-44 କେଉଁଠାରୁ କେଉଁ ପର୍ଯ୍ୟନ୍ତ ଯାଇଛି ?",
+      "options": [
+        "କଲିକତାରୁ ଚେନ୍ନାଇ",
+        "ଶ୍ରୀନଗର ଠାରୁ କନ୍ୟାକୁମାରୀ",
+        "ଦିଲ୍ଲୀରୁ ଚେନ୍ନାଇ",
+        "ପୋରବନ୍ଦରରୁ ସିଲିଚର"
+      ],
+      "answerIndex": 1,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଖ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Verified against BSE Textbook p.101."
+    },
+    {
+      "id": "geo-ch8-paribahana-q13",
+      "num": 13,
+      "question": "ଭାରତର ଦୀର୍ଘତମ ଜାତୀୟ ରାଜପଥ NH-44 ର ଦୈର୍ଘ୍ୟ କେତେ ?",
+      "options": [
+        "୩୪୨୪ କି.ମି.",
+        "୩୨୦୦ କି.ମି.",
+        "୩୭୪୫ କି.ମି.",
+        "୩୯୦୦ କି.ମି."
+      ],
+      "answerIndex": 2,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଗ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Matches BSE Textbook p.101 (3,745 km). Note: revised NHAI alignments list ~3,745–4,112 km depending on route version."
+    },
+    {
+      "id": "geo-ch8-paribahana-q14",
+      "num": 14,
+      "question": "ଭାରତର କେଉଁ ରାଜ୍ୟରେ ରାଜ୍ୟ ରାଜପଥର ଦୈର୍ଘ୍ୟ ପରିମାଣ ସବୁଠାରୁ ଅଧିକ ?",
+      "options": [
+        "ମଧ୍ୟପ୍ରଦେଶ",
+        "ବିହାର",
+        "ଉତ୍ତରପ୍ରଦେଶ",
+        "ମହାରାଷ୍ଟ୍ର"
+      ],
+      "answerIndex": 3,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଘ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Verified against BSE Textbook p.103 (Maharashtra ~33,705 km)."
+    },
+    {
+      "id": "geo-ch8-paribahana-q15",
+      "num": 15,
+      "question": "ଜିଲ୍ଲା ସଡ଼କ ପଥର ରକ୍ଷଣାବେକ୍ଷଣ ଦାୟିତ୍ୱ କାହା ଉପରେ ନ୍ୟସ୍ତ ଥାଏ ?",
+      "options": [
+        "ଜିଲ୍ଲାପାଳ",
+        "ମଣ୍ଡଳ ଉନ୍ନୟନ ଅଧିକାରୀ",
+        "ଜିଲ୍ଲା ପରିଷଦ",
+        "ଗ୍ରାମ ପଞ୍ଚାୟତ"
+      ],
+      "answerIndex": 2,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଗ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Verified against BSE Textbook p.103."
+    },
+    {
+      "id": "geo-ch8-paribahana-q16",
+      "num": 16,
+      "question": "ଦିଲ୍ଲୀ, କୋଲକାତା, ଚେନ୍ନାଇ ଓ ମୁମ୍ବାଇ ସହରଗୁଡ଼ିକୁ କେଉଁ ସଡ଼କପଥ ସଂଯୁକ୍ତ କରୁଅଛି ?",
+      "options": [
+        "ଗ୍ରାଣ୍ଡ୍‌ଟ୍ରଙ୍କ୍ ରୋଡ୍",
+        "କଲିକତା-ଚେନ୍ନାଇ ରୋଡ୍",
+        "ଶ୍ରୀନଗରରୁ କନ୍ୟାକୁମାରୀ",
+        "ସ୍ୱର୍ଣ୍ଣ ଚତୁର୍ଭୁଜ ମହାରାଜମାର୍ଗ"
+      ],
+      "answerIndex": 3,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଘ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Verified against BSE Textbook p.103 (Golden Quadrilateral Super Highways, 5,840 km)."
+    },
+    {
+      "id": "geo-ch8-paribahana-q17",
+      "num": 17,
+      "question": "ସୀମାନ୍ତ ସଡ଼କପଥ କାହିଁକି ନିର୍ମାଣ କରାଯାଇଛି ?",
+      "options": [
+        "ଜାତୀୟ ସୁରକ୍ଷାକୁ ସୁଦୃଢ଼ କରିବା ପାଇଁ",
+        "ବିଦେଶ ରାଷ୍ଟ୍ରକୁ ଯିବା ପାଇଁ",
+        "ଶତ୍ରୁମାନଙ୍କୁ ଦୂରେଇ ରଖିବା ପାଇଁ",
+        "ବିଦେଶ ରାଷ୍ଟ୍ର ସହିତ ବାଣିଜ୍ୟ କରିବାପାଇଁ"
+      ],
+      "answerIndex": 0,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "କ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Verified against BSE Textbook p.103 (BRO established in 1960)."
+    },
+    {
+      "id": "geo-ch8-paribahana-q18",
+      "num": 18,
+      "question": "ପୃଥିବୀର ସର୍ବୋଚ୍ଚ ସଡ଼କପଥ କେଉଁଠାରେ ଯାଇଛି ?",
+      "options": [
+        "ଦିଲ୍ଲୀରୁ ଚଣ୍ଡୀଗଡ଼",
+        "ଦିଲ୍ଲୀ-ମିରଟ ଦ୍ରୁତ ରାଜମାର୍ଗ",
+        "ଆଗ୍ରା-ଲକ୍ଷ୍ନୌ ଦ୍ରୁତ ରାଜମାର୍ଗ",
+        "ହିମାଚଳ ପ୍ରଦେଶ ମନାଲିରୁ ଲଦାଖର ଲେହ୍"
+      ],
+      "answerIndex": 3,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଘ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Matches BSE Textbook p.103 (Manali–Leh highway). Note: currently Umling La pass road (Ladakh) is the world's highest motorable road."
+    },
+    {
+      "id": "geo-ch8-paribahana-q19",
+      "num": 19,
+      "question": "ଭାରତରେ ନିର୍ମାଣ କରାଯାଇଥିବା ଏକ୍ସପ୍ରେସ୍ ହାଇୱେର ଦୈର୍ଘ୍ୟ କେତେ ?",
+      "options": [
+        "ପ୍ରାୟ ୧୬୫୨ କି.ମି.",
+        "୫୮୪୦ କି.ମି.",
+        "୨୩୦୫ କି.ମି.",
+        "୧୪୩୪.୫ କି.ମି."
+      ],
+      "answerIndex": 0,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "କ",
+      "answerChangedFromSource": false,
+      "verificationNote": "PP prints ~1,652 km (older edition exam figure); BSE Textbook p.103 prints 1,583.4 km (not among options, closest is option କ). Note: current operational expressway network exceeds 5,000 km."
+    },
+    {
+      "id": "geo-ch8-paribahana-q20",
+      "num": 20,
+      "question": "ଦେଶରେ ଦ୍ରୁତଗାମୀ ଯାନବାହନ ସଂଖ୍ୟା ବୃଦ୍ଧି ଏବଂ ଯାତ୍ରୀ ଓ ମାଲ ସରବରାହକୁ ଆଖିଆଗରେ ରଖି କେଉଁ ରାଜମାର୍ଗ ନିର୍ମାଣ କରାଯାଇଛି ?",
+      "options": [
+        "ତ୍ୱରିତ ରାଜମାର୍ଗ",
+        "ଜାତୀୟ ରାଜମାର୍ଗ",
+        "ସୀମାନ୍ତ ସଡ଼କ",
+        "ଆନ୍ତର୍ଜାତୀୟ ରାଜମାର୍ଗ"
+      ],
+      "answerIndex": 3,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଘ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Matches BSE Textbook p.104 verbatim under 'ଆନ୍ତର୍ଜାତୀୟ ରାଜମାର୍ଗ (International Highway)'."
+    },
+    {
+      "id": "geo-ch8-paribahana-q21",
+      "num": 21,
+      "question": "ଦୂରସ୍ଥାନକୁ ସ୍ଥଳପଥରେ ଯାତ୍ରୀ ଓ ମାଲ ପରିବହନର ମୁଖ୍ୟ ମାଧ୍ୟମ କିଏ ?",
+      "options": [
+        "ସଡ଼କ ପଥ",
+        "ରେଳପଥ",
+        "ମେଟ୍ରୋରେଳପଥ",
+        "ଟ୍ରାମ୍ ପଥ"
+      ],
+      "answerIndex": 1,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଖ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Verified against BSE Textbook p.104."
+    },
+    {
+      "id": "geo-ch8-paribahana-q22",
+      "num": 22,
+      "question": "ଭାରତରେ କେଉଁ ମସିହାରେ ରେଳ ଚଳାଚଳର ଶୁଭାରମ୍ଭ ହୋଇଥିଲା ?",
+      "options": [
+        "୧୯୪୭",
+        "୧୮୫୭",
+        "୧୮୫୩",
+        "୧୯୫୧"
+      ],
+      "answerIndex": 2,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଗ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Verified against BSE Textbook p.104 (April 1853)."
+    },
+    {
+      "id": "geo-ch8-paribahana-q23",
+      "num": 23,
+      "question": "ଭାରତରେ ପ୍ରଥମେ କେଉଁଠାରୁ କେଉଁ ସ୍ଥାନ ପର୍ଯ୍ୟନ୍ତ ରେଳଗାଡ଼ି ଚାଲିଥିଲା ?",
+      "options": [
+        "କୋଲକାତାରୁ ରାଣୀଗଞ୍ଜ",
+        "ବମ୍ବେରୁ ଥାଣେ",
+        "ଚେନ୍ନାଇ-ଆରକୋନାମ୍",
+        "ହାୱଡ଼ାରୁ ଗୌହାଟୀ"
+      ],
+      "answerIndex": 1,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଖ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Verified against BSE Textbook p.104 (34 km, April 1853)."
+    },
+    {
+      "id": "geo-ch8-paribahana-q24",
+      "num": 24,
+      "question": "କେଉଁ ସଂସ୍ଥା ଭାରତର ବୃହତ୍ତମ ରାଷ୍ଟ୍ରାୟତ୍ତ ସଂସ୍ଥା ଅଟେ ?",
+      "options": [
+        "ଡାକବିଭାଗ",
+        "ଜାତୀୟ କରଣ ବ୍ୟାଙ୍କ୍",
+        "ଜାତୀୟ ଆଲୁମିନିୟମ୍ କମ୍ପାନୀ",
+        "ରେଳ ବିଭାଗ"
+      ],
+      "answerIndex": 3,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଘ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Verified against BSE Textbook p.104 (Indian Railways)."
+    },
+    {
+      "id": "geo-ch8-paribahana-q25",
+      "num": 25,
+      "question": "ପରିଚାଳନାଗତ ସୁବିଧା ପାଇଁ ଦେଶର ସମସ୍ତ ରେଳପଥକୁ କେତେଗୋଟି ମଣ୍ଡଳରେ ବିଭକ୍ତ କରାଯାଇଛି ?",
+      "options": [
+        "୯ ଟି",
+        "୧୨ ଟି",
+        "୧୫ ଟି",
+        "୧୭ ଟି"
+      ],
+      "answerIndex": 3,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଘ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Matches BSE Textbook p.104 Table 18 (17 zones; 18th zone South Coast Railway announced at Visakhapatnam in 2019)."
+    },
+    {
+      "id": "geo-ch8-paribahana-q26",
+      "num": 26,
+      "question": "ପୂର୍ବ-ଉପକୂଳ ରେଳପଥର ମୁଖ୍ୟ କାର୍ଯ୍ୟାଳୟ କେଉଁଠାରେ ଅବସ୍ଥିତ ?",
+      "options": [
+        "ଗୋରଖପୁର",
+        "ଭୁବନେଶ୍ୱର",
+        "ସିକନ୍ଦରାବାଦ",
+        "ହାଜିପୁର"
+      ],
+      "answerIndex": 1,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଖ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Verified against BSE Textbook p.106 Table 18 (East Coast Railway HQ: Bhubaneswar)."
+    },
+    {
+      "id": "geo-ch8-paribahana-q27",
+      "num": 27,
+      "question": "ଭାରତର ଦୀର୍ଘତମ ରେଳ ଚଳାଚଳ କେଉଁ ସ୍ଥାନରୁ କେଉଁ ସ୍ଥାନ ପର୍ଯ୍ୟନ୍ତ ହୋଇଛି ?",
+      "options": [
+        "କୋଲକାତାରୁ ଚେନ୍ନାଇ",
+        "ମୁମ୍ବାଇରୁ ନୂଆଦିଲ୍ଲୀ",
+        "ପୁରୀରୁ ଓଖା",
+        "ଡିବ୍ରୁଗଡ଼ରୁ କନ୍ୟାକୁମାରୀ"
+      ],
+      "answerIndex": 3,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "ଘ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Fixed typo in option (d) 'ତ୍ରିବ୍ରୁଗଡ଼ରୁ' → 'ଡିବ୍ରୁଗଡ଼ରୁ'. Verified against BSE Textbook p.106 (Vivek Express, ~4,286 km)."
+    },
+    {
+      "id": "geo-ch8-paribahana-q28",
+      "num": 28,
+      "question": "ଭାରତର ଦୀର୍ଘତମ ରେଳଷ୍ଟେସନ୍ କିଏ ?",
+      "options": [
+        "ଖଡ଼ଗପୁର",
+        "ବନାରସ",
+        "ଗୋରଖପୁର",
+        "ମାଲିଗାଁ"
+      ],
+      "answerIndex": 2,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "ଗ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Fixed distractor typo 'ସାଲିଗାଁ' → 'ମାଲିଗାଁ'. Matches BSE Textbook p.106 (Gorakhpur, 1,366.33 m). Note: since March 2023, Hubballi Jn (1,507 m) is India's longest railway platform."
+    },
+    {
+      "id": "geo-ch8-paribahana-q29",
+      "num": 29,
+      "question": "୨୦୧୧ ଜନସଂଖ୍ୟା ଗଣନା ଅନୁସାରେ କେତେ ଶତାଂଶ ଲୋକ ଭାରତର ସହରମାନଙ୍କରେ ବାସ କରନ୍ତି ?",
+      "options": [
+        "୨୫",
+        "୨୯",
+        "୩୧",
+        "୪୧"
+      ],
+      "answerIndex": 2,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଗ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Verified against BSE Textbook p.106 (>31%; exact Census 2011 figure is 31.16%)."
+    },
+    {
+      "id": "geo-ch8-paribahana-q30",
+      "num": 30,
+      "question": "କେଉଁଟି ଭାରତର ସର୍ବପ୍ରଥମ ପାଇପ୍ ଲାଇନ୍ ?",
+      "options": [
+        "ନୁନାମାଟି-ସିଲିଗୁରି",
+        "ବରାଉଣୀ-ହଳଦିଆ-କାନପୁର",
+        "ସାଲାୟା-କୋୟାଲି-ମଥୁରା",
+        "ନହରକଟିଆ-ନୁନାମାଟି-ବରାଉଣୀ"
+      ],
+      "answerIndex": 3,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଘ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Verified against BSE Textbook p.107."
+    },
+    {
+      "id": "geo-ch8-paribahana-q31",
+      "num": 31,
+      "question": "କର୍ଣ୍ଣାଟକର ଦରମୁଖରୁ ଲୁହାପଥର ପାଇପଲାଇନ୍ ସାହାଯ୍ୟରେ କେଉଁ ସ୍ଥାନକୁ ପରିବହନ କରାଯାଉଛି ?",
+      "options": [
+        "ବିଶାଖା ପାଟଣା",
+        "ଉଦୟପୁର",
+        "ମାଙ୍ଗାଲୋର ବନ୍ଦର",
+        "ବଇଲାଡିଲା"
+      ],
+      "answerIndex": 2,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "ଗ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Fixed distractor typo 'ବଇଲଡିଲ୍' → 'ବଇଲାଡିଲା'. Matches BSE Textbook p.107 ('ଦରମୁଖ' refers to Kudremukh iron ore mine)."
+    },
+    {
+      "id": "geo-ch8-paribahana-q32",
+      "num": 32,
+      "question": "ଭାରତରେ ଉପକୂଳର ଦୈର୍ଘ୍ୟ କେତେ କି.ମି. ?",
+      "options": [
+        "୪୨୧୬ କି.ମି.",
+        "୭୫୧୬ କି.ମି.",
+        "୦୨୧ କି.ମି.",
+        "୧୧୦୦ କି.ମି."
+      ],
+      "answerIndex": 1,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଖ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Verified against BSE Textbook p.107 (7,516.6 km including islands)."
+    },
+    {
+      "id": "geo-ch8-paribahana-q33",
+      "num": 33,
+      "question": "ହ୍ରଦ, ପଶ୍ଚାତ୍ ଜଳ, ନିବେଶିକା ନଦୀ ଓ କେନାଲ ଦ୍ୱାରା ପରିବହନକୁ କେଉଁ ପରିବହନ କୁହାଯାଏ ?",
+      "options": [
+        "ସଡ଼କ ପରିବହନ",
+        "ଜଳ ପରିବହନ",
+        "ଅନ୍ତଃସ୍ଥଳୀୟ ପରିବହନ",
+        "ସାଗର ପରିବହନ"
+      ],
+      "answerIndex": 2,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "ଗ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Fixed spelling 'ପାଶ୍ଚାତ୍' → 'ପଶ୍ଚାତ୍' (Back Water). Verified against BSE Textbook p.107."
+    },
+    {
+      "id": "geo-ch8-paribahana-q34",
+      "num": 34,
+      "question": "କେଉଁ ପରିବହନ ସବୁଠାରୁ ଶସ୍ତା ?",
+      "options": [
+        "ସଡ଼କ ପରିବହନ",
+        "ଜଳ ପରିବହନ",
+        "ଆକାଶ ପରିବହନ",
+        "ସାଗର ପରିବହନ"
+      ],
+      "answerIndex": 1,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଖ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Verified against BSE Textbook p.107."
+    },
+    {
+      "id": "geo-ch8-paribahana-q35",
+      "num": 35,
+      "question": "ଭାରତରେ ଥିବା ଅନ୍ତଃସ୍ଥଳୀୟ ଜଳପଥ ମଧ୍ୟରୁ କେତେ କି.ମି. ସୁନାବ୍ୟ ଅଟେ ?",
+      "options": [
+        "୩୭୦୦ କି.ମି.",
+        "୧୪୫୦୦ କି.ମି.",
+        "୭୫୧୬ କି.ମି.",
+        "୬୦୬୦ କି.ମି."
+      ],
+      "answerIndex": 0,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "କ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Verified against BSE Textbook p.107 (3,700 km navigable out of ~14,500 km)."
+    },
+    {
+      "id": "geo-ch8-paribahana-q36",
+      "num": 36,
+      "question": "ଭାରତର କେଉଁ ଦେଶ ସହିତ ଅନ୍ତର୍ଦେଶୀୟ ଜଳପଥ କାର୍ଯ୍ୟକାରୀ ହେଉଛି ?",
+      "options": [
+        "ବଙ୍ଗଳାଦେଶ",
+        "ଶ୍ରୀଲଙ୍କା",
+        "ନେପାଳ",
+        "ଆଫଗାନିସ୍ତାନ"
+      ],
+      "answerIndex": 0,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "କ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Verified against BSE Textbook p.107 (operational since 1972, renewed 1994)."
+    },
+    {
+      "id": "geo-ch8-paribahana-q37",
+      "num": 37,
+      "question": "ଆରବସାଗର ଓ ବଙ୍ଗୋପସାଗରକୁ ସଂଯୋଗ କରିବା ପାଇଁ ପାକ୍ ପ୍ରଣାଳୀ ମଧ୍ୟରେ କେଉଁ ଯୋଜନା କାର୍ଯ୍ୟକାରୀ ହୋଇଛି ?",
+      "options": [
+        "ଇଂରାଜୀ ପ୍ରଣାଳୀ",
+        "ସୁଏଜ୍ କେନାଲ",
+        "ରାମସେତୁ ପ୍ରଣାଳୀ",
+        "ବଙ୍କିଙ୍ଗହାମ୍ କେନାଲ"
+      ],
+      "answerIndex": 2,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "ଗ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Fixed typo 'ପ୍ରାକ୍ ପ୍ରଣାଳୀ' → 'ପାକ୍ ପ୍ରଣାଳୀ' (Palk Strait). Verified against BSE Textbook p.107 ('ରାମସେତୁ ଯୋଜନା' / Sethusamudram project)."
+    },
+    {
+      "id": "geo-ch8-paribahana-q38",
+      "num": 38,
+      "question": "ମାଣ୍ଡୋବୀ ନଦୀ ଓ ଜୁଆରି ନଦୀକୁ ସଂଯୋଗ କରୁଥିବା କେନାଲର ନାମ କ'ଣ ?",
+      "options": [
+        "ବଙ୍କିଙ୍ଗହାମ୍ କେନାଲ",
+        "ତାଳଦଣ୍ଡା କେନାଲ",
+        "ବଦାରନିୟମ୍ କେନାଲ",
+        "କୁମ୍ବରଜୁଆ କେନାଲ"
+      ],
+      "answerIndex": 3,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "ଘ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Fixed typos 'କୁଆର ନଦୀକୁ' → 'ଓ ଜୁଆରି ନଦୀକୁ' and 'ବବାରନିୟମ' → 'ବଦାରନିୟମ୍'. Verified against BSE Textbook p.108 (Cumbarjua Canal in Goa)."
+    },
+    {
+      "id": "geo-ch8-paribahana-q39",
+      "num": 39,
+      "question": "ଭାରତର ମୂଳଭୂଖଣ୍ଡ ଉପକୂଳ ରେଖାର ଦୈର୍ଘ୍ୟ କେତେ ?",
+      "options": [
+        "୭୫୧୬ କି.ମି.",
+        "୬୧୦୦ କି.ମି.",
+        "୩୬୦୦ କି.ମି.",
+        "୪୦୦୦ କି.ମି."
+      ],
+      "answerIndex": 1,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଖ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Verified against BSE Textbook p.108 (mainland coastline 6,100 km)."
+    },
+    {
+      "id": "geo-ch8-paribahana-q40",
+      "num": 40,
+      "question": "ଭାରତର ତଟରେଖାରେ କେତେଗୋଟି ପ୍ରଧାନ ବନ୍ଦର ରହିଛି ?",
+      "options": [
+        "୨୦ଟି",
+        "୧୦ଟି",
+        "୨୬ଟି",
+        "୧୨ଟି"
+      ],
+      "answerIndex": 3,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଘ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Verified against BSE Textbook p.108 (12 major ports listed). Note: TB p.107 has a minor print typo saying '7ଟି'."
+    },
+    {
+      "id": "geo-ch8-paribahana-q41",
+      "num": 41,
+      "question": "ଭାରତର କେଉଁ ସଂସ୍ଥାଟି ଦେଶର ବାଣିଜ୍ୟ କାରବାର ଓ ଜାହାଜ ପରିଚାଳନା ପାଇଁ ଏକମାତ୍ର କମ୍ପାନୀ ?",
+      "options": [
+        "ଭାରତୀୟ ରେଳ ନିଗମ",
+        "ଭାରତୀୟ ଇସ୍ପାତ ନିଗମ",
+        "ଭାରତୀୟ ଖଣି ନିଗମ",
+        "ଭାରତୀୟ ଜାହାଜ ନିଗମ"
+      ],
+      "answerIndex": 3,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "ଘ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Fixed typos 'ନିୟମ' → 'ନିଗମ' in options (c) and (d). Verified against BSE Textbook p.108 (Shipping Corporation of India)."
+    },
+    {
+      "id": "geo-ch8-paribahana-q42",
+      "num": 42,
+      "question": "ୟୁରୋପ ମହାଦେଶର ଦେଶଗୁଡ଼ିକ ସହ ଭାରତ କେଉଁ ଜଳପଥ ଦେଇ ବାଣିଜ୍ୟ କାରବାର କରିଥାଏ ?",
+      "options": [
+        "ପାକ୍ ପ୍ରଣାଳୀ",
+        "ଉତ୍ତମାଶା ଅନ୍ତରୀପ",
+        "ସୁଏଜ୍ କେନାଲ ପଥ",
+        "ସିଙ୍ଗାପୁର ସମୁଦ୍ର ପଥ"
+      ],
+      "answerIndex": 2,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "ଗ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Fixed typo in option (a) 'ପ୍ରାକ୍' → 'ପାକ୍'. Verified against BSE Textbook p.108 (Suez Canal route)."
+    },
+    {
+      "id": "geo-ch8-paribahana-q43",
+      "num": 43,
+      "question": "ଭାରତର କେଉଁ ବନ୍ଦର ଦେଇ ଅଧିକ ଯାତ୍ରୀ ଓ ପଣ୍ୟଦ୍ରବ୍ୟ ଯାଆଆସ କରିଥାଏ ?",
+      "options": [
+        "କୋଲକାତା",
+        "ପାରାଦ୍ୱୀପ",
+        "ଚେନ୍ନାଇ",
+        "ମୁମ୍ବାଇ"
+      ],
+      "answerIndex": 3,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଘ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Verified against BSE Textbook p.108."
+    },
+    {
+      "id": "geo-ch8-paribahana-q44",
+      "num": 44,
+      "question": "କାହାକୁ ଭାରତର ପ୍ରବେଶ ଦ୍ୱାର କୁହାଯାଏ ?",
+      "options": [
+        "ଦିଲ୍ଲୀ",
+        "ଚେନ୍ନାଇ",
+        "କୋଲକାତା",
+        "ମୁମ୍ବାଇ"
+      ],
+      "answerIndex": 3,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଘ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Verified against BSE Textbook p.108 (Gateway of India: Mumbai)."
+    },
+    {
+      "id": "geo-ch8-paribahana-q45",
+      "num": 45,
+      "question": "ବର୍ତ୍ତମାନ ଭାରତରେ କେତେଗୋଟି ଆନ୍ତର୍ଜାତୀୟ ବିମାନବନ୍ଦର ଅଛି ?",
+      "options": [
+        "୪୫",
+        "୫୦",
+        "୫୫",
+        "୩୪"
+      ],
+      "answerIndex": 3,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଘ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Matches PP subjective p.947 (34 international airports, aligned with recent AAI exam figures). Note: older BSE Textbook p.110 prints 14."
+    },
+    {
+      "id": "geo-ch8-paribahana-q46",
+      "num": 46,
+      "question": "ଦେଶରେ ବଡ଼ ବଡ଼ ସହରରେ ରହିଥିବା ଲୋକ ଅନେକ ବିଦେଶୀ ରାଷ୍ଟ୍ର ସହ କାହା ମାଧ୍ୟମରେ ସିଧାସଳଖ ଟେଲିଫୋନ୍ ସମ୍ପର୍କ ସ୍ଥାପନ କରୁଛନ୍ତି ?",
+      "options": [
+        "STD",
+        "FAX",
+        "ISD",
+        "INTERNET"
+      ],
+      "answerIndex": 2,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଗ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Verified against BSE Textbook p.110 (International Subscriber Dialling)."
+    },
+    {
+      "id": "geo-ch8-paribahana-q47",
+      "num": 47,
+      "question": "କେଉଁଟି ଏକ ସାମାଜିକ ମାଧ୍ୟମ ନୁହେଁ ?",
+      "options": [
+        "ଟୁଇଟର୍",
+        "ଫେସବୁକ୍",
+        "ଇନଷ୍ଟାଗ୍ରାମ୍",
+        "ମୋବାଇଲ୍"
+      ],
+      "answerIndex": 3,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଘ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Verified against BSE Textbook p.111 (mobile is a device, not a social media platform)."
+    },
+    {
+      "id": "geo-ch8-paribahana-q48",
+      "num": 48,
+      "question": "ରପ୍ତାନି ଓ ଆମଦାନୀ ମଧ୍ୟରେ ଥିବା ବ୍ୟବଧାନକୁ କ'ଣ କୁହାଯାଏ ?",
+      "options": [
+        "ଅନ୍ତଃବାଣିଜ୍ୟ",
+        "ବହିର୍ବାଣିଜ୍ୟ",
+        "ବାଣିଜ୍ୟିକ ଉଦ୍‌ବୃତ୍ତି",
+        "ବାଣିଜ୍ୟିକ ଭାରସାମ୍ୟ"
+      ],
+      "answerIndex": 2,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "ଗ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Fixed typo in option (d) 'ଭାବାଣିଜ୍ୟିକ' → 'ବାଣିଜ୍ୟିକ'. Verified against BSE Textbook p.112 (Balance of Trade = ବାଣିଜ୍ୟିକ ଉଦ୍‌ବୃତ୍ତି)."
+    },
+    {
+      "id": "geo-ch8-paribahana-q49",
+      "num": 49,
+      "question": "କେଉଁଟି ଭାରତକୁ ଆମଦାନୀ ହେଉଥିବା ପଣ୍ୟଦ୍ରବ୍ୟ ନୁହେଁ ?",
+      "options": [
+        "ମୁକ୍ତା",
+        "କାଜୁବାଦାମ",
+        "ପେଟ୍ରୋଲିୟମ୍",
+        "ସୁନା ଓ ରୂପା"
+      ],
+      "answerIndex": 1,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଖ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Verified against BSE Textbook p.112 (cashew nuts are listed under exports; pearls, petroleum, gold & silver under imports)."
+    },
+    {
+      "id": "geo-ch8-paribahana-q50",
+      "num": 50,
+      "question": "ଭାରତରେ କେଉଁ ଭାଷାରେ ସର୍ବାଧିକ ସମ୍ବାଦପତ୍ର ପ୍ରକାଶ ପାଏ ?",
+      "options": [
+        "ଇଂରାଜୀ",
+        "ହିନ୍ଦୀ",
+        "ଉର୍ଦ୍ଦୁ",
+        "ଓଡ଼ିଆ"
+      ],
+      "answerIndex": 1,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "ଖ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Fixed typo in option (d) 'ଓଡ଼ିଶା' → 'ଓଡ଼ିଆ'. Verified against BSE Textbook p.111 (Hindi publishes the highest number of newspapers)."
+    }
+  ]
+}

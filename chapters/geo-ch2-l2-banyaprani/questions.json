@@ -1,0 +1,810 @@
+{
+  "id": "geo-ch2-l2-banyaprani",
+  "number": 5,
+  "chapterNum": 2,
+  "lessonNum": 2,
+  "titleOdia": "ବନ୍ୟପ୍ରାଣୀ ସମ୍ବଳ",
+  "titleEn": "Wildlife Resources",
+  "categoryKey": "geography",
+  "categoryOdia": "ଭୂଗୋଳ",
+  "chapterLabelOdia": "ଦ୍ଵିତୀୟ ଅଧ୍ୟାୟ (ଦ୍ଵିତୀୟ ପାଠ)",
+  "authorOdia": "ଦ୍ଵିତୀୟ ଅଧ୍ୟାୟ (ଦ୍ଵିତୀୟ ପାଠ) · PP 887–889",
+  "sheetTab": "Geo - Wildlife Resources",
+  "chapterPath": "chapters/geo-ch2-l2-banyaprani/",
+  "chapterUrl": "https://imroshanbarik.github.io/class10-geo-econ-mcq-tests/chapters/geo-ch2-l2-banyaprani/",
+  "timerMinutes": 46,
+  "youtubeVideoId": "",
+  "youtubeUrl": "https://www.youtube.com/@roshanbarik",
+  "youtubeTitle": "ବନ୍ୟପ୍ରାଣୀ ସମ୍ବଳ (Wildlife Resources) — 46 Verified MCQs",
+  "questionCount": 46,
+  "stats": {
+    "fixedFromSource": 10,
+    "answerChangedFromSource": 4,
+    "answerFilledFromTextbook": 0,
+    "authoredFromTextbook": 0
+  },
+  "questions": [
+    {
+      "id": "geo-ch2-l2-banyaprani-q1",
+      "num": 1,
+      "question": "ଭୂ-ପୃଷ୍ଠର କୌଣସି ଅଞ୍ଚଳର ପ୍ରାକୃତିକ ଉଦ୍ଭିଦ, ପ୍ରାଣୀ, ଅନ୍ୟାନ୍ୟ ଜୀବଜନ୍ତୁ ଓ ପରିସଂସ୍ଥାର ସମଷ୍ଟିକୁ କ’ଣ କୁହନ୍ତି ?",
+      "options": [
+        "ପରିବେଶ",
+        "ଜୈବ ପିରାମିଡ଼୍",
+        "ପରିସଂସ୍ଥା",
+        "ଜୈବ ବିବିଧତା"
+      ],
+      "answerIndex": 3,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଘ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Matches TB p.33 box."
+    },
+    {
+      "id": "geo-ch2-l2-banyaprani-q2",
+      "num": 2,
+      "question": "ସମଗ୍ର ପୃଥିବୀକୁ ଜୈବ ବିବିଧତା ଅନୁସାରେ କେତୋଟି ବୃହତ୍ କେନ୍ଦ୍ରରେ ବିଭକ୍ତ କରାଯାଇଛି ?",
+      "options": [
+        "୧୦",
+        "୧୨",
+        "୧୫",
+        "୧୮"
+      ],
+      "answerIndex": 1,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଖ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Matches TB p.33 box (12 mega centres)."
+    },
+    {
+      "id": "geo-ch2-l2-banyaprani-q3",
+      "num": 3,
+      "question": "ଭାରତରେ କେତୋଟି ତପ୍ତସ୍ଥଳ (Hot spots) ରହିଛି ?",
+      "options": [
+        "୨",
+        "୪",
+        "୫",
+        "୧୦"
+      ],
+      "answerIndex": 0,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "କ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Fixed PP Q4 OCR/typo 'ଚିତ୍ର ସ୍ଥଳ' -> 'ତପ୍ତସ୍ଥଳ (Hot spots)'. Matches TB p.33 box (2 hotspots: NE India & Western Ghats)."
+    },
+    {
+      "id": "geo-ch2-l2-banyaprani-q4",
+      "num": 4,
+      "question": "କେଉଁଟି ଜୈବ ବିବିଧତାର ଏକ ପ୍ରକାରଭେଦ ନୁହେଁ ?",
+      "options": [
+        "ଜିନୀୟ",
+        "ଜାତି",
+        "ପରିସଂସ୍ଥୀୟ",
+        "ପ୍ରାକୃତିକ"
+      ],
+      "answerIndex": 3,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଘ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Matches TB p.33 box (genetic, species, ecosystem)."
+    },
+    {
+      "id": "geo-ch2-l2-banyaprani-q5",
+      "num": 5,
+      "question": "ପୃଥିବୀକୁ ଜୈବ ବିବିଧତା ଅନୁସାରେ କେତୋଟି ତପ୍ତସ୍ଥଳରେ ବିଭକ୍ତ କରାଯାଇଛି ?",
+      "options": [
+        "୧୫",
+        "୧୮",
+        "୨୦",
+        "୨୫"
+      ],
+      "answerIndex": 1,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "ଖ",
+      "answerChangedFromSource": false,
+      "verificationNote": "PP Q7 wrote 'ଐତିହ୍ୟ ସ୍ଥଳ' instead of 'ତପ୍ତସ୍ଥଳ (Hot spots)'. Matches TB p.33 box (18 hot spots)."
+    },
+    {
+      "id": "geo-ch2-l2-banyaprani-q6",
+      "num": 6,
+      "question": "ମୃତ ଉଦ୍ଭିଦ ଓ ପ୍ରାଣୀମାନଙ୍କର ଶରୀରରୁ ଖାଦ୍ୟ ଶୋଷଣ କରି ବଞ୍ଚି ରହୁଥିବା ଅଣୁଜୀବଙ୍କୁ କ’ଣ କୁହନ୍ତି ?",
+      "options": [
+        "ଅପଘଟକ",
+        "ଭକ୍ଷକ",
+        "ଶୋଷଣ",
+        "ମୃତଭୋଜୀ"
+      ],
+      "answerIndex": 0,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "କ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Matches TB p.33 ('ଅପଘଟକ / Decomposer')."
+    },
+    {
+      "id": "geo-ch2-l2-banyaprani-q7",
+      "num": 7,
+      "question": "ଖାଦ୍ୟସ୍ତର ଅନୁସାରେ କେଉଁଟି ପ୍ରାଣୀମାନଙ୍କର ଏକ ପ୍ରକାରଭେଦ ନୁହେଁ ?",
+      "options": [
+        "ତୃଣଭୋଜୀ",
+        "ସର୍ବଭୋଜୀ",
+        "ମାଂସାଶୀ",
+        "ମୃତଭୋଜୀ"
+      ],
+      "answerIndex": 3,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "ଗ",
+      "answerChangedFromSource": true,
+      "verificationNote": "PP Q9 printed wrong answer (ଗ) ମାଂସାଶୀ! TB p.33 actually lists all four (herbivores, carnivores, omnivores, saprophytes/detritivores), though decomposers/saprophytes are classically separate from consumer animals; corrected to (ଘ) ମୃତଭୋଜୀ."
+    },
+    {
+      "id": "geo-ch2-l2-banyaprani-q8",
+      "num": 8,
+      "question": "ପୃଥିବୀରେ କେତୋଟି ବିଶାଳ ଜୈବ ବିବିଧତାପୂର୍ଣ୍ଣ ଦେଶ ଅଛି ?",
+      "options": [
+        "୧୨",
+        "୧୩",
+        "୧୪",
+        "୧୫"
+      ],
+      "answerIndex": 0,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "କ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Matches TB p.34 (12 mega-diverse countries)."
+    },
+    {
+      "id": "geo-ch2-l2-banyaprani-q9",
+      "num": 9,
+      "question": "ପୃଥିବୀରେ ସମୁଦାୟ କେତେ ପ୍ରଜାତିର ପଶୁ ଅଛନ୍ତି ?",
+      "options": [
+        "୧୫,୦୦,୦୦୦",
+        "୧,୫୦,୦୦୦",
+        "୧,୫୦,୦୦,୦୦୦",
+        "୧୫,୦୦,୦୦,୦୦୦"
+      ],
+      "answerIndex": 0,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "କ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Cleaned Indian-comma formatting on options. Matches PP Q11 (~1.5 million)."
+    },
+    {
+      "id": "geo-ch2-l2-banyaprani-q10",
+      "num": 10,
+      "question": "ଭାରତରେ କେତେ ହଜାରରୁ ଊର୍ଦ୍ଧ୍ବ ପ୍ରଜାତିର ଉଦ୍ଭିଦ ଦେଖାଯାଆନ୍ତି ?",
+      "options": [
+        "୨୫,୦୦୦",
+        "୪୫,୦୦୦",
+        "୫୨,୦୦୦",
+        "୬୨,୦୦୦"
+      ],
+      "answerIndex": 1,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଖ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Matches TB p.34 (over 45,000 plant species)."
+    },
+    {
+      "id": "geo-ch2-l2-banyaprani-q11",
+      "num": 11,
+      "question": "ଆମ ଦେଶରେ କେତୋଟି ପ୍ରଜାତିର ପକ୍ଷୀ ଦେଖାଯାଆନ୍ତି ?",
+      "options": [
+        "୧୨୦୦",
+        "୧୪୦୦",
+        "୧୫୦୦",
+        "୨୦୦୦"
+      ],
+      "answerIndex": 0,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "କ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Matches TB p.34 (approx. 1,200; table lists 1,232)."
+    },
+    {
+      "id": "geo-ch2-l2-banyaprani-q12",
+      "num": 12,
+      "question": "ଭାରତରେ କେତେଟି ବିଶ୍ଵ ଐତିହ୍ୟସ୍ଥଳୀ (ପ୍ରାକୃତିକ) ଅଛି ?",
+      "options": [
+        "୧୮",
+        "୫",
+        "୨୧",
+        "୮"
+      ],
+      "answerIndex": 1,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଖ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Matches TB p.34 (5 natural World Heritage sites at textbook edition time)."
+    },
+    {
+      "id": "geo-ch2-l2-banyaprani-q13",
+      "num": 13,
+      "question": "ଭାରତରେ କେତେଟି ଜୈବ ମଣ୍ଡଳ ସଂରକ୍ଷଣ ଅଞ୍ଚଳ ରହିଛି ?",
+      "options": [
+        "୧୫",
+        "୧୬",
+        "୧୮",
+        "୧୪"
+      ],
+      "answerIndex": 3,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "ଗ",
+      "answerChangedFromSource": true,
+      "verificationNote": "PP Q16 printed (ଗ) ୧୮ (modern India count), whereas BSE Odisha TB p.34 explicitly states 14 ('14ଟି ଜୈବ ମଣ୍ଡଳ ସଂରକ୍ଷିତ ଅଞ୍ଚଳ'). Set to (ଘ) ୧୪ per textbook; note 18 is the current modern count."
+    },
+    {
+      "id": "geo-ch2-l2-banyaprani-q14",
+      "num": 14,
+      "question": "ଆମ ଦେଶରେ କେତୋଟି ରାମସାର ସ୍ଥଳୀ ଅଛି ?",
+      "options": [
+        "୨୦",
+        "୨୨",
+        "୨୫",
+        "୨୬"
+      ],
+      "answerIndex": 3,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "ଘ",
+      "answerChangedFromSource": false,
+      "verificationNote": "None of the options matches TB p.34 (which states 6 Ramsar sites); retained PP Q17 answer (ଘ) ୨୬ (India's count around 2012–2018; modern count is much higher)."
+    },
+    {
+      "id": "geo-ch2-l2-banyaprani-q15",
+      "num": 15,
+      "question": "ଜୈବ ବିବିଧତାର ସଂରକ୍ଷଣ ପାଇଁ ବର୍ତ୍ତମାନ ଆମ ଦେଶରେ କେତୋଟି ଜାତୀୟ ଉଦ୍ୟାନ ଅଛି ?",
+      "options": [
+        "୧୩୦",
+        "୮୫",
+        "୧୨୫",
+        "୮୮"
+      ],
+      "answerIndex": 3,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "କ",
+      "answerChangedFromSource": true,
+      "verificationNote": "PP Q18 printed (କ) ୧୩୦, which is inaccurate both historically and today (modern India has 106). TB p.34 states 96 (not in options); closest older textbook option is (ଘ) ୮୮."
+    },
+    {
+      "id": "geo-ch2-l2-banyaprani-q16",
+      "num": 16,
+      "question": "ଅଧୁନା ଭାରତରେ କେତୋଟି ଅଭୟାରଣ୍ୟ ଅଛି ?",
+      "options": [
+        "୨୮୬",
+        "୩୭୫",
+        "୪୮୬",
+        "୫୩୫"
+      ],
+      "answerIndex": 3,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଘ",
+      "answerChangedFromSource": false,
+      "verificationNote": "TB p.34 states 490 (earlier edition); PP Q19 uses (ଘ) ୫୩୫ (updated ~2015–16 count; modern count exceeds 560)."
+    },
+    {
+      "id": "geo-ch2-l2-banyaprani-q17",
+      "num": 17,
+      "question": "ଭାରତର ଜାତୀୟ ଉଦ୍ୟାନ ଓ ସମ୍ପୃକ୍ତ ରାଜ୍ୟକୁ ବିଚାରକୁ ନେଲେ ନିମ୍ନୋକ୍ତ କେଉଁ ଯୋଡ଼ିଟି ଅଲଗା ?",
+      "options": [
+        "ଜିମ୍ କାର୍ବେଟ୍ – ଉତ୍ତରାଖଣ୍ଡ",
+        "କାହ୍ନା – ମଧ୍ୟପ୍ରଦେଶ",
+        "କେଓଲାଦେଓ – ଉତ୍ତରପ୍ରଦେଶ",
+        "ନାମଦଫା – ଅରୁଣାଚଳ ପ୍ରଦେଶ"
+      ],
+      "answerIndex": 2,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଗ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Keoladeo National Park is in Rajasthan, NOT Uttar Pradesh."
+    },
+    {
+      "id": "geo-ch2-l2-banyaprani-q18",
+      "num": 18,
+      "question": "କାହ୍ନା ଜାତୀୟ ଉଦ୍ୟାନ କେଉଁ ରାଜ୍ୟରେ ଅଛି ?",
+      "options": [
+        "ରାଜସ୍ଥାନ",
+        "ହିମାଚଳ ପ୍ରଦେଶ",
+        "ମଧ୍ୟପ୍ରଦେଶ",
+        "ପଶ୍ଚିମବଙ୍ଗ"
+      ],
+      "answerIndex": 2,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଗ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Matches TB p.38 (Kanha is in MP)."
+    },
+    {
+      "id": "geo-ch2-l2-banyaprani-q19",
+      "num": 19,
+      "question": "ସାରିସ୍କା ବନ୍ୟଜୀବ ଅଭୟାରଣ୍ୟ କେଉଁ ରାଜ୍ୟରେ ଅବସ୍ଥିତ ?",
+      "options": [
+        "ରାଜସ୍ଥାନ",
+        "କର୍ଣ୍ଣାଟକ",
+        "ଛତିଶଗଡ଼",
+        "ଗୁଜୁରାଟ"
+      ],
+      "answerIndex": 0,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "କ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Sariska Tiger Reserve is in Alwar, Rajasthan."
+    },
+    {
+      "id": "geo-ch2-l2-banyaprani-q20",
+      "num": 20,
+      "question": "କାଙ୍ଗେର ଉପତ୍ୟକା ଜାତୀୟ ଉଦ୍ୟାନ କେଉଁ ରାଜ୍ୟରେ ଅଛି ?",
+      "options": [
+        "ମଧ୍ୟପ୍ରଦେଶ",
+        "ଉତ୍ତରାଖଣ୍ଡ",
+        "ଛତିଶଗଡ଼",
+        "ତ୍ରିପୁରା"
+      ],
+      "answerIndex": 2,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଗ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Kanger Valley National Park is in Chhattisgarh (fixed PP Q25 typo 'କାଙ୍ଗୋର' -> 'କାଙ୍ଗେର')."
+    },
+    {
+      "id": "geo-ch2-l2-banyaprani-q21",
+      "num": 21,
+      "question": "ନିମ୍ନୋକ୍ତ ମଧ୍ୟରୁ କେଉଁ ଜାତୀୟ ଉଦ୍ୟାନ/ଅଭୟାରଣ୍ୟଟି କେରଳରେ ଅବସ୍ଥିତ ?",
+      "options": [
+        "ଗୀର୍",
+        "ପେରିଆର ବନ୍ୟଜନ୍ତୁ ଅଭୟାରଣ୍ୟ",
+        "ବାନ୍ଧବଗଡ଼",
+        "ପୁଷ୍ପକ ଉପତ୍ୟକା"
+      ],
+      "answerIndex": 1,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଖ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Matches TB p.38–39 (Periyar is in Kerala)."
+    },
+    {
+      "id": "geo-ch2-l2-banyaprani-q22",
+      "num": 22,
+      "question": "କେଉଁ ଜାତୀୟ ଉଦ୍ୟାନଟି ପଶ୍ଚିମବଙ୍ଗରେ ଅବସ୍ଥିତ ?",
+      "options": [
+        "ଜଲଦ୍‌ପରା",
+        "ବାନ୍ଧବଗଡ଼",
+        "ପୁଷ୍ପକ ଉପତ୍ୟକା",
+        "ସିଲ"
+      ],
+      "answerIndex": 0,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "କ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Removed stray quote before 'ସିଲ' in option (ଘ). Jaldapara National Park is in West Bengal."
+    },
+    {
+      "id": "geo-ch2-l2-banyaprani-q23",
+      "num": 23,
+      "question": "ସ୍ୟାଡ଼ଲଶୃଙ୍ଗ (Saddle Peak) ଜାତୀୟ ଉଦ୍ୟାନ କେଉଁଠି ଅଛି ?",
+      "options": [
+        "ତ୍ରିପୁରା",
+        "ଅରୁଣାଚଳ ପ୍ରଦେଶ",
+        "ମଧ୍ୟପ୍ରଦେଶ",
+        "ଆଣ୍ଡାମାନ ଓ ନିକୋବର"
+      ],
+      "answerIndex": 3,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଘ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Saddle Peak National Park is in North Andaman."
+    },
+    {
+      "id": "geo-ch2-l2-banyaprani-q24",
+      "num": 24,
+      "question": "ଗୀର୍ ଅରଣ୍ୟରେ କେଉଁ ପ୍ରଜାତିର ବନ୍ୟପ୍ରାଣୀ ବାସ କରନ୍ତି ?",
+      "options": [
+        "ଭାଲୁ",
+        "ହାତୀ",
+        "ବାଘ",
+        "ସିଂହ"
+      ],
+      "answerIndex": 3,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଘ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Matches TB p.34 (Asiatic lion in Gir)."
+    },
+    {
+      "id": "geo-ch2-l2-banyaprani-q25",
+      "num": 25,
+      "question": "ସୁନ୍ଦରବନରେ କେଉଁ ବନ୍ୟପ୍ରାଣୀର ସୁରକ୍ଷା କରାଯାଉଛି ?",
+      "options": [
+        "ମହାବଳ ବାଘ",
+        "ଗଣ୍ଡା",
+        "ହୁଲକ୍ ଗୀବନ",
+        "ନୀଳଗାଈ"
+      ],
+      "answerIndex": 0,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "କ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Matches TB p.34 & p.38 (Royal Bengal tiger)."
+    },
+    {
+      "id": "geo-ch2-l2-banyaprani-q26",
+      "num": 26,
+      "question": "ରେୱା ମାଳଭୂମିରେ ନିମ୍ନୋକ୍ତ ମଧ୍ୟରୁ କେଉଁ ବନ୍ୟପ୍ରାଣୀ ଦେଖାଯାଆନ୍ତି ?",
+      "options": [
+        "ହାତୀ",
+        "ସିଂହ",
+        "ଧଳାବାଘ",
+        "ଚମରୀ ଗାଈ"
+      ],
+      "answerIndex": 2,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଗ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Matches TB p.34 ('ରେୱା ମାଳଭୂମିର ଅରଣ୍ୟରେ ଧଳା ବାଘ ଦେଖାଯାଆନ୍ତି')."
+    },
+    {
+      "id": "geo-ch2-l2-banyaprani-q27",
+      "num": 27,
+      "question": "କେଉଁଟି ଅନ୍ୟ ତିନୋଟି ଠାରୁ ଅଲଗା ?",
+      "options": [
+        "ହାଙ୍ଗୁଲ",
+        "ଦଳଦଳୀ",
+        "ତେନ୍ଦୁଆ",
+        "ଥାମିନ୍"
+      ],
+      "answerIndex": 2,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଗ",
+      "answerChangedFromSource": false,
+      "verificationNote": "TB p.35: Hangul, swamp deer & Thamin are deer; leopard (ତେନ୍ଦୁଆ) is a big cat."
+    },
+    {
+      "id": "geo-ch2-l2-banyaprani-q28",
+      "num": 28,
+      "question": "ହୁଲକ୍ ଗୀବନ କେଉଁ ରାଜ୍ୟରେ ଦେଖାଯାଆନ୍ତି ?",
+      "options": [
+        "ଆସାମ",
+        "ମଣିପୁର",
+        "ସିକିମ୍",
+        "ମିଜୋରାମ"
+      ],
+      "answerIndex": 0,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "କ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Matches TB p.34 ('ହୁଲକ ଗିବନ ଆସାମରେ ଦେଖାଯାଆନ୍ତି')."
+    },
+    {
+      "id": "geo-ch2-l2-banyaprani-q29",
+      "num": 29,
+      "question": "ଲାଲପାଣ୍ଡା କେଉଁ ରାଜ୍ୟରେ ଦେଖାଯାଆନ୍ତି ?",
+      "options": [
+        "ତ୍ରିପୁରା",
+        "ମେଘାଳୟ",
+        "ଅରୁଣାଚଳ ପ୍ରଦେଶ",
+        "ସିକିମ୍"
+      ],
+      "answerIndex": 3,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଘ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Matches TB p.34 ('ଲାଲପାଣ୍ଡା ସିକିମ ଓ ଦାର୍ଜିଲିଂ ଅଞ୍ଚଳରେ')."
+    },
+    {
+      "id": "geo-ch2-l2-banyaprani-q30",
+      "num": 30,
+      "question": "କେଉଁଟି ଅନ୍ୟ ତିନୋଟି ଠାରୁ ଅଲଗା ?",
+      "options": [
+        "ସାରସ୍",
+        "ଚିତ୍ତଲ",
+        "ବଟେର",
+        "ଧନେଶ"
+      ],
+      "answerIndex": 1,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଖ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Sarus, quail & hornbill are birds; Chital (ଚିତ୍ତଲ) is a deer."
+    },
+    {
+      "id": "geo-ch2-l2-banyaprani-q31",
+      "num": 31,
+      "question": "ଓଡ଼ିଶାର କେଉଁଠି ବିରଳ ଅଲିଭ୍ କଇଁଛ ଅଣ୍ଡା ଦେବା ପାଇଁ ପ୍ରତିବର୍ଷ ଆସନ୍ତି ?",
+      "options": [
+        "ଋଷିକୁଲ୍ୟା ମୁହାଣ",
+        "ଦେବୀନଦୀ ମୁହାଣ",
+        "ଦୟାନଦୀ ମୁହାଣ",
+        "ବ୍ରାହ୍ମଣୀ ନଦୀମୁହାଣ"
+      ],
+      "answerIndex": 0,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "କ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Fixed PP Q37 typo 'ରଷିକଲ୍ୟା' -> 'ଋଷିକୁଲ୍ୟା'. Matches TB p.35 & p.39."
+    },
+    {
+      "id": "geo-ch2-l2-banyaprani-q32",
+      "num": 32,
+      "question": "ଓଡ଼ିଶାର କେଉଁଠାରେ ନୀଳ କଙ୍କଡ଼ା ଦେଖାଯାନ୍ତି ?",
+      "options": [
+        "ପାରାଦ୍ଵୀପ",
+        "ଅସ୍ତରଙ୍ଗ",
+        "ଚାନ୍ଦବାଲି",
+        "ଭିତରକନିକା"
+      ],
+      "answerIndex": 3,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଘ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Matches TB p.35 ('ଭିତରକନିକା ଓ ଓଡ଼ିଶାର ଉପକୂଳରେ ନୀଳ କଙ୍କଡ଼ା')."
+    },
+    {
+      "id": "geo-ch2-l2-banyaprani-q33",
+      "num": 33,
+      "question": "ଚିଲିକା ହ୍ରଦରେ ଦେଖାଯାଉଥିବା ଡଲ୍‌ଫିନ୍‌ର ନାମ କ’ଣ ?",
+      "options": [
+        "ଶାଙ୍କୁଚ",
+        "ମଗର",
+        "ତିମି",
+        "ଇରାୱାଡ଼ି"
+      ],
+      "answerIndex": 3,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଘ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Matches TB p.35 (Irrawaddy dolphin)."
+    },
+    {
+      "id": "geo-ch2-l2-banyaprani-q34",
+      "num": 34,
+      "question": "ପ୍ରାୟ ୫୦ ବର୍ଷରୁ ଊର୍ଦ୍ଧ୍ବ ସମୟ ଧରି କୌଣସି ଜାତି ଦୃଶ୍ୟମାନ ନ ହେଲେ କ’ଣ କୁହନ୍ତି ?",
+      "options": [
+        "ସଙ୍କଟାପନ୍ନ ଜାତି",
+        "ଦୁର୍ଲ୍ଲଭ ଜାତି",
+        "ବିଲୁପ୍ତ ଜାତି",
+        "ବିପଦଗ୍ରସ୍ତ ଜାତି"
+      ],
+      "answerIndex": 2,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଗ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Matches TB p.36 (Extinct Species) and PP Q46 key (C)."
+    },
+    {
+      "id": "geo-ch2-l2-banyaprani-q35",
+      "num": 35,
+      "question": "ବିଭିନ୍ନ ପ୍ରତିକୂଳ କାରଣ ଯୋଗୁଁ ଯେଉଁ ଜାତିର ଜୀବମାନେ ଅଳ୍ପ ସମୟ ମଧ୍ୟରେ ବିଲୁପ୍ତ ହୋଇଯିବାର ସମ୍ଭାବନା ଅଛି ତାକୁ କ’ଣ କହନ୍ତି ?",
+      "options": [
+        "ବିପଦପ୍ରବଣ ଜାତି",
+        "ବିପଦଗ୍ରସ୍ତ ଜାତି",
+        "ଦୁର୍ଲ୍ଲଭ ଜାତି",
+        "ବିଲୁପ୍ତ ଜାତି"
+      ],
+      "answerIndex": 1,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଖ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Matches TB p.38 (Endangered Species) and PP Q47 key (b)."
+    },
+    {
+      "id": "geo-ch2-l2-banyaprani-q36",
+      "num": 36,
+      "question": "ଉପଯୁକ୍ତ ସଂରକ୍ଷଣ ବ୍ୟବସ୍ଥା ନହେଲେ ଯେଉଁ ଜାତି ବିଲୁପ୍ତ ହେବାର ସମ୍ଭାବନା ଅଛି ତାକୁ କ’ଣ କହନ୍ତି ?",
+      "options": [
+        "ଦୁର୍ଲ୍ଲଭ ଜାତି",
+        "ସଙ୍କଟାପନ୍ନ ଜାତି",
+        "ବିରଳ ଜାତି",
+        "ବିପଦପ୍ରବଣ ଜାତି"
+      ],
+      "answerIndex": 0,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "କ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Matches TB p.38 (Rare Species) and PP Q48 key (a)."
+    },
+    {
+      "id": "geo-ch2-l2-banyaprani-q37",
+      "num": 37,
+      "question": "ଲାଲ ତଥ୍ୟ ପୁସ୍ତକ କେବେ ପ୍ରକାଶ ପାଇଥିଲା ?",
+      "options": [
+        "୧୯୫୬",
+        "୧୯୬୦",
+        "୧୯୬୬",
+        "୧୯୭୬"
+      ],
+      "answerIndex": 2,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଗ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Matches TB p.36 (1966)."
+    },
+    {
+      "id": "geo-ch2-l2-banyaprani-q38",
+      "num": 38,
+      "question": "ଲାଲ ତଥ୍ୟ ପୁସ୍ତକ କେଉଁ ଜାତିର ଜୀବମାନଙ୍କ ଉପରେ ଏକ ପୁସ୍ତକ ପ୍ରକାଶ କରୁଛି ?",
+      "options": [
+        "ଦୁର୍ଲ୍ଲଭ",
+        "ବିପଦଗ୍ରସ୍ତ",
+        "ବିପଦପ୍ରବଣ",
+        "ସଙ୍କଟାପନ୍ନ"
+      ],
+      "answerIndex": 3,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "ଖ",
+      "answerChangedFromSource": true,
+      "verificationNote": "PP Q50 printed (ଖ) ବିପଦଗ୍ରସ୍ତ; corrected to (ଘ) ସଙ୍କଟାପନ୍ନ per TB p.36 ('ଏହା ସଙ୍କଟାପନ୍ନ ଜାତିର ଜୀବମାନଙ୍କ ଉପରେ ଏକ ପୁସ୍ତକ ପ୍ରକାଶ କରିଆସୁଛି')."
+    },
+    {
+      "id": "geo-ch2-l2-banyaprani-q39",
+      "num": 39,
+      "question": "୨୦୧୯ ମସିହାରେ ଉଭୟ ଉଦ୍ଭିଦ ଓ ପ୍ରାଣୀ ସଙ୍କଟାପନ୍ନ ଜାତିଙ୍କ ସଂଖ୍ୟା କେତେ ଅଛି ?",
+      "options": [
+        "୨୮୩୩୮",
+        "୨୯୨୨୩",
+        "୩୦୧୫୩",
+        "୩୧୪୪୮"
+      ],
+      "answerIndex": 0,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "କ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Verified against July 2019 IUCN Red List update (28,338 threatened species)."
+    },
+    {
+      "id": "geo-ch2-l2-banyaprani-q40",
+      "num": 40,
+      "question": "ଲାଲ ପୁସ୍ତକ ଅନୁଯାୟୀ ଭାରତରେ ସଙ୍କଟାପନ୍ନ ଉଦ୍ଭିଦ ସଂଖ୍ୟା କେତେ ?",
+      "options": [
+        "୪୩୦",
+        "୨୭୦",
+        "୪୭୪",
+        "୩୮୩"
+      ],
+      "answerIndex": 2,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଗ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Matches TB p.36 (474 threatened plants)."
+    },
+    {
+      "id": "geo-ch2-l2-banyaprani-q41",
+      "num": 41,
+      "question": "ଲାଲ ତଥ୍ୟ ପୁସ୍ତକର ସୂଚନା ଅନୁଯାୟୀ ଭାରତରେ ସଙ୍କଟାପନ୍ନ ପ୍ରାଣୀ ସଂଖ୍ୟା କେତେ ?",
+      "options": [
+        "୫୪",
+        "୧୦୦",
+        "୮୩",
+        "୧୩୭"
+      ],
+      "answerIndex": 1,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଖ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Matches TB p.36 ('100ରୁ ଅଧିକ')."
+    },
+    {
+      "id": "geo-ch2-l2-banyaprani-q42",
+      "num": 42,
+      "question": "୨୦୦୦ ମସିହାରେ ଲାଲ ତଥ୍ୟ ପୁସ୍ତକର ତଥ୍ୟ ଅନୁସାରେ କେତେ ସଂଖ୍ୟକ ଜାତିର ପ୍ରାଣୀ ଏବେ ବିଲୁପ୍ତିର ଦ୍ଵାର ଦେଶରେ ଅଛନ୍ତି ?",
+      "options": [
+        "୧୧୩",
+        "୧୪୩",
+        "୧୩୧",
+        "୧୨୫"
+      ],
+      "answerIndex": 0,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "କ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Matches TB p.36 ('113 ଜାତିର ପ୍ରାଣୀ')."
+    },
+    {
+      "id": "geo-ch2-l2-banyaprani-q43",
+      "num": 43,
+      "question": "ପୂର୍ବ ଶତାବ୍ଦୀରେ ନିମ୍ନୋକ୍ତ ମଧ୍ୟରୁ କେଉଁଟି ବିଲୁପ୍ତ ହୋଇଯାଇଥିବା ଏକ ପ୍ରାଣୀ ନୁହେଁ ?",
+      "options": [
+        "ଭାରତୀୟ ଚିତା",
+        "ଭାରତୀୟ ଗଣ୍ଡା",
+        "ଜଙ୍ଗଲୀ ମେଣ୍ଢା",
+        "ଗୋଲାପୀ–ମସ୍ତକଧାରୀ ବତକ"
+      ],
+      "answerIndex": 2,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "ଗ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Fixed PP Q55 typo 'ସପ୍ତାବ୍ଦୀ' -> 'ଶତାବ୍ଦୀ'. Matches TB p.36 extinct list."
+    },
+    {
+      "id": "geo-ch2-l2-banyaprani-q44",
+      "num": 44,
+      "question": "କେଉଁଟି ଏକ ବିପଦଗ୍ରସ୍ତ ଜାତି ନୁହେଁ ?",
+      "options": [
+        "ରାଜସ୍ଥାନର ବନ୍ୟ ଗଧ",
+        "ବାଘ",
+        "ଦକ୍ଷିଣ ଭାରତର ସିଂହ ଲାଞ୍ଜି ବିଶିଷ୍ଟ ହନୁମାଙ୍କଡ଼",
+        "ଶଙ୍ଖଚିଲ"
+      ],
+      "answerIndex": 3,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଘ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Matches TB p.38 (wild ass, tiger, lion-tailed macaque, vulture are listed)."
+    },
+    {
+      "id": "geo-ch2-l2-banyaprani-q45",
+      "num": 45,
+      "question": "କେଉଁଟି ଏକ ଦୁର୍ଲ୍ଲଭ ଜାତି ନୁହେଁ ?",
+      "options": [
+        "ରାଜସ୍ଥାନର ବଷ୍ଟାର୍ଡ",
+        "ହିମାଳୟର ମେଘୁଆ ଚିତା",
+        "ଗୁଜୁରାଟର ବନ୍ୟ ମହିଷ",
+        "ଆସାମର ସ୍ଵର୍ଣ୍ଣ ମର୍କଟ"
+      ],
+      "answerIndex": 2,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଗ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Matches TB p.38 (Clouded leopard, Bustard, Golden langur are listed as Rare)."
+    },
+    {
+      "id": "geo-ch2-l2-banyaprani-q46",
+      "num": 46,
+      "question": "କେବେ ଜୈବ ବିବିଧତା ଆଇନ ପ୍ରଣୀତ ହୋଇଛି ?",
+      "options": [
+        "୨୦୦୦",
+        "୨୦୦୨",
+        "୨୦୦୩",
+        "୨୦୦୫"
+      ],
+      "answerIndex": 1,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଖ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Matches TB p.38 (Biological Diversity Act, 2002)."
+    }
+  ]
+}

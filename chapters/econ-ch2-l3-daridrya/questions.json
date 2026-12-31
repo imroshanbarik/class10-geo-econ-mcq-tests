@@ -1,0 +1,538 @@
+{
+  "id": "econ-ch2-l3-daridrya",
+  "number": 16,
+  "chapterNum": 2,
+  "lessonNum": 3,
+  "titleOdia": "ଦାରିଦ୍ର୍ୟ",
+  "titleEn": "Poverty",
+  "categoryKey": "economics",
+  "categoryOdia": "ଅର୍ଥନୀତି",
+  "chapterLabelOdia": "ଦ୍ଵିତୀୟ ଅଧ୍ୟାୟ (ତୃତୀୟ ପାଠ)",
+  "authorOdia": "ଦ୍ଵିତୀୟ ଅଧ୍ୟାୟ (ତୃତୀୟ ପାଠ) · TB 108–115 / PP 961–966",
+  "sheetTab": "Econ - Poverty",
+  "chapterPath": "chapters/econ-ch2-l3-daridrya/",
+  "chapterUrl": "https://imroshanbarik.github.io/class10-geo-econ-mcq-tests/chapters/econ-ch2-l3-daridrya/",
+  "timerMinutes": 30,
+  "youtubeVideoId": "",
+  "youtubeUrl": "https://www.youtube.com/@roshanbarik",
+  "youtubeTitle": "ଦାରିଦ୍ର୍ୟ (Poverty) — 30 Verified MCQs",
+  "questionCount": 30,
+  "stats": {
+    "fixedFromSource": 12,
+    "answerChangedFromSource": 3,
+    "answerFilledFromTextbook": 0,
+    "authoredFromTextbook": 0
+  },
+  "questions": [
+    {
+      "id": "econ-ch2-l3-daridrya-q1",
+      "num": 1,
+      "question": "ଉନ୍ନତ ଜୀବନଧାରଣର ଦକ୍ଷତାବୃଦ୍ଧି ଓ ସର୍ବନିମ୍ନ ମୌଳିକ ଆବଶ୍ୟକତାର ଅକ୍ଷମତାକୁ କ’ଣ କୁହାଯାଏ ?",
+      "options": [
+        "ଅଭାବ",
+        "ଦାରିଦ୍ର୍ୟ",
+        "ପୁଷ୍ଟିହୀନତା",
+        "ଅନୁନ୍ନତ ଅବସ୍ଥା"
+      ],
+      "answerIndex": 1,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "ଖ",
+      "answerChangedFromSource": false,
+      "verificationNote": "PP ର ‘ଉନ୍ନତି’ ମୁଦ୍ରଣ ତ୍ରୁଟିକୁ TB p.108 ଅନୁସାରେ ‘ଉନ୍ନତ’ କରାଗଲା।"
+    },
+    {
+      "id": "econ-ch2-l3-daridrya-q2",
+      "num": 2,
+      "question": "ଗ୍ରାମାଞ୍ଚଳରେ ବସବାସ କରୁଥିବା ଲୋକଙ୍କର ଦୈନିକ ମୁଣ୍ଡପିଛା କେତେ କ୍ୟାଲୋରୀ ଆବଶ୍ୟକତା ରହିଛି ?",
+      "options": [
+        "2400",
+        "2600",
+        "2100",
+        "2300"
+      ],
+      "answerIndex": 0,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "କ",
+      "answerChangedFromSource": false,
+      "verificationNote": "TB p.108 ଅନୁଯାୟୀ ଗ୍ରାମାଞ୍ଚଳ ପାଇଁ ଦୈନିକ 2400 କ୍ୟାଲୋରୀ।"
+    },
+    {
+      "id": "econ-ch2-l3-daridrya-q3",
+      "num": 3,
+      "question": "ଷଷ୍ଠ ପଞ୍ଚବାର୍ଷିକ ଯୋଜନାର ପ୍ରାକ୍ କାଳରେ ସହରାଞ୍ଚଳ ପାଇଁ କେତେ ଟଙ୍କା ଧାର୍ଯ୍ୟ କରାଯାଇଥିଲା ?",
+      "options": [
+        "65 ଟଙ୍କା",
+        "70 ଟଙ୍କା",
+        "75 ଟଙ୍କା",
+        "80 ଟଙ୍କା"
+      ],
+      "answerIndex": 2,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଗ",
+      "answerChangedFromSource": false,
+      "verificationNote": "TB p.109 ଅନୁଯାୟୀ ସହରାଞ୍ଚଳ ପାଇଁ ସର୍ବନିମ୍ନ ମାସିକ ଖର୍ଚ୍ଚ 75 ଟଙ୍କା।"
+    },
+    {
+      "id": "econ-ch2-l3-daridrya-q4",
+      "num": 4,
+      "question": "ଦୁଇଜଣ ବ୍ୟକ୍ତିଙ୍କର ଆୟର ବୈଷମ୍ୟକୁ ମୁଖ୍ୟତଃ କ’ଣ କୁହାଯାଏ ?",
+      "options": [
+        "ଚରମ ଦାରିଦ୍ର୍ୟ",
+        "ଆପେକ୍ଷିକ ଦାରିଦ୍ର୍ୟ",
+        "ସର୍ବାଧିକ ଦାରିଦ୍ର୍ୟ",
+        "ଗଣ ଦାରିଦ୍ର୍ୟ"
+      ],
+      "answerIndex": 1,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "ଖ",
+      "answerChangedFromSource": false,
+      "verificationNote": "PP ରେ ଫଣ୍ଟ ତ୍ରୁଟି ‘ଆ। 6 ପ କ୍ଷି କ ଦାରିଦ୍ର୍ୟ’ ଥିଲା; ତାକୁ ‘ଆପେକ୍ଷିକ ଦାରିଦ୍ର୍ୟ’ ଭାବେ ସଂଶୋଧନ କରାଗଲା।"
+    },
+    {
+      "id": "econ-ch2-l3-daridrya-q5",
+      "num": 5,
+      "question": "କେଉଁ ପଞ୍ଚବାର୍ଷିକ ଯୋଜନା ଅନୁଯାୟୀ ଗ୍ରାମାଞ୍ଚଳରେ ଜଣେ ଲୋକର ମୁଣ୍ଡପିଛା ମାସିକ ବ୍ୟୟ ୬୫ ଟଙ୍କା ଥିଲା ?",
+      "options": [
+        "ପଞ୍ଚମ",
+        "ଷଷ୍ଠ",
+        "ସପ୍ତମ",
+        "ଅଷ୍ଟମ"
+      ],
+      "answerIndex": 1,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "ଖ",
+      "answerChangedFromSource": false,
+      "verificationNote": "TB p.109 ଅନୁଯାୟୀ ଷଷ୍ଠ ପଞ୍ଚବାର୍ଷିକ ଯୋଜନା; PP ର ‘ପଞ୍ଚ’ ବିକଳ୍ପକୁ ‘ଷଷ୍ଠ’ ସହ ସୁସଙ୍ଗତ ‘ପଞ୍ଚମ’ କରାଗଲା।"
+    },
+    {
+      "id": "econ-ch2-l3-daridrya-q6",
+      "num": 6,
+      "question": "ସହରାଞ୍ଚଳ ଜଣେ ଲୋକପାଇଁ ସର୍ବନିମ୍ନ କେତେ କ୍ୟାଲୋରୀ ଖାଦ୍ୟସାର ଆବଶ୍ୟକ ହୋଇଥାଏ ?",
+      "options": [
+        "2000",
+        "2100",
+        "2200",
+        "2300"
+      ],
+      "answerIndex": 1,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଖ",
+      "answerChangedFromSource": false,
+      "verificationNote": "TB p.108 ଅନୁଯାୟୀ ସହରାଞ୍ଚଳ ପାଇଁ ଦୈନିକ 2100 କ୍ୟାଲୋରୀ।"
+    },
+    {
+      "id": "econ-ch2-l3-daridrya-q7",
+      "num": 7,
+      "question": "ଅର୍ଥଶାସ୍ତ୍ରୀ ଦାଣ୍ଡେକରଙ୍କ ଅଟକଳ ଅନୁସାରେ ସହରାଞ୍ଚଳର ଦରିଦ୍ର ଲୋକମାନଙ୍କ ମଧ୍ୟରୁ ଶତକଡ଼ା କେତେ ଭାଗ ଗ୍ରାମାଞ୍ଚଳର (ପଲ୍ଲୀବାସୀ) ଅଟନ୍ତି ?",
+      "options": [
+        "20",
+        "30",
+        "40",
+        "45"
+      ],
+      "answerIndex": 0,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "କ",
+      "answerChangedFromSource": false,
+      "verificationNote": "TB p.112 ଅନୁଯାୟୀ ‘ସହରାଞ୍ଚଳର ଦରିଦ୍ର ଲୋକମାନଙ୍କ ମଧ୍ୟରୁ ଶତକଡ଼ା 20 ଭାଗ ଲୋକ ପଲ୍ଲୀ ବାସୀ’; PP ର ଅସ୍ପଷ୍ଟ ଭାଷା ସଂଶୋଧିତ।"
+    },
+    {
+      "id": "econ-ch2-l3-daridrya-q8",
+      "num": 8,
+      "question": "ବସ୍ତି ଅଞ୍ଚଳରେ ରହୁଥିବା ଶିଶୁମାନଙ୍କ ମଧ୍ୟରେ କାହାର ଅଭାବ ଥାଏ ?",
+      "options": [
+        "ଶିକ୍ଷା",
+        "ପୁଷ୍ଟିସାର",
+        "ଖାଦ୍ୟସାର",
+        "ପୁଷ୍ଟିହୀନତା"
+      ],
+      "answerIndex": 1,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "ଘ",
+      "answerChangedFromSource": true,
+      "verificationNote": "PP ର ମୁଦ୍ରିତ ଉତ୍ତର D (‘ପୁଷ୍ଟିହୀନତା’) ଭୁଲ୍ ଅଟେ — ବସ୍ତି ଶିଶୁମାନେ ପୁଷ୍ଟିହୀନତାର ଶିକାର ହୁଅନ୍ତି ଅର୍ଥାତ୍ ସେମାନଙ୍କ ମଧ୍ୟରେ ପୁଷ୍ଟିସାର (ଖ) ର ଅଭାବ ଥାଏ (TB p.108)।"
+    },
+    {
+      "id": "econ-ch2-l3-daridrya-q9",
+      "num": 9,
+      "question": "ଷଷ୍ଠ ପଞ୍ଚବାର୍ଷିକ ଯୋଜନାର ପ୍ରାକ୍ କାଳରେ ଭାରତର ଗ୍ରାମାଞ୍ଚଳ ପାଇଁ ମୁଣ୍ଡପିଛା ମାସିକ ଖର୍ଚ୍ଚ ସର୍ବନିମ୍ନ କେତେ ଟଙ୍କା ଧାର୍ଯ୍ୟ କରାଯାଇଥିଲା ?",
+      "options": [
+        "60 ଟଙ୍କା",
+        "65 ଟଙ୍କା",
+        "70 ଟଙ୍କା",
+        "75 ଟଙ୍କା"
+      ],
+      "answerIndex": 1,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "ଘ",
+      "answerChangedFromSource": true,
+      "verificationNote": "PP ର ମୁଦ୍ରିତ ଉତ୍ତର D (‘75 ଟଙ୍କା’) ଭୁଲ୍ ଅଟେ — TB p.109 ଅନୁଯାୟୀ 75 ଟଙ୍କା ସହରାଞ୍ଚଳ ପାଇଁ ଏବଂ 65 ଟଙ୍କା (ଖ) ଗ୍ରାମାଞ୍ଚଳ ପାଇଁ ଧାର୍ଯ୍ୟ କରାଯାଇଥିଲା।"
+    },
+    {
+      "id": "econ-ch2-l3-daridrya-q10",
+      "num": 10,
+      "question": "ନିମ୍ନୋକ୍ତ ମଧ୍ୟରୁ କେଉଁଟି ଆର୍ଥିକ ପ୍ରଗତିରେ ପ୍ରତିବନ୍ଧକ ହୋଇଥାଏ ?",
+      "options": [
+        "ଦାରିଦ୍ର୍ୟ",
+        "ଶିକ୍ଷା",
+        "ସ୍ୱାସ୍ଥ୍ୟ",
+        "ଅର୍ଥ"
+      ],
+      "answerIndex": 0,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "କ",
+      "answerChangedFromSource": false,
+      "verificationNote": "TB p.108: ଦାରିଦ୍ର୍ୟ ଭାରତର ଆର୍ଥନୀତିକ ବିକାଶର ଏକ ବିରାଟ ପ୍ରତିବନ୍ଧକ।"
+    },
+    {
+      "id": "econ-ch2-l3-daridrya-q11",
+      "num": 11,
+      "question": "ଦାରିଦ୍ର୍ୟକୁ କେତୋଟି ଦୃଷ୍ଟିରୁ ବିଚାର କରାଯାଏ ?",
+      "options": [
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "answerIndex": 0,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "କ",
+      "answerChangedFromSource": false,
+      "verificationNote": "TB p.108: ଚରମ (ଉତ୍କଟ) ଦାରିଦ୍ର୍ୟ ଏବଂ ଆପେକ୍ଷିକ ଦାରିଦ୍ର୍ୟ (2 ଟି)।"
+    },
+    {
+      "id": "econ-ch2-l3-daridrya-q12",
+      "num": 12,
+      "question": "ଭାରତର ଗ୍ରାମାଞ୍ଚଳ ପାଇଁ ମୁଣ୍ଡପିଛା ମାସିକ ଖର୍ଚ୍ଚ ସର୍ବନିମ୍ନ କେତେ ଟଙ୍କାକୁ ବୃଦ୍ଧି କରାଯାଇଛି ?",
+      "options": [
+        "360 ଟଙ୍କା",
+        "365 ଟଙ୍କା",
+        "370 ଟଙ୍କା",
+        "375 ଟଙ୍କା"
+      ],
+      "answerIndex": 1,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଖ",
+      "answerChangedFromSource": false,
+      "verificationNote": "TB p.109: ପରେ ଗ୍ରାମାଞ୍ଚଳ ପାଇଁ ଟ. 365.00 କୁ ବୃଦ୍ଧି କରାଯାଇଛି।"
+    },
+    {
+      "id": "econ-ch2-l3-daridrya-q13",
+      "num": 13,
+      "question": "ଭାରତର ସହରାଞ୍ଚଳ ପାଇଁ ମୁଣ୍ଡପିଛା ମାସିକ ଖର୍ଚ୍ଚ ସର୍ବନିମ୍ନ କେତେ ଟଙ୍କାକୁ ବୃଦ୍ଧି କରାଯାଇଛି ?",
+      "options": [
+        "339 ଟଙ୍କା",
+        "439 ଟଙ୍କା",
+        "539 ଟଙ୍କା",
+        "639 ଟଙ୍କା"
+      ],
+      "answerIndex": 2,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଗ",
+      "answerChangedFromSource": false,
+      "verificationNote": "TB p.109: ପରେ ସହରାଞ୍ଚଳ ପାଇଁ ଟ. 539.00 କୁ ବୃଦ୍ଧି କରାଯାଇଛି।"
+    },
+    {
+      "id": "econ-ch2-l3-daridrya-q14",
+      "num": 14,
+      "question": "1947 ମସିହାରେ ଦେଶର ମୋଟ ଜନସଂଖ୍ୟାର କେତେ ପ୍ରତିଶତ ଦାରିଦ୍ର୍ୟ ସୀମାରେଖା ତଳେ ରହିଥିଲେ ?",
+      "options": [
+        "50%",
+        "60%",
+        "65%",
+        "70%"
+      ],
+      "answerIndex": 3,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଘ",
+      "answerChangedFromSource": false,
+      "verificationNote": "ସ୍ୱାଧୀନତା ସମୟରେ (1947) ଭାରତରେ ପ୍ରାୟ 70% ଲୋକ ଦାରିଦ୍ର୍ୟ ସୀମାରେଖା ତଳେ ଥିଲେ (Model Set 1 Q19 ସହ ସୁସଙ୍ଗତ)।"
+    },
+    {
+      "id": "econ-ch2-l3-daridrya-q15",
+      "num": 15,
+      "question": "2009 ମସିହାରେ ଦେଶର ମୋଟ ଜନସଂଖ୍ୟାର କେତେ ପ୍ରତିଶତ ଦାରିଦ୍ର୍ୟ ସୀମାରେଖା ତଳେ ରହିଥିଲେ ?",
+      "options": [
+        "30.1%",
+        "31.1%",
+        "32.1%",
+        "33.1%"
+      ],
+      "answerIndex": 1,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଖ",
+      "answerChangedFromSource": false,
+      "verificationNote": "PP ଓ Model Set 3 Q19 ରେ 31.1% ଉଲ୍ଲେଖ ଅଛି; ସୂଚନାଯୋଗ୍ୟ ଯେ ତେନ୍ଦୁଲକର କମିଟି ଅନୁସାରେ 2009–10 ରେ ଏହା 29.8% ଥିଲା।"
+    },
+    {
+      "id": "econ-ch2-l3-daridrya-q16",
+      "num": 16,
+      "question": "2009 ମସିହାରେ ଜନସଂଖ୍ୟା ଅନୁସାରେ ପ୍ରତି ୫ ଜଣରେ କେତେ ଭାରତୀୟ ଗରିବ ଅଟନ୍ତି ?",
+      "options": [
+        "ଜଣେ",
+        "ଦୁଇଜଣ",
+        "ତିନିଜଣ",
+        "ଚାରିଜଣ"
+      ],
+      "answerIndex": 0,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "କ",
+      "answerChangedFromSource": false,
+      "verificationNote": "PP ରେ ‘ଋରିଜଣ’ ମୁଦ୍ରଣ ତ୍ରୁଟିକୁ ‘ଚାରିଜଣ’ କରାଗଲା। ପ୍ରାୟ 20–22% ହାର ଅନୁସାରେ ପ୍ରତି 5 ଜଣରେ 1 ଜଣ ଗରିବ।"
+    },
+    {
+      "id": "econ-ch2-l3-daridrya-q17",
+      "num": 17,
+      "question": "ନିମ୍ନୋକ୍ତ କେଉଁ କାରଣଟି ଦେଶର ଦାରିଦ୍ର୍ୟ ବୃଦ୍ଧିର ମୁଖ୍ୟ କାରଣ ଅଟେ ?",
+      "options": [
+        "ନିମ୍ନସ୍ତରର ଆୟ",
+        "ଦ୍ରୁତ ଜନସଂଖ୍ୟା ବୃଦ୍ଧି",
+        "ସ୍ୱଳ୍ପ ଉତ୍ପାଦନଶୀଳତା",
+        "ନିଯୁକ୍ତି ସୁଯୋଗର ଅଭାବ"
+      ],
+      "answerIndex": 1,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଖ",
+      "answerChangedFromSource": false,
+      "verificationNote": "TB p.111 ରେ ଚାରୋଟି ଯାକ କାରଣ ଉଲ୍ଲେଖ ଅଛି, ତେବେ ଦ୍ରୁତ ଜନସଂଖ୍ୟା ବୃଦ୍ଧିକୁ ବିଶେଷଭାବେ ‘ଏକ ମୁଖ୍ୟ କାରଣ’ କୁହାଯାଇଛି।"
+    },
+    {
+      "id": "econ-ch2-l3-daridrya-q18",
+      "num": 18,
+      "question": "ଦେଶରେ ଶତକଡ଼ା କେତେ ଭାଗ ଲୋକ କୃଷି ଉପରେ ନିର୍ଭର କରନ୍ତି ?",
+      "options": [
+        "50",
+        "55",
+        "60",
+        "65"
+      ],
+      "answerIndex": 3,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଘ",
+      "answerChangedFromSource": false,
+      "verificationNote": "TB p.111: ଶତକଡ଼ା 65 ଭାଗରୁ ଅଧିକ ଲୋକ କୃଷି ଉପରେ ନିର୍ଭର କରି ଚଳନ୍ତି।"
+    },
+    {
+      "id": "econ-ch2-l3-daridrya-q19",
+      "num": 19,
+      "question": "ଗ୍ରାମାଞ୍ଚଳ ଆୟର ମୁଖ୍ୟ ଉତ୍ସ କ’ଣ ?",
+      "options": [
+        "ସ୍ୱଳ୍ପକାଳୀନ ଶ୍ରମ",
+        "ଆତ୍ମନିଯୁକ୍ତି",
+        "ବ୍ୟବସାୟ",
+        "କୃଷି"
+      ],
+      "answerIndex": 3,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "କ",
+      "answerChangedFromSource": true,
+      "verificationNote": "PP ର ମୁଦ୍ରିତ ଉତ୍ତର A (‘ସ୍ୱଳ୍ପକାଳୀନ ଶ୍ରମ’) ଭୁଲ୍ ଅଟେ — TB p.111 ଅନୁଯାୟୀ ଗ୍ରାମାଞ୍ଚଳର ଅଧିକାଂଶ ଲୋକ କୃଷି ଉପରେ ନିର୍ଭରଶୀଳ, ତେଣୁ ମୁଖ୍ୟ ଉତ୍ସ ‘କୃଷି’ (ଘ)।"
+    },
+    {
+      "id": "econ-ch2-l3-daridrya-q20",
+      "num": 20,
+      "question": "ମୋଟ ଦରିଦ୍ରଙ୍କ ମଧ୍ୟରୁ ଶତକଡ଼ା କେତେ ଲୋକ ଅନୁସୂଚୀତ ଜନଜାତିର ଅଟନ୍ତି ?",
+      "options": [
+        "40%",
+        "43%",
+        "46%",
+        "56%"
+      ],
+      "answerIndex": 1,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "ଖ",
+      "answerChangedFromSource": false,
+      "verificationNote": "PP ର ‘ମୋଟ ଦାରିଦ୍ର୍ୟ’ କୁ ‘ମୋଟ ଦରିଦ୍ରଙ୍କ’ କରାଗଲା। ସୂଚନାଯୋଗ୍ୟ ଯେ NCERT/NSSO ତଥ୍ୟ ଅନୁସାରେ 43% ହେଉଛି ଅନୁସୂଚୀତ ଜନଜାତି (ST) ବର୍ଗ ମଧ୍ୟରେ ଥିବା ଦାରିଦ୍ର୍ୟ ହାର।"
+    },
+    {
+      "id": "econ-ch2-l3-daridrya-q21",
+      "num": 21,
+      "question": "2019 ମସିହା ପରିସଂଖ୍ୟାନ ଅନୁଯାୟୀ ଭାରତର ଶତକଡ଼ା କେତେ ଲୋକ ଦରିଦ୍ର ଅଛନ୍ତି ?",
+      "options": [
+        "21.1%",
+        "22.1%",
+        "23.1%",
+        "24.1%"
+      ],
+      "answerIndex": 0,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "କ",
+      "answerChangedFromSource": false,
+      "verificationNote": "PP ତଥ୍ୟ 21.1% ରଖାଗଲା (ସୂଚନାଯୋଗ୍ୟ: 2011–12 ତେନ୍ଦୁଲକର ସରକାରୀ ଆକଳନ 21.9% ଥିଲା; TB ରେ 2019 ତଥ୍ୟ ନାହିଁ)।"
+    },
+    {
+      "id": "econ-ch2-l3-daridrya-q22",
+      "num": 22,
+      "question": "ବର୍ତ୍ତମାନ ଗ୍ରାମାଞ୍ଚଳରେ କେତେ ଶତକଡ଼ା ଦରିଦ୍ର ଅଛନ୍ତି ?",
+      "options": [
+        "15%",
+        "20%",
+        "25%",
+        "27%"
+      ],
+      "answerIndex": 2,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଗ",
+      "answerChangedFromSource": false,
+      "verificationNote": "ତେନ୍ଦୁଲକର କମିଟି (2011–12) ଅନୁସାରେ ଗ୍ରାମାଞ୍ଚଳ ଦାରିଦ୍ର୍ୟ 25.7% (~25%)।"
+    },
+    {
+      "id": "econ-ch2-l3-daridrya-q23",
+      "num": 23,
+      "question": "ଦେଶର ମୋଟ ଦରିଦ୍ରଙ୍କ ମଧ୍ୟରୁ ଶତକଡ଼ା କେତେ ଭାଗ ଅନୁସୂଚୀତ ଜାତିର ଅଛନ୍ତି ?",
+      "options": [
+        "25%",
+        "29%",
+        "33%",
+        "37%"
+      ],
+      "answerIndex": 1,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଖ",
+      "answerChangedFromSource": false,
+      "verificationNote": "ସୂଚନାଯୋଗ୍ୟ: NCERT/NSSO ତଥ୍ୟ ଅନୁସାରେ 29% ହେଉଛି ଅନୁସୂଚୀତ ଜାତି (SC) ବର୍ଗ ମଧ୍ୟରେ ଥିବା ଦାରିଦ୍ର୍ୟ ହାର।"
+    },
+    {
+      "id": "econ-ch2-l3-daridrya-q24",
+      "num": 24,
+      "question": "ଭାରତର ମୋଟ ଦରିଦ୍ରଙ୍କ ମଧ୍ୟରେ ଶତକଡ଼ା କେତେ ଭାଗ ପଛୁଆ ବର୍ଗର ଦରିଦ୍ର ଅଛନ୍ତି ?",
+      "options": [
+        "18%",
+        "21%",
+        "25%",
+        "27%"
+      ],
+      "answerIndex": 1,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଖ",
+      "answerChangedFromSource": false,
+      "verificationNote": "PP ପ୍ରଦତ୍ତ ତଥ୍ୟ 21% ରଖାଗଲା (TB ରେ ପଛୁଆ ବର୍ଗର ନିର୍ଦ୍ଦିଷ୍ଟ ଶତକଡ଼ା ଦିଆଯାଇ ନାହିଁ)।"
+    },
+    {
+      "id": "econ-ch2-l3-daridrya-q25",
+      "num": 25,
+      "question": "2019 ମସିହା ଅନୁଯାୟୀ ବିଶ୍ୱ ବ୍ୟାଙ୍କର ଆନ୍ତର୍ଜାତୀୟ ଦାରିଦ୍ର୍ୟ ସୀମାରେଖା ଦୈନିକ କେତେ ଡଲାର ରହିଛି ?",
+      "options": [
+        "1.5",
+        "1.7",
+        "1.8",
+        "1.9"
+      ],
+      "answerIndex": 3,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "ଘ",
+      "answerChangedFromSource": false,
+      "verificationNote": "PP ରେ ଭୁଲ୍ ଭାବେ ‘ମୁଣ୍ଡପିଛା ଆୟ’ ଲେଖାଯାଇଥିଲା; ପ୍ରକୃତରେ ଦୈନିକ $1.90 (PPP) ହେଉଛି ବିଶ୍ୱ ବ୍ୟାଙ୍କର ଆନ୍ତର୍ଜାତୀୟ ଚରମ ଦାରିଦ୍ର୍ୟ ସୀମାରେଖା।"
+    },
+    {
+      "id": "econ-ch2-l3-daridrya-q26",
+      "num": 26,
+      "question": "କେତେ ମସିହାରେ ଷଷ୍ଠ ପଞ୍ଚବାର୍ଷିକ ଯୋଜନା ଆରମ୍ଭ ହୋଇଥିଲା ?",
+      "options": [
+        "1970–1975",
+        "1980–1985",
+        "1990–1995",
+        "2000–2005"
+      ],
+      "answerIndex": 1,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଖ",
+      "answerChangedFromSource": false,
+      "verificationNote": "TB p.108 ଓ p.112 ଅନୁଯାୟୀ ଷଷ୍ଠ ପଞ୍ଚବାର୍ଷିକ ଯୋଜନା କାଳ 1980–1985।"
+    },
+    {
+      "id": "econ-ch2-l3-daridrya-q27",
+      "num": 27,
+      "question": "1970–71 ମସିହାରେ ଭାରତରେ ହାରାହାରି ପରିବାର ପିଛା କେତେ ହେକ୍ଟର ଜମି ଥିଲା ?",
+      "options": [
+        "2.3",
+        "2.5",
+        "3.2",
+        "5.2"
+      ],
+      "answerIndex": 0,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "କ",
+      "answerChangedFromSource": false,
+      "verificationNote": "TB p.111: 1970–71 ରେ 2.3 ହେକ୍ଟର ଏବଂ 1991–92 ରେ ହ୍ରାସ ପାଇ 1.41 ହେକ୍ଟର।"
+    },
+    {
+      "id": "econ-ch2-l3-daridrya-q28",
+      "num": 28,
+      "question": "2004–05 ମସିହା ରିପୋର୍ଟ ଅନୁଯାୟୀ ଆମ ଦେଶର ହେକ୍ଟର ପିଛା ଧାନ ଉତ୍ପାଦନ କେତେ କ୍ୱିଣ୍ଟାଲ ଅଟେ ?",
+      "options": [
+        "35.3",
+        "31.9",
+        "29.1",
+        "28.1"
+      ],
+      "answerIndex": 2,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଗ",
+      "answerChangedFromSource": false,
+      "verificationNote": "TB p.111: ଭାରତରେ ହେକ୍ଟର ପିଛା ଧାନ ଉତ୍ପାଦନ 29.1 କ୍ୱିଣ୍ଟାଲ (ଯୁକ୍ତରାଷ୍ଟ୍ର 73.7, ଜାପାନ 65.8, ଚୀନ୍ 62.7)।"
+    },
+    {
+      "id": "econ-ch2-l3-daridrya-q29",
+      "num": 29,
+      "question": "ଭାରତରେ ଆର୍ଥନୀତିକ ବୈଷମ୍ୟ ଓ ଅନଗ୍ରସରତା କାହାର ମୁଖ୍ୟ କାରଣ ଅଟେ ?",
+      "options": [
+        "ଗଣ ଦାରିଦ୍ର୍ୟ",
+        "ଚରମ ଦାରିଦ୍ର୍ୟ",
+        "ଉତ୍କଟ ଦାରିଦ୍ର୍ୟ",
+        "ଆପେକ୍ଷିକ ଦାରିଦ୍ର୍ୟ"
+      ],
+      "answerIndex": 0,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "କ",
+      "answerChangedFromSource": false,
+      "verificationNote": "PP ର ‘ବାହାର’ ମୁଦ୍ରଣ ତ୍ରୁଟିକୁ ‘କାହାର’ କରାଗଲା। TB p.112 ଅନୁସାରେ ଏହା ଗଣ ଦାରିଦ୍ର୍ୟର ମୁଖ୍ୟ କାରଣ।"
+    },
+    {
+      "id": "econ-ch2-l3-daridrya-q30",
+      "num": 30,
+      "question": "କେଉଁ ମସିହାରେ ଦୀର୍ଘକାଳୀନ କର୍ମ ନିୟୋଜନ ନୀତି ପ୍ରଣୟନ କରାଗଲା ?",
+      "options": [
+        "1969–74",
+        "1980–85",
+        "1989–99",
+        "1990–95"
+      ],
+      "answerIndex": 1,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "ଖ",
+      "answerChangedFromSource": false,
+      "verificationNote": "PP ରେ (C) ଓ (D) ଉଭୟ ‘1989–99’ ମୁଦ୍ରିତ ଥିଲା; (D) କୁ ‘1990–95’ କରାଗଲା। TB p.112 ଅନୁଯାୟୀ ଷଷ୍ଠ ଯୋଜନା (1980–85) ସମୟରୁ ଦୀର୍ଘକାଳୀନ ନୀତି କାର୍ଯ୍ୟକାରୀ।"
+    }
+  ]
+}

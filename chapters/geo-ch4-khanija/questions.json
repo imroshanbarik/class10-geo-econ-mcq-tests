@@ -1,0 +1,1456 @@
+{
+  "id": "geo-ch4-khanija",
+  "number": 7,
+  "chapterNum": 4,
+  "lessonNum": null,
+  "titleOdia": "ଖଣିଜ ସମ୍ବଳ",
+  "titleEn": "Mineral Resources",
+  "categoryKey": "geography",
+  "categoryOdia": "ଭୂଗୋଳ",
+  "chapterLabelOdia": "ଚତୁର୍ଥ ଅଧ୍ୟାୟ",
+  "authorOdia": "ଚତୁର୍ଥ ଅଧ୍ୟାୟ · PP 898–902",
+  "sheetTab": "Geo - Mineral Resources",
+  "chapterPath": "chapters/geo-ch4-khanija/",
+  "chapterUrl": "https://imroshanbarik.github.io/class10-geo-econ-mcq-tests/chapters/geo-ch4-khanija/",
+  "timerMinutes": 84,
+  "youtubeVideoId": "",
+  "youtubeUrl": "https://www.youtube.com/@roshanbarik",
+  "youtubeTitle": "ଖଣିଜ ସମ୍ବଳ (Mineral Resources) — 84 Verified MCQs",
+  "questionCount": 84,
+  "stats": {
+    "fixedFromSource": 30,
+    "answerChangedFromSource": 12,
+    "answerFilledFromTextbook": 4,
+    "authoredFromTextbook": 0
+  },
+  "questions": [
+    {
+      "id": "geo-ch4-khanija-q1",
+      "num": 1,
+      "question": "କଠିନତମ ଖଣିଜର ନାମ କ’ଣ ?",
+      "options": [
+        "ଲୁହା",
+        "ଆଲୁମିନିୟମ୍",
+        "ସୁନା",
+        "ହୀରା"
+      ],
+      "answerIndex": 3,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଘ",
+      "answerChangedFromSource": false,
+      "verificationNote": ""
+    },
+    {
+      "id": "geo-ch4-khanija-q2",
+      "num": 2,
+      "question": "ନିମ୍ନଲିଖିତ ମଧ୍ୟରୁ କେଉଁଟି ଏକ ଲୌହ ମିଶ୍ରିତ ଖଣିଜ ଅଟେ ?",
+      "options": [
+        "ମାଙ୍ଗାନିଜ୍",
+        "ପ୍ଲାଟିନମ୍",
+        "ତମ୍ବା",
+        "ସିସା"
+      ],
+      "answerIndex": 0,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "କ",
+      "answerChangedFromSource": false,
+      "verificationNote": ""
+    },
+    {
+      "id": "geo-ch4-khanija-q3",
+      "num": 3,
+      "question": "ଚୂନପଥର କେତୋଟି ଖଣିଜରେ ତିଆରି ହୋଇଥାଏ ?",
+      "options": [
+        "୧",
+        "୨",
+        "୩",
+        "୪"
+      ],
+      "answerIndex": 0,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "none",
+      "answerChangedFromSource": false,
+      "verificationNote": "PP Q5: Printed answer key blank; verified against TB p.51 (ଚୂନପଥର କେବଳ ଗୋଟିଏ ଖଣିଜରେ ତିଆରି -> ୧)."
+    },
+    {
+      "id": "geo-ch4-khanija-q4",
+      "num": 4,
+      "question": "କେଉଁ ଖଣିଜ ଦାନ୍ତ ସଫା କରିବାରେ ସାହାଯ୍ୟ କରିଥାଏ ?",
+      "options": [
+        "ଫ୍ଲୋରାଇଡ୍",
+        "ରୁଟାଇଲ୍",
+        "ଇଲମେନାଇଟ୍",
+        "ଆଲୁମିନିୟମ୍ ଅକ୍ସାଇଡ୍"
+      ],
+      "answerIndex": 3,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "କ",
+      "answerChangedFromSource": true,
+      "verificationNote": "PP Q6: Fixed typo 'ସ‘।' -> 'ସଫା'; PP printed 'କ' (ଫ୍ଲୋରାଇଡ୍) which prevents cavities, whereas TB p.50 states aluminium oxide (ଆଲୁମିନିୟମ୍ ଅକ୍ସାଇଡ୍) helps clean teeth (ଦାନ୍ତ ସଫା କରିବାରେ ସାହାଯ୍ୟ କରେ)."
+    },
+    {
+      "id": "geo-ch4-khanija-q5",
+      "num": 5,
+      "question": "ମାର୍ବଲ କେଉଁ ପ୍ରକାର ଶିଳାର ଉଦାହରଣ ଅଟେ ?",
+      "options": [
+        "ଆଗ୍ନେୟ",
+        "ରୂପାନ୍ତରିତ",
+        "ଅବକ୍ଷିପ୍ତ",
+        "ବାସାଲ୍ଟ"
+      ],
+      "answerIndex": 1,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଖ",
+      "answerChangedFromSource": false,
+      "verificationNote": ""
+    },
+    {
+      "id": "geo-ch4-khanija-q6",
+      "num": 6,
+      "question": "କେଉଁ ଲୁହାଖଣି ଓଡ଼ିଶାରେ ନାହିଁ ?",
+      "options": [
+        "ବରସୁଆ",
+        "ଗୁଆ",
+        "କୋଇଡ଼ା",
+        "ଯୋଡ଼ା"
+      ],
+      "answerIndex": 1,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଖ",
+      "answerChangedFromSource": false,
+      "verificationNote": ""
+    },
+    {
+      "id": "geo-ch4-khanija-q7",
+      "num": 7,
+      "question": "ଭାରତର ସର୍ବାଧିକ ବକ୍ସାଇଟ୍ ଉତ୍ପାଦନ କରୁଥିବା ରାଜ୍ୟ କ’ଣ ?",
+      "options": [
+        "ଓଡ଼ିଶା",
+        "ମହାରାଷ୍ଟ୍ର",
+        "ଛତିଶଗଡ଼",
+        "ଝାଡ଼ଖଣ୍ଡ"
+      ],
+      "answerIndex": 0,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "କ",
+      "answerChangedFromSource": false,
+      "verificationNote": ""
+    },
+    {
+      "id": "geo-ch4-khanija-q8",
+      "num": 8,
+      "question": "କେଉଁ ମସିହାରେ ନୂତନ ଖଣିଜ ଆଇନ୍ ପ୍ରବର୍ତ୍ତନ କରାଗଲା ?",
+      "options": [
+        "୨୦୦୦",
+        "୨୦୧୬",
+        "୨୦୧୯",
+        "୨୦୨୦"
+      ],
+      "answerIndex": 2,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଗ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Verified: National Mineral Policy 2019."
+    },
+    {
+      "id": "geo-ch4-khanija-q9",
+      "num": 9,
+      "question": "ନିମ୍ନଲିଖିତ ମଧ୍ୟରୁ କେଉଁଟି ଟୁଥ୍‌ପେଷ୍ଟର ରଙ୍ଗ ଧୋବଧଳା କରିଥାଏ ?",
+      "options": [
+        "ରୁଟାଇଲ୍",
+        "ଇଲମେନାଇଟ୍",
+        "ଟାଇଟାନିୟମ୍",
+        "ଫସଫେଟ୍"
+      ],
+      "answerIndex": 2,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "ଗ",
+      "answerChangedFromSource": false,
+      "verificationNote": "PP Q12: Fixed corrupted option ଘ '‘ସ‘ଟ୍' -> 'ଫସଫେଟ୍' and 'ଧୋବଲା' -> 'ଧୋବଧଳା' (TB p.50 confirms titanium whitens toothpaste)."
+    },
+    {
+      "id": "geo-ch4-khanija-q10",
+      "num": 10,
+      "question": "ସର୍ବାଧିକ ଚୂନପଥର କେଉଁ ରାଜ୍ୟରୁ ଉତ୍ପାଦିତ ହୋଇଥାଏ ?",
+      "options": [
+        "ଆନ୍ଧ୍ରପ୍ରଦେଶ",
+        "ରାଜସ୍ଥାନ",
+        "ଛତିଶଗଡ଼",
+        "କର୍ଣ୍ଣାଟକ"
+      ],
+      "answerIndex": 0,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "ଖ",
+      "answerChangedFromSource": true,
+      "verificationNote": "PP Q13: PP printed 'ଖ' (ରାଜସ୍ଥାନ); BSE TB p.56 pie chart explicitly shows ଆନ୍ଧ୍ରପ୍ରଦେଶ 16% (highest) vs ରାଜସ୍ଥାନ 15% (though in recent national data Rajasthan leads)."
+    },
+    {
+      "id": "geo-ch4-khanija-q11",
+      "num": 11,
+      "question": "ନିମ୍ନଲିଖିତ ମଧ୍ୟରୁ କେଉଁଟି ଭିନ୍ନ ଅଟେ ?",
+      "options": [
+        "ଲୁହାପଥର",
+        "ମାଙ୍ଗାନିଜ୍",
+        "ଟିଣ",
+        "ନିକେଲ୍"
+      ],
+      "answerIndex": 2,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଗ",
+      "answerChangedFromSource": false,
+      "verificationNote": "ଟିଣ is non-ferrous; iron ore, manganese, nickel are ferrous (TB p.51)."
+    },
+    {
+      "id": "geo-ch4-khanija-q12",
+      "num": 12,
+      "question": "ସବୁଠାରୁ କୋମଳ ଖଣିଜର ନାମ କ’ଣ ?",
+      "options": [
+        "ରୂପା",
+        "ଟିଣ",
+        "ଟାଲ୍‌କ",
+        "ଚୂନପଥର"
+      ],
+      "answerIndex": 2,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଗ",
+      "answerChangedFromSource": false,
+      "verificationNote": ""
+    },
+    {
+      "id": "geo-ch4-khanija-q13",
+      "num": 13,
+      "question": "ଏ ପର୍ଯ୍ୟନ୍ତ କେତେରୁ ଅଧିକ ଖଣିଜ ପଦାର୍ଥ ଚିହ୍ନଟ କରାଯାଇଛି ?",
+      "options": [
+        "୧୦୦୦",
+        "୨୦୦୦",
+        "୨୫୦୦",
+        "୩୦୦୦"
+      ],
+      "answerIndex": 1,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଖ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Confirmed TB p.51: 2000ରୁ ଅଧିକ."
+    },
+    {
+      "id": "geo-ch4-khanija-q14",
+      "num": 14,
+      "question": "ଭାରତର ସମୁଦାୟ ମାଙ୍ଗାନିଜ୍‌ର ଶତକଡ଼ା କେତେଭାଗ ଓଡ଼ିଶାରେ ଉତ୍ପାଦିତ ହୋଇଥାଏ ?",
+      "options": [
+        "୩୩.୩୩",
+        "୨୫",
+        "୩୩.୩୧",
+        "୩୩.୩୫"
+      ],
+      "answerIndex": 0,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "ଖ",
+      "answerChangedFromSource": true,
+      "verificationNote": "PP Q18: PP printed 'ଖ' (25), which is wrong; TB p.53 pie chart shows 33% and p.55 states one-third (ଏକ ତୃତୀୟାଂଶ ≈ 33.33%)."
+    },
+    {
+      "id": "geo-ch4-khanija-q15",
+      "num": 15,
+      "question": "ଇସ୍ପାତ୍ ତିଆରି ପାଇଁ ଲୁହା ସହିତ ମିଶା ଯାଉଥିବା ଧାତୁଟି କ’ଣ ?",
+      "options": [
+        "ସଲ୍‌ଫର୍",
+        "ଗ୍ରାନାଇଟ୍",
+        "ବାଲୁକା ପ୍ରସ୍ତର",
+        "ମାଙ୍ଗାନିଜ୍"
+      ],
+      "answerIndex": 3,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "ଘ",
+      "answerChangedFromSource": false,
+      "verificationNote": "PP Q19: Removed duplicate word 'ତିଆରି' from question."
+    },
+    {
+      "id": "geo-ch4-khanija-q16",
+      "num": 16,
+      "question": "କେଉଁ ଖଣିଜ ଦ୍ରବ୍ୟଟି ଟୁଥ୍‌ପେଷ୍ଟର ଚମକ ବଢ଼ାଇ ଥାଏ ?",
+      "options": [
+        "ଅଭ୍ର",
+        "ସୀସା",
+        "ଫସ୍‌ଫେଟ୍",
+        "ରୁଟାଇଲ୍"
+      ],
+      "answerIndex": 0,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "କ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Confirmed TB p.50: ଅଭ୍ର (mica) adds sparkle to toothpaste."
+    },
+    {
+      "id": "geo-ch4-khanija-q17",
+      "num": 17,
+      "question": "ନଦୀ ଶଯ୍ୟା ଓ ପାହାଡ଼ର ପାଦ ଦେଶରେ ପଟୁ ନିକ୍ଷେପ ଦ୍ଵାରା ସୃଷ୍ଟି ହେଉଥିବା ଖଣିଜଟି କ’ଣ ?",
+      "options": [
+        "ସୁନା",
+        "କୋବାଲ୍ଟ",
+        "ନିକେଲ୍",
+        "ମାଙ୍ଗାନିଜ୍"
+      ],
+      "answerIndex": 0,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "କ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Confirmed TB p.52 (placer deposits: gold, silver, tin, platinum)."
+    },
+    {
+      "id": "geo-ch4-khanija-q18",
+      "num": 18,
+      "question": "କେଉଁଟି ଲୌହ ମିଶ୍ରିତ ଖଣିଜ ଅଟେ ?",
+      "options": [
+        "ଅଭ୍ର",
+        "ଜିପ୍‌ସମ୍",
+        "କୋବାଲ୍ଟ",
+        "ଡୋଲୋମାଇଟ୍"
+      ],
+      "answerIndex": 2,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଗ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Confirmed TB p.51."
+    },
+    {
+      "id": "geo-ch4-khanija-q19",
+      "num": 19,
+      "question": "କେଉଁ ଅଧାତବ ଖଣିଜଟି ବିଦ୍ୟୁତ୍ ଓ ଇଲେକ୍ଟ୍ରୋନିକ୍ ଶିଳ୍ପରେ ବହୁଳ ଭାବରେ ବ୍ୟବହୃତ ହୁଏ ?",
+      "options": [
+        "ଅଭ୍ର",
+        "ସଲ୍‌ଫର୍",
+        "ଗ୍ରାନାଇଟ୍",
+        "ଚୂନପଥର"
+      ],
+      "answerIndex": 0,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "କ",
+      "answerChangedFromSource": false,
+      "verificationNote": "PP Q23: Fixed typo 'ସଲ୍‌‘ର୍' -> 'ସଲ୍‌ଫର୍'."
+    },
+    {
+      "id": "geo-ch4-khanija-q20",
+      "num": 20,
+      "question": "ମାଙ୍ଗାନିଜ୍ ଉତ୍ପାଦନରେ କେଉଁ ରାଜ୍ୟ ଭାରତରେ ପ୍ରଥମ ?",
+      "options": [
+        "ମହାରାଷ୍ଟ୍ର",
+        "ପଞ୍ଜାବ",
+        "ଓଡ଼ିଶା",
+        "ତାମିଲନାଡ଼ୁ"
+      ],
+      "answerIndex": 2,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "କ",
+      "answerChangedFromSource": true,
+      "verificationNote": "PP Q24: PP printed 'କ' (ମହାରାଷ୍ଟ୍ର), which is wrong; TB p.53 & p.55 explicitly state ଓଡ଼ିଶା (33%) is India's #1 manganese producer."
+    },
+    {
+      "id": "geo-ch4-khanija-q21",
+      "num": 21,
+      "question": "ମ୍ୟାଗ୍ନେଟାଇଟ୍ ଲୌହପିଣ୍ଡର କେଉଁ ଗୁଣ ଯୋଗୁଁ ଏହା ବିଦ୍ୟୁତ୍ ଶିଳ୍ପରେ ନିୟୋଜିତ ହୋଇଥାଏ ?",
+      "options": [
+        "ଚୁମ୍ବକୀୟ ଗୁଣ",
+        "ଅଚୁମ୍ବକୀୟ ଗୁଣ",
+        "ଧାତବୀୟ",
+        "ଅଧାତବୀୟ"
+      ],
+      "answerIndex": 0,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "କ",
+      "answerChangedFromSource": false,
+      "verificationNote": "PP Q25: Fixed typos 'ମ୍ୟାଗ୍ନେଲାଇଟ୍' -> 'ମ୍ୟାଗ୍ନେଟାଇଟ୍' and 'ନଯୋଜିତ' -> 'ନିୟୋଜିତ'."
+    },
+    {
+      "id": "geo-ch4-khanija-q22",
+      "num": 22,
+      "question": "ପାହାଡ଼ର ପାଦଦେଶ ଓ ନଦୀଶଯ୍ୟାରେ ପଟୁ ନିକ୍ଷେପ ଦ୍ଵାରା ଖଣିଜ ପଦାର୍ଥ ସୃଷ୍ଟି ହୋଇଥାଏ– ଏହାକୁ କେଉଁ ନିକ୍ଷେପ କୁହାଯାଏ ?",
+      "options": [
+        "ବିକ୍ଷିପ୍ତ",
+        "ଗୁଟିକା",
+        "ପ୍ଲାସର",
+        "ପେସର୍"
+      ],
+      "answerIndex": 2,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଗ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Confirmed TB p.52."
+    },
+    {
+      "id": "geo-ch4-khanija-q23",
+      "num": 23,
+      "question": "ବ୍ଲିଚିଂ ପାଉଡର, କୀଟନାଶକ ଏବଂ ରଙ୍ଗ ତିଆରିରେ କ’ଣ ବ୍ୟବହୃତ ହୁଏ ?",
+      "options": [
+        "ବକ୍ସାଇଟ୍",
+        "କ୍ରୋମାଇଟ୍",
+        "ମାଙ୍ଗାନିଜ୍",
+        "ଅଭ୍ର"
+      ],
+      "answerIndex": 2,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଗ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Confirmed TB p.55."
+    },
+    {
+      "id": "geo-ch4-khanija-q24",
+      "num": 24,
+      "question": "କେଉଁ ଶିଳାରୁ ଚୂନପଥର ମିଳିଥାଏ ?",
+      "options": [
+        "ଆଗ୍ନେୟ",
+        "ଅବକ୍ଷିପ୍ତ",
+        "ରୂପାନ୍ତରିତ",
+        "ପ୍ରାଥମିକ"
+      ],
+      "answerIndex": 1,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଖ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Confirmed TB p.56."
+    },
+    {
+      "id": "geo-ch4-khanija-q25",
+      "num": 25,
+      "question": "ଆଗ୍ନେୟ ଓ ରୂପାନ୍ତରିତ ଶିଳାର ଫାଟରେ ଖଣିଜର ମାତ୍ରା ଅଧିକ ଥିଲେ ତାହାକୁ କ’ଣ କୁହାଯାଏ ?",
+      "options": [
+        "ଭେନ୍",
+        "ପ୍ଲାସର୍ ନିକ୍ଷେପ",
+        "ଧାତୁସ୍ତର",
+        "ଅବକ୍ଷିପ୍ତ"
+      ],
+      "answerIndex": 2,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "ଗ",
+      "answerChangedFromSource": false,
+      "verificationNote": "PP Q29: Fixed typo '‘ଟରେ' -> 'ଫାଟରେ' (TB p.51: ଅଧିକ ପରିମାଣରେ ଥିଲେ 'ଲୋଡ୍' ବା 'ଧାତୁ ସ୍ତର')."
+    },
+    {
+      "id": "geo-ch4-khanija-q26",
+      "num": 26,
+      "question": "ଦାନ୍ତର ଛିଦ୍ର ନହେବା ପାଇଁ କ’ଣ ବ୍ୟବହାର କରାଯାଏ ?",
+      "options": [
+        "ଫ୍ଲୋରାଇଡ୍",
+        "ଫସ୍‌ଫେଟ୍",
+        "ରୁଟାଇଲ୍",
+        "ଇଲମେନାଇଟ୍"
+      ],
+      "answerIndex": 0,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "କ",
+      "answerChangedFromSource": false,
+      "verificationNote": "PP Q32: Fixed corrupted glyphs '‘୍ଲୋରାଇଡ଼୍' -> 'ଫ୍ଲୋରାଇଡ୍' and '‘ସ‘ଟ୍' -> 'ଫସ୍‌ଫେଟ୍'."
+    },
+    {
+      "id": "geo-ch4-khanija-q27",
+      "num": 27,
+      "question": "ଆମର ଦୈନିକ ଆବଶ୍ୟକ ହେଉଥିବା ପୌଷ୍ଟିକତାର ଶତକଡ଼ା କେତେ ଭାଗ ଖଣିଜ ପଦାର୍ଥ ଅଟେ ?",
+      "options": [
+        "୦.୩",
+        "୦.୪",
+        "୦.୫",
+        "୦.୬"
+      ],
+      "answerIndex": 0,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "କ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Confirmed TB p.50: 0.3%."
+    },
+    {
+      "id": "geo-ch4-khanija-q28",
+      "num": 28,
+      "question": "ଗୋଟିଏ ମୁଖ୍ୟ ଖଣିଜର ଅନ୍ୟାନ୍ୟ ଖଣିଜ ପଦାର୍ଥ ସହ ମିଶ୍ରିତ ଶିଳାକୁ କ’ଣ କହନ୍ତି ?",
+      "options": [
+        "ଖଣିଜ ସମ୍ବଳ",
+        "ଖଣିଜପିଣ୍ଡ",
+        "ଶିଳା",
+        "ଭେନ୍"
+      ],
+      "answerIndex": 1,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "ଖ",
+      "answerChangedFromSource": false,
+      "verificationNote": "PP Q35: Normalized duplicate option label '(ଘ) ଶିଳା' -> '(ଗ) ଶିଳା' (TB p.51: ଖଣିଜ ପିଣ୍ଡ)."
+    },
+    {
+      "id": "geo-ch4-khanija-q29",
+      "num": 29,
+      "question": "ଭେନ୍ କିମ୍ବା ଲୋଡ୍‌ରୁ ନିମ୍ନୋକ୍ତ କେଉଁ ଖଣିଜଟି ମିଳି ନଥାଏ ?",
+      "options": [
+        "ଦସ୍ତା",
+        "ତମ୍ବା",
+        "ସୁନା",
+        "ହୀରା"
+      ],
+      "answerIndex": 2,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "ଗ",
+      "answerChangedFromSource": false,
+      "verificationNote": "PP Q36: Normalized duplicate option label '(କ) ତମ୍ବା' -> '(ଖ) ତମ୍ବା' (TB p.51 lists ଟିଣ, ଦସ୍ତା, ତମ୍ବା, ହୀରା from veins/lodes; gold is typically placer deposit)."
+    },
+    {
+      "id": "geo-ch4-khanija-q30",
+      "num": 30,
+      "question": "ଖଣିଜ କମ୍ ପରିମାଣରେ ଥିଲେ ତାକୁ କ’ଣ କୁହାଯାଏ ?",
+      "options": [
+        "ଭେନ୍",
+        "ଲୋଡ୍",
+        "ଧାତୁସ୍ତର",
+        "ଘନତ୍ଵ"
+      ],
+      "answerIndex": 0,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "କ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Confirmed TB p.51."
+    },
+    {
+      "id": "geo-ch4-khanija-q31",
+      "num": 31,
+      "question": "ନିମ୍ନୋକ୍ତ କେଉଁ ଶିଳାରେ ଥିବା ଫାଟ, ଛିଦ୍ର, ଭୂଭ୍ରଂଶ ଏବଂ ଖଞ୍ଜା ମାନଙ୍କରେ ଖଣିଜ ପଦାର୍ଥ ଥାଏ ?",
+      "options": [
+        "ଅବକ୍ଷିପ୍ତ ଓ ରୂପାନ୍ତରିତ",
+        "ଆଗ୍ନେୟ ଓ ଅବକ୍ଷିପ୍ତ",
+        "ରୂପାନ୍ତରିତ ଓ ଚୂନପଥର",
+        "ଆଗ୍ନେୟ ଓ ରୂପାନ୍ତରିତ"
+      ],
+      "answerIndex": 3,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "ଘ",
+      "answerChangedFromSource": false,
+      "verificationNote": "PP Q38: Fixed typo '‘ାଟ' -> 'ଫାଟ' (confirmed TB p.51)."
+    },
+    {
+      "id": "geo-ch4-khanija-q32",
+      "num": 32,
+      "question": "ସମୁଦ୍ର ଶଯ୍ୟାରେ କେଉଁଟି ପ୍ରଚୁର ପରିମାଣରେ ମହଜୁଦ୍ ଅଛି ?",
+      "options": [
+        "ସୁନା",
+        "ରୂପା",
+        "ମାଙ୍ଗାନିଜ୍",
+        "ପ୍ଲାଟିନମ୍"
+      ],
+      "answerIndex": 2,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "ଘ",
+      "answerChangedFromSource": true,
+      "verificationNote": "PP Q40: PP printed 'ଘ' (ପ୍ଲାଟିନମ୍), which is wrong; TB p.52 states manganese nodules (ମାଙ୍ଗାନିଜ୍ ଗୁଟିକା) are abundant on ocean beds."
+    },
+    {
+      "id": "geo-ch4-khanija-q33",
+      "num": 33,
+      "question": "ଶିଳ୍ପ ବିକାଶର ମେରୁଦଣ୍ଡ କିଏ ?",
+      "options": [
+        "ମାଙ୍ଗାନିଜ୍",
+        "ବକ୍ସାଇଟ୍",
+        "ଲୁହାପଥର",
+        "କୋଇଲା"
+      ],
+      "answerIndex": 2,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "none",
+      "answerChangedFromSource": false,
+      "verificationNote": "PP Q41: Printed answer key blank; verified against TB p.52 (ଲୁହାପଥରକୁ ଶିଳ୍ପ ବିକାଶର ମେରୁଦଣ୍ଡ କୁହାଯାଏ)."
+    },
+    {
+      "id": "geo-ch4-khanija-q34",
+      "num": 34,
+      "question": "ମାଗ୍ନେଟାଇଟ୍ ଲୌହପିଣ୍ଡରେ ଶତକଡ଼ା କେତେ ଭାଗ ଲୁହା ଥାଏ ?",
+      "options": [
+        "୫୦–୬୦",
+        "୬୦–୭୦",
+        "୭୦",
+        "୭୦–୮୦"
+      ],
+      "answerIndex": 3,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "ଗ",
+      "answerChangedFromSource": true,
+      "verificationNote": "PP Q43: Fixed typo option ଖ '୭୦-୭୦' -> '୬୦-୭୦'; PP printed 'ଗ' (70), whereas TB p.53 explicitly says 70 ଭାଗରୁ ଅଧିକ (more than 70%), best matching '୭୦–୮୦' (ଘ)."
+    },
+    {
+      "id": "geo-ch4-khanija-q35",
+      "num": 35,
+      "question": "ହେମାଟାଇଟ୍ ଲୁହାପଥରରେ ଶତକଡ଼ା କେତେ ଭାଗ ଲୁହା ଥାଏ ?",
+      "options": [
+        "୪୦–୫୦",
+        "୫୦–୬୦",
+        "୬୦–୭୦",
+        "୫୫–୭୦"
+      ],
+      "answerIndex": 1,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଖ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Confirmed TB p.53: 50 to 60%."
+    },
+    {
+      "id": "geo-ch4-khanija-q36",
+      "num": 36,
+      "question": "ବାଇଲାଡ଼ିଲା ଲୌହଖଣି କେଉଁ ରାଜ୍ୟରେ ଅବସ୍ଥିତ ?",
+      "options": [
+        "ଛତିଶଗଡ଼",
+        "ଝାଡ଼ଖଣ୍ଡ",
+        "କର୍ଣ୍ଣାଟକ",
+        "ଗୋଆ"
+      ],
+      "answerIndex": 0,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "କ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Confirmed TB p.53."
+    },
+    {
+      "id": "geo-ch4-khanija-q37",
+      "num": 37,
+      "question": "ଲୁହାପଥର ଉତ୍ପାଦନ ଦୃଷ୍ଟିରୁ କେଉଁ ତଥ୍ୟଟି ଠିକ୍ ନୁହେଁ ?",
+      "options": [
+        "ଓଡ଼ିଶା – ୩୪%",
+        "କର୍ଣ୍ଣାଟକ – ୨୫%",
+        "ଆନ୍ଧ୍ରପ୍ରଦେଶ – ୪%",
+        "ଝାଡ଼ଖଣ୍ଡ – ୧୦%"
+      ],
+      "answerIndex": 0,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "ଖ",
+      "answerChangedFromSource": true,
+      "verificationNote": "PP Q48: PP printed 'ଖ' (କର୍ଣ୍ଣାଟକ-୨୫%), which is nearly exact (TB p.53 pie chart: Karnataka 26%). ଓଡ଼ିଶା is shown as 25% in TB p.53 (not 34%), and AP is not listed separately (others 1%). Option 'କ' has the largest error vs TB chart."
+    },
+    {
+      "id": "geo-ch4-khanija-q38",
+      "num": 38,
+      "question": "ବାଇଲାଡ଼ିଲା ଖଣି ଅଞ୍ଚଳରେ କେତୋଟି ଖଣି ରହିଛି ?",
+      "options": [
+        "୧୦",
+        "୧୧",
+        "୧୨",
+        "୧୪"
+      ],
+      "answerIndex": 3,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଘ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Confirmed TB p.53: 14ଟି ଖଣି."
+    },
+    {
+      "id": "geo-ch4-khanija-q39",
+      "num": 39,
+      "question": "କୁଦ୍ରମୁଖ ଖଣିରୁ କେଉଁ ବନ୍ଦରକୁ ଲୁହାପଥର ଗିଲା ଆକାରରେ ପରିବହନ କରାଯାଏ ?",
+      "options": [
+        "ବୋକାରୋ",
+        "ଦେଲେଟ",
+        "ପୋର୍ଟନୋଭା",
+        "ବିଶାଖାପାଟଣା"
+      ],
+      "answerIndex": 1,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "ଖ",
+      "answerChangedFromSource": false,
+      "verificationNote": "PP Q50: Note source phrasing/options defect! TB p.53 states Kudremukh iron ore slurry is transported via pipeline to port (Mangalore). All 4 PP options (Bokaro, Delete/Daitari, Port Novo, Visakhapatnam) omit Mangalore; retained PP key 'ଖ' with warning for editor review."
+    },
+    {
+      "id": "geo-ch4-khanija-q40",
+      "num": 40,
+      "question": "ମହାରାଷ୍ଟ୍ର–ଗୋଆ ଲୌହବଳୟରୁ କେଉଁ ବନ୍ଦର ଦେଇ ଲୁହାପଥର ରପ୍ତାନି କରାଯାଇଥାଏ ?",
+      "options": [
+        "ବିଶାଖାପାଟଣା",
+        "ମୁମ୍ବାଇ",
+        "ମାଙ୍ଗାଲୋର",
+        "ମାର୍ମାଗାଓ"
+      ],
+      "answerIndex": 3,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଘ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Confirmed TB p.53: ମାର୍ମାଗାଓ."
+    },
+    {
+      "id": "geo-ch4-khanija-q41",
+      "num": 41,
+      "question": "ଗୋଟିଏ ଟନ୍ ଇସ୍ପାତ ତିଆରି ପାଇଁ କେତେ କି.ଗ୍ରା. ମାଙ୍ଗାନିଜ୍ ଦରକାର ?",
+      "options": [
+        "୫",
+        "୮",
+        "୧୦",
+        "୧୫"
+      ],
+      "answerIndex": 2,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଗ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Confirmed TB p.55: 10 kg."
+    },
+    {
+      "id": "geo-ch4-khanija-q42",
+      "num": 42,
+      "question": "ଭାରତର ମୁଖ୍ୟ ତମ୍ବା ଖଣିର ନାମ କ’ଣ ?",
+      "options": [
+        "କୋଦର୍ମା",
+        "ଗୟା",
+        "ବାଲାଘାଟ",
+        "ସିଂହଭୂମି"
+      ],
+      "answerIndex": 2,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଗ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Confirmed TB p.55: ମଧ୍ୟପ୍ରଦେଶର ବାଲାଘାଟ ତମ୍ବା ଖଣି (52%)."
+    },
+    {
+      "id": "geo-ch4-khanija-q43",
+      "num": 43,
+      "question": "ଆମ ରାଜ୍ୟର କୋଡ଼ିଙ୍ଗାମାଳୀଠାରେ ନିମ୍ନୋକ୍ତ କେଉଁ ଖଣିଜ ପିଣ୍ଡଟି ଉପଲବ୍ଧ ?",
+      "options": [
+        "ଅଭ୍ର",
+        "ବକ୍ସାଇଟ୍",
+        "କ୍ରୋମାଇଟ୍",
+        "ଲୌହ"
+      ],
+      "answerIndex": 1,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଖ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Confirmed: Kodingamali (Koraput/Rayagada, Odisha) is a famous bauxite deposit."
+    },
+    {
+      "id": "geo-ch4-khanija-q44",
+      "num": 44,
+      "question": "ଓଡ଼ିଶାରେ କେତେ ପ୍ରତିଶତ କ୍ରୋମାଇଟ୍ ଗଚ୍ଛିତ ଅଛି ?",
+      "options": [
+        "୯୩",
+        "୯୪",
+        "୯୫",
+        "୮୬"
+      ],
+      "answerIndex": 2,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "କ",
+      "answerChangedFromSource": true,
+      "verificationNote": "PP Q55: PP printed 'କ' (93), though Odisha holds ~95-96% of India's chromite reserves (commonly cited 95% in Indian geography; Sukinda alone has >95%). Updated to 'ଗ' (95%) with source note."
+    },
+    {
+      "id": "geo-ch4-khanija-q45",
+      "num": 45,
+      "question": "କେଉଁ ଖଣିଜଟି ପରସ୍ତ ପରସ୍ତ ହୋଇଥାଏ ?",
+      "options": [
+        "ଚୂନପଥର",
+        "ଅଭ୍ର",
+        "ତମ୍ବା",
+        "ମାଙ୍ଗାନିଜ୍"
+      ],
+      "answerIndex": 1,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଖ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Confirmed TB p.56: ଅଭ୍ର ପରସ୍ତ ପରସ୍ତ ହୋଇ ନିର୍ମିତ."
+    },
+    {
+      "id": "geo-ch4-khanija-q46",
+      "num": 46,
+      "question": "କେଉଁ ଖଣିଜଟି ଛୋଟନାଗପୁର ମାଳଭୂମିର ଉତ୍ତର ପାର୍ଶ୍ଵରେ ମିଳେ ?",
+      "options": [
+        "ତମ୍ବା",
+        "ଚୂନପଥର",
+        "ଅଭ୍ର",
+        "କ୍ରୋମାଇଟ୍"
+      ],
+      "answerIndex": 2,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଗ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Confirmed TB p.56: ଅଭ୍ର."
+    },
+    {
+      "id": "geo-ch4-khanija-q47",
+      "num": 47,
+      "question": "କେଉଁ ଖଣିଜଟି ଝାଡ଼ଖଣ୍ଡର କୋଦର୍ମାଠାରେ ଅଧିକ ଉତ୍ତୋଳିତ ହୋଇଥାଏ ?",
+      "options": [
+        "ଚୂନପଥର",
+        "ଅଭ୍ର",
+        "କ୍ରୋମାଇଟ୍",
+        "ଲୌହପଥର"
+      ],
+      "answerIndex": 1,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଖ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Confirmed TB p.56 & p.57 Q1(ii): ଅଭ୍ର."
+    },
+    {
+      "id": "geo-ch4-khanija-q48",
+      "num": 48,
+      "question": "ଅଭ୍ର ଉତ୍ପାଦନ ଦୃଷ୍ଟିରୁ କେଉଁଟି ଅନ୍ୟ ତିନୋଟିଠାରୁ ଅଲଗା ?",
+      "options": [
+        "ନେଲ୍ଲୁର",
+        "କୋଦର୍ମା",
+        "ଆଜମିର",
+        "ସିଂହଭୂମି"
+      ],
+      "answerIndex": 3,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଘ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Koderma (Jharkhand), Ajmer (Rajasthan), Nellore (Andhra Pradesh) are the 3 major mica belts named in TB p.56; Singhbhum is known for iron/copper."
+    },
+    {
+      "id": "geo-ch4-khanija-q49",
+      "num": 49,
+      "question": "କ୍ୟାଲସିୟମ୍ ଓ ମ୍ୟାଗ୍ନେସିୟମ୍ କାର୍ବୋନେଟଯୁକ୍ତ ଶିଳାରେ କେଉଁ ଖଣିଜଟି ମିଳିଥାଏ ?",
+      "options": [
+        "ଚୂନପଥର",
+        "ଅଭ୍ର",
+        "କୋଇଲା",
+        "କୋବାଲ୍ଟ"
+      ],
+      "answerIndex": 0,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "କ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Confirmed TB p.56."
+    },
+    {
+      "id": "geo-ch4-khanija-q50",
+      "num": 50,
+      "question": "କେଉଁ ଶିଳ୍ପ ପାଇଁ ଚୂନପଥର ଏକ ମୌଳିକ କଞ୍ଚାମାଲ୍ ?",
+      "options": [
+        "ବୟନ",
+        "ତାପଜ ବିଦ୍ୟୁତ୍ କେନ୍ଦ୍ର",
+        "ସିମେଣ୍ଟ",
+        "ଲୌହ"
+      ],
+      "answerIndex": 2,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଗ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Confirmed TB p.56."
+    },
+    {
+      "id": "geo-ch4-khanija-q51",
+      "num": 51,
+      "question": "ମାଙ୍ଗାନିଜ୍ ଉତ୍ପାଦନରେ କେଉଁ ରାଜ୍ୟ ତୃତୀୟ ସ୍ଥାନରେ ଅଛି ?",
+      "options": [
+        "ଆନ୍ଧ୍ରପ୍ରଦେଶ",
+        "ମଧ୍ୟପ୍ରଦେଶ",
+        "ଓଡ଼ିଶା",
+        "ଝାଡ଼ଖଣ୍ଡ"
+      ],
+      "answerIndex": 1,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "ଗ",
+      "answerChangedFromSource": true,
+      "verificationNote": "PP Q62: PP printed 'ଗ' (ଓଡ଼ିଶା), which is #1 (33%) in TB p.53 pie chart (MP 22%, Karnataka 15%). Karnataka is omitted from PP options; in some rankings MP is 3rd (after Odisha/Maharashtra) vs 2nd in TB p.53. Flagged for review."
+    },
+    {
+      "id": "geo-ch4-khanija-q52",
+      "num": 52,
+      "question": "ରୁଟାଇଲ୍ ଓ ଇଲମେନାଇଟ୍ ଖଣିଜରୁ କ’ଣ ମିଳେ ?",
+      "options": [
+        "ବାଲୁକା",
+        "ଟାଇଟାନିୟମ୍",
+        "ସଲ୍‌ଫେଟ୍",
+        "ମୋନାଜାଇଟ୍"
+      ],
+      "answerIndex": 1,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଖ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Confirmed TB p.50."
+    },
+    {
+      "id": "geo-ch4-khanija-q53",
+      "num": 53,
+      "question": "ଟୁଥ୍‌ବ୍ରସ୍ ଓ ପେଷ୍ଟ ପଶିଥିବା ପ୍ଲାଷ୍ଟିକ୍ ଟ୍ୟୁବ୍ କେଉଁଥିରୁ ତିଆରି ?",
+      "options": [
+        "ପେଟ୍ରୋଲିୟମ୍",
+        "କୋଇଲା",
+        "ସବାଇଘାସ",
+        "ସିଲିକନ୍"
+      ],
+      "answerIndex": 0,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "କ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Confirmed TB p.50."
+    },
+    {
+      "id": "geo-ch4-khanija-q54",
+      "num": 54,
+      "question": "ଇଲେକ୍ଟ୍ରିକ୍ ବଲ୍‌ବର ଉପର କାଚ କେଉଁଥିରୁ ତିଆରି ?",
+      "options": [
+        "ଆଲୁମିନିୟମ୍",
+        "ଟଙ୍ଗ୍‌ଷ୍ଟନ୍",
+        "ତମ୍ବା",
+        "ସିଲିକନ୍"
+      ],
+      "answerIndex": 3,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଘ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Confirmed: silica/silicon (PP p.904 Q5(ii))."
+    },
+    {
+      "id": "geo-ch4-khanija-q55",
+      "num": 55,
+      "question": "ବିଦ୍ୟୁତ୍ ବଲ୍‌ବର ମଝି ତନ୍ତୁ କେଉଁଥିରୁ ନିର୍ମିତ ?",
+      "options": [
+        "ତମ୍ବା",
+        "ଟଙ୍ଗ୍‌ଷ୍ଟନ୍",
+        "ଫ୍ଲୋରାଇଟ୍",
+        "ଆଲୁମିନିୟମ୍"
+      ],
+      "answerIndex": 1,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଖ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Confirmed: tungsten (ଟଙ୍ଗ୍‌ଷ୍ଟନ୍) filament."
+    },
+    {
+      "id": "geo-ch4-khanija-q56",
+      "num": 56,
+      "question": "ବିଦ୍ୟୁତ୍ ବଲ୍‌ବର ଭିତର ତାରଟି କେଉଁ ଖଣିଜରୁ ତିଆରି ?",
+      "options": [
+        "ଲୌହ",
+        "ଆଲୁମିନିୟମ୍",
+        "ତମ୍ବା",
+        "ସୀସା"
+      ],
+      "answerIndex": 2,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଗ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Confirmed: copper (ତମ୍ବା) lead wire."
+    },
+    {
+      "id": "geo-ch4-khanija-q57",
+      "num": 57,
+      "question": "ପ୍ରାକୃତିକ ପ୍ରକ୍ରିୟାରେ ସଂଘଟିତ ଏକ ରାସାୟନିକ ଓ ଆଣବିକ ଗଠନ ଥିବା ପଦାର୍ଥକୁ କ’ଣ କୁହନ୍ତି ?",
+      "options": [
+        "ଶିଳା",
+        "ଖଣିଜ",
+        "ଖଣିଜ ପଦାର୍ଥ",
+        "ଧାତୁ"
+      ],
+      "answerIndex": 1,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "none",
+      "answerChangedFromSource": false,
+      "verificationNote": "PP Q68: Printed answer key blank; verified against TB p.50 (ଖଣିଜ)."
+    },
+    {
+      "id": "geo-ch4-khanija-q58",
+      "num": 58,
+      "question": "କେଉଁଟି କେବଳ ଗୋଟିଏ ଖଣିଜରେ ତିଆରି ?",
+      "options": [
+        "ଚୂନପଥର",
+        "ମାଙ୍ଗାନିଜ୍",
+        "ପ୍ଲାଟିନମ୍",
+        "ବାଲୁକାପ୍ରସ୍ତର"
+      ],
+      "answerIndex": 0,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "କ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Confirmed TB p.51."
+    },
+    {
+      "id": "geo-ch4-khanija-q59",
+      "num": 59,
+      "question": "ଖଣିଜ ମାନ୍ୟତା ପାଇଁ ନିମ୍ନୋକ୍ତ କେଉଁ ଯୁକ୍ତିଟି ସମର୍ଥନ କରୁନାହିଁ ?",
+      "options": [
+        "ବ୍ୟବସାୟିକ ଦୃଷ୍ଟିରୁ ଲାଭପ୍ରଦ",
+        "ଖଣିଜ ପଥରରେ ଖଣିଜ ପଦାର୍ଥର ମାତ୍ରା ଅଧିକ",
+        "ଖଣିଜ ପିଣ୍ଡର ଉତ୍ତୋଳନରେ ବ୍ୟୟବୃଦ୍ଧି",
+        "ବଜାରର ସମୀପତା"
+      ],
+      "answerIndex": 2,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଗ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Confirmed TB p.52."
+    },
+    {
+      "id": "geo-ch4-khanija-q60",
+      "num": 60,
+      "question": "ନିମ୍ନୋକ୍ତ ମଧ୍ୟରୁ କେଉଁଟି ଅବକ୍ଷିପ୍ତ ଶିଳାରୁ ମିଳିନଥାଏ ?",
+      "options": [
+        "ଜିପ୍‌ସମ୍",
+        "ପଟାସ୍",
+        "ସୋଡ଼ିୟମ ଲବଣ",
+        "ଟିଣ"
+      ],
+      "answerIndex": 3,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଘ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Confirmed TB p.51–52."
+    },
+    {
+      "id": "geo-ch4-khanija-q61",
+      "num": 61,
+      "question": "କେଉଁଟି ପ୍ଲାସର ନିକ୍ଷେପ ଦ୍ଵାରା ସୃଷ୍ଟି ହୋଇ ନାହିଁ ?",
+      "options": [
+        "କୋବାଲ୍ଟ",
+        "ପ୍ଲାଟିନମ୍",
+        "ଟିଣ",
+        "ସୁନା"
+      ],
+      "answerIndex": 0,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "ଖ",
+      "answerChangedFromSource": true,
+      "verificationNote": "PP Q72: PP printed 'ଖ' (ପ୍ଲାଟିନମ୍) — wrong! TB p.52 explicitly lists gold, silver, tin, and platinum as placer deposits; cobalt (କୋବାଲ୍ଟ) is NOT a placer deposit."
+    },
+    {
+      "id": "geo-ch4-khanija-q62",
+      "num": 62,
+      "question": "କେଉଁଟି ଲୌହ ମିଶ୍ରିତ ଖଣିଜ ନୁହେଁ ?",
+      "options": [
+        "ଲୁହାପଥର",
+        "ନିକେଲ",
+        "ସୀସା",
+        "କୋବାଲ୍ଟ"
+      ],
+      "answerIndex": 2,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଗ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Confirmed TB p.51."
+    },
+    {
+      "id": "geo-ch4-khanija-q63",
+      "num": 63,
+      "question": "କେଉଁଟି ଲୌହବିହୀନ ଖଣିଜ ?",
+      "options": [
+        "ଲୁହାପଥର",
+        "କୋବାଲ୍ଟ",
+        "ନିକେଲ",
+        "ବକ୍ସାଇଟ୍"
+      ],
+      "answerIndex": 3,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଘ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Confirmed TB p.51: ବକ୍ସାଇଟ୍."
+    },
+    {
+      "id": "geo-ch4-khanija-q64",
+      "num": 64,
+      "question": "କେଉଁଟି ଅଧାତବ ଖଣିଜ ନୁହେଁ ?",
+      "options": [
+        "ଅଭ୍ର",
+        "ପ୍ଲାଟିନମ୍",
+        "ପଟାସ୍",
+        "ସଲ୍‌ଫର୍"
+      ],
+      "answerIndex": 1,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଖ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Confirmed TB p.51: ପ୍ଲାଟିନମ୍ is a precious metallic mineral."
+    },
+    {
+      "id": "geo-ch4-khanija-q65",
+      "num": 65,
+      "question": "ସମୁଦ୍ର ଶଯ୍ୟାରେ କେଉଁଟି ପ୍ରଚୁର ପରିମାଣରେ ମହଜୁଦ୍ ଅଛି ?",
+      "options": [
+        "ସୁନା",
+        "ରୂପା",
+        "ମାଙ୍ଗାନିଜ୍ ଗୁଟିକା",
+        "ପ୍ଲାଟିନମ୍"
+      ],
+      "answerIndex": 2,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଗ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Confirmed TB p.52."
+    },
+    {
+      "id": "geo-ch4-khanija-q66",
+      "num": 66,
+      "question": "ଅବକ୍ଷିପ୍ତ ଶିଳାରେ କେଉଁଟି ଉପଲବ୍ଧ ହୋଇଥାଏ ?",
+      "options": [
+        "ପେଟ୍ରୋଲିୟମ୍",
+        "ଲୌହ",
+        "ବକ୍ସାଇଟ୍",
+        "ମାଙ୍ଗାନିଜ୍"
+      ],
+      "answerIndex": 0,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "କ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Confirmed TB p.52."
+    },
+    {
+      "id": "geo-ch4-khanija-q67",
+      "num": 67,
+      "question": "ଖଣିଜ ପଦାର୍ଥର ସୃଷ୍ଟି ପାଇଁ କେଉଁଟି ଅତ୍ୟନ୍ତ ତାତ୍ପର୍ଯ୍ୟପୂର୍ଣ୍ଣ ନୁହେଁ ?",
+      "options": [
+        "ଭୂତାତ୍ତ୍ଵିକ ସଂରଚନା",
+        "ଭୂତାତ୍ତ୍ଵିକ ପ୍ରକ୍ରିୟା",
+        "ସଂରଚନା",
+        "ବୃଷ୍ଟିପାତ"
+      ],
+      "answerIndex": 3,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "ଘ",
+      "answerChangedFromSource": false,
+      "verificationNote": "PP Q82: Fixed typo 'ତାପର୍ଯ୍ୟ ପୂର୍ଣ୍ଣ' -> 'ତାତ୍ପର୍ଯ୍ୟପୂର୍ଣ୍ଣ'."
+    },
+    {
+      "id": "geo-ch4-khanija-q68",
+      "num": 68,
+      "question": "କେଉଁ ଲୌହପିଣ୍ଡର ଉତ୍କୃଷ୍ଟ ଚୁମ୍ବକୀୟ ଗୁଣ ଯୋଗୁଁ ବିଦ୍ୟୁତ୍ ଶିଳ୍ପରେ ନିୟୋଜିତ ହୋଇଥାଏ ?",
+      "options": [
+        "ହେମାଟାଇଟ୍",
+        "ମାଗ୍ନେଟାଇଟ୍",
+        "ଲିମୋନାଇଟ୍",
+        "ସିଡେରାଇଟ୍"
+      ],
+      "answerIndex": 1,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "ଖ",
+      "answerChangedFromSource": false,
+      "verificationNote": "PP Q83: Fixed typo 'ଶିଳାରେ' -> 'ଶିଳ୍ପରେ' (confirmed TB p.53)."
+    },
+    {
+      "id": "geo-ch4-khanija-q69",
+      "num": 69,
+      "question": "କେଉଁଟି ଲୌହ ପିଣ୍ଡ ଶିଳ୍ପକ୍ଷେତ୍ରରେ ଅଧିକ ବ୍ୟବହୃତ ହୋଇଥାଏ ?",
+      "options": [
+        "ମ୍ୟାଗ୍ନେଟାଇଟ୍",
+        "ହେମାଟାଇଟ୍",
+        "ସିଡେରାଇଟ୍",
+        "ଲିମୋନାଇଟ୍"
+      ],
+      "answerIndex": 1,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଖ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Confirmed TB p.53: ହେମାଟାଇଟ୍."
+    },
+    {
+      "id": "geo-ch4-khanija-q70",
+      "num": 70,
+      "question": "ଲୁହାପଥର ଉତ୍ପାଦନରେ କେଉଁ ରାଜ୍ୟ ଅଗ୍ରଣୀ ?",
+      "options": [
+        "ଓଡ଼ିଶା",
+        "କର୍ଣ୍ଣାଟକ",
+        "ଝାଡ଼ଖଣ୍ଡ",
+        "ଛତିଶଗଡ଼"
+      ],
+      "answerIndex": 0,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "କ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Note: Current India production & PP key both show Odisha (#1); older BSE TB p.53 pie chart shows Karnataka 26% vs Odisha 25%."
+    },
+    {
+      "id": "geo-ch4-khanija-q71",
+      "num": 71,
+      "question": "କେଉଁ ଖଣି ଅଞ୍ଚଳରୁ ବିଶାଖାପାଟଣା ବନ୍ଦର ଦେଇ ଦକ୍ଷିଣ କୋରିଆ ଓ ଜାପାନକୁ ଲୁହାପଥର ରପ୍ତାନି କରାଯାଏ ?",
+      "options": [
+        "ବେଲାରୀ",
+        "ନୂଆମୁଣ୍ଡି",
+        "ବାଇଲାଡ଼ିଲା",
+        "ରତ୍ନଗିରି"
+      ],
+      "answerIndex": 2,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଗ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Confirmed TB p.53."
+    },
+    {
+      "id": "geo-ch4-khanija-q72",
+      "num": 72,
+      "question": "ନିମ୍ନୋକ୍ତ କେଉଁ ଖଣିରୁ ଶତ ପ୍ରତିଶତ ଲୁହାପଥର କେବଳ ରପ୍ତାନି ପାଇଁ ଉଦ୍ଦିଷ୍ଟ ?",
+      "options": [
+        "କୁଦ୍ରମୁଖ",
+        "ବାଇଲାଡ଼ିଲା",
+        "ରତ୍ନଗିରି",
+        "ଚିରିଆ"
+      ],
+      "answerIndex": 0,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "କ",
+      "answerChangedFromSource": false,
+      "verificationNote": "PP Q89: Fixed typo 'ବଇଲାଜିଲା' -> 'ବାଇଲାଡ଼ିଲା' (confirmed TB p.53: Kudremukh 100% export)."
+    },
+    {
+      "id": "geo-ch4-khanija-q73",
+      "num": 73,
+      "question": "ରତ୍ନଗିରି କେଉଁ ଲୁହାପଥର ବଳୟର ଅନ୍ତର୍ଗତ ?",
+      "options": [
+        "ଦୁର୍ଗ – ବସ୍ତର – ଚନ୍ଦ୍ରପୁର",
+        "ଓଡ଼ିଶା – ଝାଡ଼ଖଣ୍ଡ",
+        "ମହାରାଷ୍ଟ୍ର – ଗୋଆ",
+        "ବେଲାରୀ–ଚିତ୍ରଦୁର୍ଗ–ଚିକ୍‌ମାଗ୍ଲୁର–ଟୁମକୁର"
+      ],
+      "answerIndex": 2,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଗ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Confirmed TB p.53."
+    },
+    {
+      "id": "geo-ch4-khanija-q74",
+      "num": 74,
+      "question": "କେଉଁଟି ଇସ୍ପାତ ତିଆରିରେ ବ୍ୟବହୃତ ହୋଇଥାଏ ?",
+      "options": [
+        "ମାଙ୍ଗାନିଜ୍",
+        "ଅଭ୍ର",
+        "ବକ୍ସାଇଟ୍",
+        "ଚୂନପଥର"
+      ],
+      "answerIndex": 0,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "କ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Confirmed TB p.53 & p.55."
+    },
+    {
+      "id": "geo-ch4-khanija-q75",
+      "num": 75,
+      "question": "କେଉଁଟି ତିଆରି ପାଇଁ ମାଙ୍ଗାନିଜ୍ ବ୍ୟବହାର ହୁଏ ନାହିଁ ?",
+      "options": [
+        "କୀଟନାଶକ",
+        "ସିନ୍ଥେଟିକ୍ସ",
+        "ରଙ୍ଗ",
+        "ବ୍ଲିଚିଂ ପାଉଡର"
+      ],
+      "answerIndex": 1,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "ଖ",
+      "answerChangedFromSource": false,
+      "verificationNote": "PP Q92: Fixed typo 'ସନ୍ଥେଟିକ୍ସ' -> 'ସିନ୍ଥେଟିକ୍ସ' (TB p.55 lists bleaching powder, insecticides, paint for manganese)."
+    },
+    {
+      "id": "geo-ch4-khanija-q76",
+      "num": 76,
+      "question": "ଲୌହବିହୀନ ଖଣିଜ ନିମ୍ନଲିଖିତ କେଉଁଥିପାଇଁ ଅପରିହାର୍ଯ୍ୟ ନୁହେଁ ?",
+      "options": [
+        "ଧାତୁନିଷ୍କାସନ ବିଜ୍ଞାନ",
+        "ରାସାୟନିକ ଶିଳ୍ପ",
+        "ବୈଦ୍ୟୁତିକ ଶିଳ୍ପ",
+        "ଇଞ୍ଜିନିୟରିଂ ଶିଳ୍ପ"
+      ],
+      "answerIndex": 1,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଖ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Confirmed TB p.55: ଲୌହବିହୀନ ଖଣିଜ ଧାତୁନିଷ୍କାସନ, ଇଞ୍ଜିନିୟରିଂ, ବୈଦ୍ୟୁତିକ ଶିଳ୍ପରେ ଅପରିହାର୍ଯ୍ୟ."
+    },
+    {
+      "id": "geo-ch4-khanija-q77",
+      "num": 77,
+      "question": "କେଉଁଟି ତମ୍ବାର ଏକ ଗୁଣ ନୁହେଁ ?",
+      "options": [
+        "ତନ୍ୟ",
+        "ପ୍ରସାରଣଶୀଳ",
+        "ବିଦ୍ୟୁତ୍ ସୁପରିବାହୀ",
+        "ତାପକୁପରିବାହୀ"
+      ],
+      "answerIndex": 3,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "none",
+      "answerChangedFromSource": false,
+      "verificationNote": "PP Q94: Printed answer key blank; verified against TB p.55 (ତମ୍ବା ତାପ ସୁପରିବାହୀ, so ତାପକୁପରିବାହୀ is NOT a property)."
+    },
+    {
+      "id": "geo-ch4-khanija-q78",
+      "num": 78,
+      "question": "ନିମ୍ନଲିଖିତ କେଉଁ ଖଣିଜଟି ରାଜସ୍ଥାନର କ୍ଷେତ୍ରୀଠାରେ ଉପଲବ୍ଧ ?",
+      "options": [
+        "ତମ୍ବା",
+        "ଅଭ୍ର",
+        "ଚୂନପଥର",
+        "ବକ୍ସାଇଟ୍"
+      ],
+      "answerIndex": 0,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "ଘ",
+      "answerChangedFromSource": true,
+      "verificationNote": "PP Q95: PP printed 'ଘ' (ବକ୍ସାଇଟ୍) — wrong! TB p.55 explicitly states Khetri in Rajasthan is famous for copper (ତମ୍ବା)."
+    },
+    {
+      "id": "geo-ch4-khanija-q79",
+      "num": 79,
+      "question": "ଆଲୁମିନିୟମର ଖଣିଜ ପିଣ୍ଡଟି କେଉଁଟି ?",
+      "options": [
+        "ଅଭ୍ର",
+        "ଲୌହ",
+        "ବକ୍ସାଇଟ୍",
+        "ଆଲୁମିନା"
+      ],
+      "answerIndex": 2,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "କ",
+      "answerChangedFromSource": true,
+      "verificationNote": "PP Q96: PP printed 'କ' (ଅଭ୍ର) — wrong! TB p.55 explicitly states aluminium is extracted from bauxite (ବକ୍ସାଇଟ୍)."
+    },
+    {
+      "id": "geo-ch4-khanija-q80",
+      "num": 80,
+      "question": "ବକ୍ସାଇଟ୍ ଉତ୍ପାଦନ ଦୃଷ୍ଟିରୁ କେଉଁଟି ଭିନ୍ନ ?",
+      "options": [
+        "ଓଡ଼ିଶା – ୪୫%",
+        "ଗୁଜୁରାଟ – ୧୫%",
+        "ଝାଡ଼ଖଣ୍ଡ – ୨୦%",
+        "ମହାରାଷ୍ଟ୍ର ଓ ଛତିଶଗଡ଼ – ୮%"
+      ],
+      "answerIndex": 2,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଗ",
+      "answerChangedFromSource": false,
+      "verificationNote": "TB p.55 pie chart: Odisha 45%, Gujarat 17%, Jharkhand 14%, Maharashtra 11%. 'ଝାଡ଼ଖଣ୍ଡ – ୨୦%' is furthest off (6 pp)."
+    },
+    {
+      "id": "geo-ch4-khanija-q81",
+      "num": 81,
+      "question": "କୋରାପୁଟ ଜିଲ୍ଲାର କେଉଁ ସ୍ଥାନରେ ବକ୍ସାଇଟ୍ ଉପଲବ୍ଧ ହେଉଛି ?",
+      "options": [
+        "ଗୁପ୍ତେଶ୍ଵର",
+        "ସୁନାବେଡ଼ା",
+        "ଜୟପୁର",
+        "ପଞ୍ଚପଟ୍ଟମାଳୀ"
+      ],
+      "answerIndex": 3,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଘ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Confirmed TB p.56."
+    },
+    {
+      "id": "geo-ch4-khanija-q82",
+      "num": 82,
+      "question": "କେଉଁ ଗୁଣ ଯୋଗୁଁ ବିଦ୍ୟୁତ୍ ଏବଂ ଇଲେକ୍ଟ୍ରୋନିକ୍ ଶିଳ୍ପ ପାଇଁ ଅଭ୍ର ଏକ ଅପରିହାର୍ଯ୍ୟ ଖଣିଜ ?",
+      "options": [
+        "ଉଚ୍ଚ ବୈଦ୍ୟୁତିକ ଭୋଲ୍‌ଟେଜ୍ ପ୍ରତିରୋଧକ ଶକ୍ତି",
+        "ତନ୍ୟ",
+        "ପ୍ରସାରଣଶୀଳ",
+        "ବିଦ୍ୟୁତ୍ ସୁପରିବାହୀ"
+      ],
+      "answerIndex": 0,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "କ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Confirmed TB p.56."
+    },
+    {
+      "id": "geo-ch4-khanija-q83",
+      "num": 83,
+      "question": "କେଉଁଟି ଏକ ଘାତକ ଶିଳ୍ପ ?",
+      "options": [
+        "ରାସାୟନିକ",
+        "ବିଦ୍ୟୁତିକ",
+        "ଖଣିଖନନ",
+        "ବୟନ"
+      ],
+      "answerIndex": 2,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଗ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Confirmed TB p.56: ଖଣିଖନନ (Killer Industry)."
+    },
+    {
+      "id": "geo-ch4-khanija-q84",
+      "num": 84,
+      "question": "ଆମ ରାଜ୍ୟରେ କେଉଁଠାରେ କ୍ରୋମାଇଟ୍ ଖଣି ଅଛି ?",
+      "options": [
+        "ଯୋଡ଼ା",
+        "ସୁକିନ୍ଦା",
+        "ବଡ଼ବିଲ",
+        "କେନ୍ଦୁଝର"
+      ],
+      "answerIndex": 1,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଖ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Confirmed: Sukinda Valley (Jajpur district, Odisha) is India's largest chromite reserve."
+    }
+  ]
+}

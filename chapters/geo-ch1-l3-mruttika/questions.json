@@ -1,0 +1,1014 @@
+{
+  "id": "geo-ch1-l3-mruttika",
+  "number": 3,
+  "chapterNum": 1,
+  "lessonNum": 3,
+  "titleOdia": "ମୃତ୍ତିକା ସମ୍ବଳ",
+  "titleEn": "Soil Resources",
+  "categoryKey": "geography",
+  "categoryOdia": "ଭୂଗୋଳ",
+  "chapterLabelOdia": "ପ୍ରଥମ ଅଧ୍ୟାୟ (ତୃତୀୟ ପାଠ)",
+  "authorOdia": "ପ୍ରଥମ ଅଧ୍ୟାୟ (ତୃତୀୟ ପାଠ) · PP 876–880",
+  "sheetTab": "Geo - Soil Resources",
+  "chapterPath": "chapters/geo-ch1-l3-mruttika/",
+  "chapterUrl": "https://imroshanbarik.github.io/class10-geo-econ-mcq-tests/chapters/geo-ch1-l3-mruttika/",
+  "timerMinutes": 58,
+  "youtubeVideoId": "",
+  "youtubeUrl": "https://www.youtube.com/@roshanbarik",
+  "youtubeTitle": "ମୃତ୍ତିକା ସମ୍ବଳ (Soil Resources) — 58 Verified MCQs",
+  "questionCount": 58,
+  "stats": {
+    "fixedFromSource": 31,
+    "answerChangedFromSource": 6,
+    "answerFilledFromTextbook": 8,
+    "authoredFromTextbook": 0
+  },
+  "questions": [
+    {
+      "id": "geo-ch1-l3-mruttika-q1",
+      "num": 1,
+      "question": "ମୃତ୍ତିକା ଭୂମିର କେଉଁ ସ୍ତର ଗଠନ କରିଥାଏ ?",
+      "options": [
+        "ପୃଷ୍ଠ",
+        "ଉପରିଭାଗ ପୃଷ୍ଠ",
+        "ସମତଳ ପୃଷ୍ଠ",
+        "ଚିକ୍କଣ ପୃଷ୍ଠ"
+      ],
+      "answerIndex": 0,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "କ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Verified per TB p.15."
+    },
+    {
+      "id": "geo-ch1-l3-mruttika-q2",
+      "num": 2,
+      "question": "ଭୂପୃଷ୍ଠସ୍ଥ ଶିଳା ଉତ୍ତାପର ପର୍ଯ୍ୟାୟକ୍ରମିକ ହ୍ରାସ ବୃଦ୍ଧି, କରକା ଓ ହିମବାହର ପ୍ରଭାବ, ଉଦ୍ଭିଦ, ପ୍ରାଣୀ ଓ ମନୁଷ୍ୟମାନଙ୍କ ଦ୍ଵାରା ଖଣ୍ଡବିଖଣ୍ଡିତ ହୋଇ ଏହାର କ୍ଷୁଦ୍ର ରେଣୁରେ ପରିଣତ ହେବାକୁ କ’ଣ କୁହାଯାଏ ?",
+      "options": [
+        "ରୂପାନ୍ତରିକ",
+        "ମୃତ୍ତିକା",
+        "ରାସାୟନିକ କ୍ରିୟା",
+        "ଚୂର୍ଣ୍ଣୀଭବନ"
+      ],
+      "answerIndex": 3,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଘ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Verified per TB p.15."
+    },
+    {
+      "id": "geo-ch1-l3-mruttika-q3",
+      "num": 3,
+      "question": "ମୃତ୍ତିକା ଗଠନର ମୁଖ୍ୟ ଉପାଦାନ କ’ଣ ?",
+      "options": [
+        "ଶିଳା",
+        "ସୂକ୍ଷ୍ମ ଛେଦା ରେଣୁ",
+        "ଜୈବାଂଶ",
+        "ଯୌଗିକ ପଦାର୍ଥ"
+      ],
+      "answerIndex": 1,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଖ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Verified per TB p.15 (ସୂକ୍ଷ୍ମ ଶିଳାରେଣୁ)."
+    },
+    {
+      "id": "geo-ch1-l3-mruttika-q4",
+      "num": 4,
+      "question": "ମୃତ୍ତିକା ଏକ କେଉଁ ପଦାର୍ଥ ?",
+      "options": [
+        "ମୌଳିକ",
+        "ରାସାୟନିକ",
+        "ଯୌଗିକ",
+        "ଖଣିଜ ପଦାର୍ଥ"
+      ],
+      "answerIndex": 2,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଗ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Verified per TB p.15."
+    },
+    {
+      "id": "geo-ch1-l3-mruttika-q5",
+      "num": 5,
+      "question": "ଜୀବାଣୁମାନେ ମୃତ୍ତିକାରେ ବହୁତ ........................ ପରିବର୍ତ୍ତନ ଆଣନ୍ତି ।",
+      "options": [
+        "ରାସାୟନିକ",
+        "ଭୌତିକ",
+        "ତାପମାତ୍ରା",
+        "ବିନ୍ୟାସ"
+      ],
+      "answerIndex": 0,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "କ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Fixed PP typo 'ଜ1ବାଣୁ' -> 'ଜୀବାଣୁ'."
+    },
+    {
+      "id": "geo-ch1-l3-mruttika-q6",
+      "num": 6,
+      "question": "........................ ସେଣ୍ଟିମିଟର ବହଳ ମୃତ୍ତିକା ସ୍ତର ଗଠନ ପାଇଁ ପ୍ରାୟ ହଜାର ହଜାର ବର୍ଷ ନେଇଥାଏ ।",
+      "options": [
+        "୪",
+        "୫",
+        "୨",
+        "୩"
+      ],
+      "answerIndex": 2,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "ଗ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Fixed PP typo 'ବହନ' -> 'ବହଳ'. Verified 2 cm per TB p.15."
+    },
+    {
+      "id": "geo-ch1-l3-mruttika-q7",
+      "num": 7,
+      "question": "ଯେଉଁ ମୌଳିକ ବସ୍ତୁଗୁଡ଼ିକ ମୃତ୍ତିକା ଗଠନ ପ୍ରକ୍ରିୟାକୁ ପ୍ରଭାବିତ କରନ୍ତି, ସେଗୁଡ଼ିକୁ ମୃତ୍ତିକା ଗଠନର କ’ଣ କୁହାଯାଏ ?",
+      "options": [
+        "ନିୟାମକ",
+        "ମୃତ୍ତିକା",
+        "ଚୂର୍ଣ୍ଣୀଭବନ",
+        "ରାସାୟନିକ"
+      ],
+      "answerIndex": 0,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "କ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Verified per TB p.15."
+    },
+    {
+      "id": "geo-ch1-l3-mruttika-q8",
+      "num": 8,
+      "question": "ଏଗୁଡ଼ିକ ମଧ୍ୟରୁ ମୃତ୍ତିକା ଗଠନର କାରକ କିଏ ?",
+      "options": [
+        "ଛିଦ୍ରତା",
+        "ସଂରଚନା",
+        "ଜୈବାଂଶ",
+        "ଜଳୀୟ ଅଂଶ"
+      ],
+      "answerIndex": 2,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "ଗ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Fixed PP typo 'ମୃରୁ' -> 'ମଧ୍ୟରୁ' and duplicate label '(a) ଜଳୀୟ ଅଂଶ' -> '(d) ଜଳୀୟ ଅଂଶ' (ଘ). Verified per TB p.15 box."
+    },
+    {
+      "id": "geo-ch1-l3-mruttika-q9",
+      "num": 9,
+      "question": "ଜଳବାୟୁ : ପ୍ରାକୃତିକ ଉଦ୍ଭିଦ : : ଜୈବାଂଶ : ........................",
+      "options": [
+        "ସମୟ",
+        "ପ୍ରାକୃତିକ",
+        "ପୃଷ୍ଠ ଉଚ୍ଚାବଚ",
+        "ଢାଲୁ"
+      ],
+      "answerIndex": 0,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "କ",
+      "answerChangedFromSource": false,
+      "verificationNote": ""
+    },
+    {
+      "id": "geo-ch1-l3-mruttika-q10",
+      "num": 10,
+      "question": "ନିମ୍ନୋକ୍ତ ମଧ୍ୟରୁ ସଞ୍ଚୟଜାତ ମୃତ୍ତିକା ଗଠନରେ କିଏ ଅଂଶଗ୍ରହଣ କରିଥାଏ ?",
+      "options": [
+        "ନଦୀ",
+        "ତାପମାତ୍ରା",
+        "ଖଣିଜ ପଦାର୍ଥ",
+        "ରଙ୍ଗ"
+      ],
+      "answerIndex": 0,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "କ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Fixed PP typos 'ମୃରୁ' -> 'ମଧ୍ୟରୁ' and 'କରାଯାଇଛି' -> 'କରିଥାଏ'. Verified per TB p.15."
+    },
+    {
+      "id": "geo-ch1-l3-mruttika-q11",
+      "num": 11,
+      "question": "କେଉଁ ବିଶେଷତ୍ଵ ମୃତ୍ତିକାର ଅମ୍ଳ ଅଂଶ, ଲବଣତା ପ୍ରଭୃତି ଉପରେ ନିର୍ଭର କରିଥାଏ ?",
+      "options": [
+        "ଭୌତିକ",
+        "ରାସାୟନିକ",
+        "ପ୍ରାକୃତିକ",
+        "ପ୍ରକୃତି"
+      ],
+      "answerIndex": 1,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଖ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Verified per TB p.15."
+    },
+    {
+      "id": "geo-ch1-l3-mruttika-q12",
+      "num": 12,
+      "question": "ବାୟୁରେ ଥିବା ଅମ୍ଳଜାନ, ଅଙ୍ଗାରକାମ୍ଳ ଇତ୍ୟାଦି ଜଳରେ ମିଶି ଲୁହାପଥର ଓ ଚୂନପଥର ଇତ୍ୟାଦିକୁ କ୍ଷୟ କରି ମୃତ୍ତିକାରେ ପରିଣତ କରିବାକୁ କେଉଁ କ୍ରିୟା କୁହାଯାଏ ?",
+      "options": [
+        "ରାସାୟନିକ",
+        "ଭୌତିକ",
+        "ତାପମାତ୍ରା",
+        "ନିୟାମକ"
+      ],
+      "answerIndex": 0,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "କ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Oxidation and carbonation are chemical weathering."
+    },
+    {
+      "id": "geo-ch1-l3-mruttika-q13",
+      "num": 13,
+      "question": "ନିମ୍ନୋକ୍ତ ମଧ୍ୟରୁ କେଉଁଟି ରାସାୟନିକ ପଦାର୍ଥରେ ରହିନଥାଏ ?",
+      "options": [
+        "ଲୁହା, ଚୂନ, ପୋଟାସିୟମ",
+        "ଚୂନ, ମ୍ୟାଗ୍ନେସିଅମ୍, ଯବକ୍ଷାରଜାନ",
+        "ମୃତ୍ତିକାର ରଙ୍ଗ, ବିନ୍ୟାସ, ଖଣିଜ ପଦାର୍ଥ",
+        "ଗନ୍ଧକ, ଫସ୍‌ଫରସ୍, ଚୂନ"
+      ],
+      "answerIndex": 2,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "none",
+      "answerChangedFromSource": false,
+      "verificationNote": "Fixed PP typos 'ମୃରୁ' -> 'ମଧ୍ୟରୁ' and '‘ସ‘ରସ୍' -> 'ଫସ୍‌ଫରସ୍'. Color, texture, and mineral structure are physical traits, not chemical elements (TB p.15). PP Answer Sheet scrambled Q16/Q17."
+    },
+    {
+      "id": "geo-ch1-l3-mruttika-q14",
+      "num": 14,
+      "question": "ଚୂର୍ଣ୍ଣୀଭବନ ପ୍ରକ୍ରିୟାରେ ଶିଳା କ୍ଷୁଦ୍ର କ୍ଷୁଦ୍ର ରେଣୁରେ ପରିଣତ ହେବା ଫଳରେ ସେହି ସ୍ଥାନରେ ଜମାହୋଇ ଯେଉଁ ମୃତ୍ତିକା ସୃଷ୍ଟି କରେ ତାକୁ କେଉଁ ମୃତ୍ତିକା କୁହାଯାଏ ?",
+      "options": [
+        "ଅପସୃତ ମୃତ୍ତିକା",
+        "ଲୋଏସ୍ ମୃତ୍ତିକା",
+        "ଅବଶିଷ୍ଟ ମୃତ୍ତିକା",
+        "ପେଡୋକାଲ ମୃତ୍ତିକା"
+      ],
+      "answerIndex": 2,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "ଗ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Fixed PP typo '‘ଳରେ' -> 'ଫଳରେ'. Verified per TB p.16."
+    },
+    {
+      "id": "geo-ch1-l3-mruttika-q15",
+      "num": 15,
+      "question": "ନଦୀ, ବାୟୁ, ହିମବାହ ଦ୍ଵାରା ପରିବାହିତ ହୋଇ ଅନ୍ୟ ସ୍ଥାନରେ ସଞ୍ଚିତ ହେବା ପ୍ରକ୍ରିୟା ଦ୍ଵାରା ଯେଉଁ ମୃତ୍ତିକା ସୃଷ୍ଟି କରେ ତାକୁ .................. ମୃତ୍ତିକା କୁହାଯାଏ ।",
+      "options": [
+        "ଲୋଏସ୍",
+        "ଦୋରସା",
+        "ପଟୁମାଟି",
+        "ଅପସୃତ"
+      ],
+      "answerIndex": 3,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଘ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Verified per TB p.16."
+    },
+    {
+      "id": "geo-ch1-l3-mruttika-q16",
+      "num": 16,
+      "question": "ପଟୁମାଟି, ଲୋଏସ୍ ଆଦି କେଉଁ ମୃତ୍ତିକାର ଉଦାହରଣ ?",
+      "options": [
+        "ଦୋରସା",
+        "ପେଡାଲଫର",
+        "ଅପସୃତ",
+        "ଲୋଏସ୍"
+      ],
+      "answerIndex": 2,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "ଗ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Fixed PP typo 'ପେଡ଼ାଲ୍‌‘ର' -> 'ପେଡାଲଫର'. Verified per TB p.16."
+    },
+    {
+      "id": "geo-ch1-l3-mruttika-q17",
+      "num": 17,
+      "question": "ବାଲିଆ, ପଟୁ, ମଟାଳ ମିଶିକରି କେଉଁ ମୃତ୍ତିକା ସୃଷ୍ଟି ହୁଏ ?",
+      "options": [
+        "ଲୋଏସ୍",
+        "ଲୋହିତ",
+        "କୃଷ୍ଣ",
+        "ଦୋରସା"
+      ],
+      "answerIndex": 3,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଘ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Verified per TB p.16."
+    },
+    {
+      "id": "geo-ch1-l3-mruttika-q18",
+      "num": 18,
+      "question": "ଆଖୁଚାଷ ପାଇଁ କେଉଁ ମୃତ୍ତିକା ଭଲ ?",
+      "options": [
+        "ଦୋରସା",
+        "ଲୋହିତ",
+        "କୃଷ୍ଣ",
+        "ଲାଟେରାଇଟ୍"
+      ],
+      "answerIndex": 0,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "କ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Verified per TB p.16."
+    },
+    {
+      "id": "geo-ch1-l3-mruttika-q19",
+      "num": 19,
+      "question": "ଆର୍ଦ୍ର ଜଳବାୟୁ ଅଞ୍ଚଳରେ କିପରି ବୃଷ୍ଟିପାତ ହୋଇଥାଏ ?",
+      "options": [
+        "କମ୍",
+        "ଅଧିକ",
+        "ବହୁତ ଅଧିକ",
+        "ମୃଦୁ"
+      ],
+      "answerIndex": 1,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "ଖ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Fixed PP typo 'ମୂମ' -> 'ମୃଦୁ'. Verified per TB p.16."
+    },
+    {
+      "id": "geo-ch1-l3-mruttika-q20",
+      "num": 20,
+      "question": "କେଉଁ ଅଞ୍ଚଳରେ କମ୍ ବୃଷ୍ଟିପାତ ହୁଏ ?",
+      "options": [
+        "ଉତ୍ତର-ପୂର୍ବ",
+        "ଉତ୍ତର-ପଶ୍ଚିମ",
+        "ଉତ୍ତର-ଦକ୍ଷିଣ",
+        "ଉତ୍ତର"
+      ],
+      "answerIndex": 1,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "none",
+      "answerChangedFromSource": false,
+      "verificationNote": "PP Answer Sheet omitted Q26. Verified as ଖ (ଉତ୍ତର-ପଶ୍ଚିମ) per TB p.17."
+    },
+    {
+      "id": "geo-ch1-l3-mruttika-q21",
+      "num": 21,
+      "question": "ପେଡୋକାଲ ମୃତ୍ତିକାରେ ଅମ୍ଳୀୟ ଅଂଶ କିପରି ଥାଏ ?",
+      "options": [
+        "କମ୍",
+        "ଅଧିକ",
+        "ମୃଦୁ",
+        "ବହୁତ କମ୍"
+      ],
+      "answerIndex": 0,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "ଖ",
+      "answerChangedFromSource": true,
+      "verificationNote": "PP Answer Sheet wrongly printed B (ଅଧିକ). Per TB p.17, Pedocal soil is less acidic (କମ୍ ଅମ୍ଳୀୟ) and more alkaline. Also fixed 'ମୂମ' -> 'ମୃଦୁ'."
+    },
+    {
+      "id": "geo-ch1-l3-mruttika-q22",
+      "num": 22,
+      "question": "ଭାରତୀୟ କୃଷି ଗବେଷଣା ପରିଷଦ (ICAR) ବିଭିନ୍ନ ଅଞ୍ଚଳର ଭୂ-ପ୍ରକୃତି, ଜଳବାୟୁ ଓ ପ୍ରାକୃତିକ ଉଦ୍ଭିଦ ଭିତ୍ତିରେ ଭାରତୀୟ ମୃତ୍ତିକାକୁ କେତେ ଭାଗରେ ବିଭକ୍ତ କରିଛନ୍ତି ?",
+      "options": [
+        "୮",
+        "୯",
+        "୪",
+        "୫"
+      ],
+      "answerIndex": 1,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "ଖ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Cleaned duplicated phrase and typo 'ଭାରତଦୁଇ' -> 'ଭାରତୀୟ'. Verified as 9 (୯) per BSE Odisha TB p.17 (note standard NCERT classifies 8)."
+    },
+    {
+      "id": "geo-ch1-l3-mruttika-q23",
+      "num": 23,
+      "question": "ପଟୁ ମୃତ୍ତିକା ସମୁଦାୟ ଆୟତନର ଶତକଡ଼ା ପ୍ରାୟ ............ ଭାଗରେ ଦେଖାଯାଏ ।",
+      "options": [
+        "୪୪",
+        "୪୩",
+        "୪୨",
+        "୪୯"
+      ],
+      "answerIndex": 1,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଖ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Verified 43% per TB p.17."
+    },
+    {
+      "id": "geo-ch1-l3-mruttika-q24",
+      "num": 24,
+      "question": "କେଉଁଠି ଅପସୃତ ମୃତ୍ତିକା ଦେଖାଯାଏ ନାହିଁ ?",
+      "options": [
+        "ପ୍ଲାବନ ଭୂମି",
+        "ନଦୀ ଶଯ୍ୟା",
+        "ସମତଳ ଅଞ୍ଚଳ",
+        "ତ୍ରିକୋଣ ଭୂମି"
+      ],
+      "answerIndex": 1,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "ଖ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Fixed PP typo 'କେଉଁଟି' -> 'କେଉଁଠି'. TB p.17 explicitly lists floodplains, plains, and deltas; riverbed is excluded."
+    },
+    {
+      "id": "geo-ch1-l3-mruttika-q25",
+      "num": 25,
+      "question": "ତ୍ରିକୋଣ ଭୂମି ଅଞ୍ଚଳରେ କେଉଁ ମୃତ୍ତିକା ଦେଖାଯାଏ ?",
+      "options": [
+        "କାବେରୀ, କୃଷ୍ଣା, ମହାନଦୀ",
+        "ପଟୁ, ଦୋରସା, ମଟାଳ",
+        "ଝୋଟ, ଆଖୁ, ଗହମ",
+        "ପଟୁ"
+      ],
+      "answerIndex": 3,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "none",
+      "answerChangedFromSource": false,
+      "verificationNote": "PP Answer Sheet omitted Q34. Verified as ଘ (ପଟୁ / alluvial soil) per TB p.17 (note option ଖ lists soil texture types)."
+    },
+    {
+      "id": "geo-ch1-l3-mruttika-q26",
+      "num": 26,
+      "question": "କେଉଁ ମୃତ୍ତିକାରେ ପଟାସ ଓ ଚୂନ ଅଂଶ ଅଧିକ ଥାଏ ?",
+      "options": [
+        "ପଟାସ",
+        "ପଟୁ",
+        "ଲୋଏସ୍",
+        "ଶ୍ଵେତ ଲାଟେରାଇଟ୍"
+      ],
+      "answerIndex": 1,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "ଖ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Fixed PP typo 'ଭୋଏସ୍' -> 'ଲୋଏସ୍'. Verified per TB p.17."
+    },
+    {
+      "id": "geo-ch1-l3-mruttika-q27",
+      "num": 27,
+      "question": "ଗାଙ୍ଗେୟ ସମତଳ ଭୂମିରେ ଦେଖାଯାଉଥିବା ପଟୁ ମୃତ୍ତିକା ମୁଖ୍ୟତଃ କେତେ ପ୍ରକାର ?",
+      "options": [
+        "୨ ପ୍ରକାର",
+        "୩ ପ୍ରକାର",
+        "୪ ପ୍ରକାର",
+        "୫ ପ୍ରକାର"
+      ],
+      "answerIndex": 0,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "none",
+      "answerChangedFromSource": false,
+      "verificationNote": "Fixed PP typo 'ଆଗ୍ନେୟ' -> 'ଗାଙ୍ଗେୟ' per TB p.17 ('ଗାଙ୍ଗେୟ ସମତଳଭୂମିରେ ଏହି ପଟୁ ମୃତ୍ତିକା ମୁଖ୍ୟତଃ ଦୁଇ ପ୍ରକାରର — ଖାଦର ଓ ଭାଙ୍ଗର')."
+    },
+    {
+      "id": "geo-ch1-l3-mruttika-q28",
+      "num": 28,
+      "question": "ଖାଦର ମୃତ୍ତିକା କେଉଁଠି ଦେଖାଯାଏ ?",
+      "options": [
+        "ନଦୀ ଶଯ୍ୟାର ପ୍ଲାବନ ଭୂମିରେ",
+        "ନଦୀ ପାଖରେ",
+        "ସମତଳ ଭୂମି",
+        "କେଉଁଟି ବି ନୁହେଁ"
+      ],
+      "answerIndex": 0,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "କ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Verified per TB p.17."
+    },
+    {
+      "id": "geo-ch1-l3-mruttika-q29",
+      "num": 29,
+      "question": "ଖାଦରର ରଙ୍ଗ କିପରି ?",
+      "options": [
+        "କଳା",
+        "ଅଳ୍ପ କଳା",
+        "ନାଲି",
+        "ମାଟିଆ"
+      ],
+      "answerIndex": 1,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "none",
+      "answerChangedFromSource": false,
+      "verificationNote": "PP Answer Sheet omitted Q42. Verified as ଖ (ଅଳ୍ପ କଳା) per TB p.17."
+    },
+    {
+      "id": "geo-ch1-l3-mruttika-q30",
+      "num": 30,
+      "question": "ଭାଙ୍ଗର ମୃତ୍ତିକାରେ ଚୂନ ଗୋଡ଼ି ଅଧିକ ପରିମାଣରେ ଥିଲେ ତାକୁ କ’ଣ କୁହାଯାଏ ?",
+      "options": [
+        "କଂକର ମୃତ୍ତିକା",
+        "ଖାଦର ମୃତ୍ତିକା",
+        "ଭାଙ୍ଗର ମୃତ୍ତିକା",
+        "ମରୁସ୍ଥଳୀ ମୃତ୍ତିକା"
+      ],
+      "answerIndex": 0,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "କ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Verified per TB p.17."
+    },
+    {
+      "id": "geo-ch1-l3-mruttika-q31",
+      "num": 31,
+      "question": "ହିମାଳୟ ପର୍ବତର ଶିବାଲିକ୍ ପାର୍ବତ୍ୟାଞ୍ଚଳର ପାଦଦେଶରେ ଦେଖାଯାଉଥିବା ପଟୁ ବ୍ୟଞ୍ଜନଗୁଡ଼ିକରେ ଗୋଡ଼ିମିଶା ମୋଟା ବା ହଳଦିଆ ମୃତ୍ତିକା ଦେଖାଯାଏ । ଏହାକୁ କେଉଁ ମୃତ୍ତିକା କୁହାଯାଏ ?",
+      "options": [
+        "ଖାଦର",
+        "ଭାଙ୍ଗର",
+        "କଂକର",
+        "ଭାବର"
+      ],
+      "answerIndex": 3,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଘ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Verified per TB p.17."
+    },
+    {
+      "id": "geo-ch1-l3-mruttika-q32",
+      "num": 32,
+      "question": "ସନ୍ତସନ୍ତିଆ ସ୍ଥାନରେ ଦେଖାଯାଉଥିବା ପତଳା ଓ ଜୈବାଂଶ ପୂର୍ଣ୍ଣ ମୃତ୍ତିକାକୁ କ’ଣ କୁହାଯାଏ ?",
+      "options": [
+        "ତରାଇ",
+        "ଭାବର",
+        "ଖାଦର",
+        "ଆଦର"
+      ],
+      "answerIndex": 0,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "କ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Verified per TB p.17."
+    },
+    {
+      "id": "geo-ch1-l3-mruttika-q33",
+      "num": 33,
+      "question": "ତରାଇ ମୃତ୍ତିକାରେ କେଉଁ ରାସାୟନିକ ପଦାର୍ଥର ରେଣୁ ଅଧିକ ରହିଥାଏ ?",
+      "options": [
+        "କ୍ଲୋରିନ",
+        "ବୋରିକ",
+        "କ୍ଷାର",
+        "ଅମ୍ଳୀୟ"
+      ],
+      "answerIndex": 1,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଖ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Verified per TB p.17."
+    },
+    {
+      "id": "geo-ch1-l3-mruttika-q34",
+      "num": 34,
+      "question": "ଶୁଷ୍କ ଅଞ୍ଚଳରେ ଦେଖାଯାଉଥିବା ପଟୁ ମୃତ୍ତିକାକୁ କ’ଣ କୁହାଯାଏ ?",
+      "options": [
+        "‘ରେ’",
+        "ଅପସୃତ",
+        "ଖାଦର",
+        "ଭାବର"
+      ],
+      "answerIndex": 0,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "କ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Verified per TB p.17."
+    },
+    {
+      "id": "geo-ch1-l3-mruttika-q35",
+      "num": 35,
+      "question": "କ୍ଷାର ମୃତ୍ତିକା କେଉଁଠି ଦେଖାଯାଏ ?",
+      "options": [
+        "ନଦୀ ଶଯ୍ୟାର ଉପକୂଳରେ",
+        "ନଦୀ ଶଯ୍ୟାର ପ୍ଲାବନ ଭୂମିରେ",
+        "ସମତଳ ଭୂମି",
+        "ମହାରାଷ୍ଟ୍ରର କଂକଣ ଉପକୂଳରେ"
+      ],
+      "answerIndex": 3,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "ଘ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Fixed duplicate option label in PP ('(a) ନଦୀ ଶଯ୍ୟାରେ ପ୍ଲାବନଭୂମି' -> '(b)' / ଖ). Verified per TB p.17–18."
+    },
+    {
+      "id": "geo-ch1-l3-mruttika-q36",
+      "num": 36,
+      "question": "କେଉଁ ମୃତ୍ତିକାରେ ଅଧିକ କ୍ଷାରୀୟ ଅଂଶ ରହିଛି ?",
+      "options": [
+        "ମଟାଳ",
+        "ଦୋରସା",
+        "ପଟୁ",
+        "ଅପସୃତ"
+      ],
+      "answerIndex": 2,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଗ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Verified per TB p.17–18 (Konkan coastal alluvial soil)."
+    },
+    {
+      "id": "geo-ch1-l3-mruttika-q37",
+      "num": 37,
+      "question": "ପବନ ଦ୍ଵାରା ପରିବାହିତ ସରୁ ଧୂଳିକଣା ମିଶ୍ରିତ ମାଟି ଏହି ଅଞ୍ଚଳରେ ଏକ ଅନୁର୍ବର ମୃତ୍ତିକା ଗଠନ କରେ, ତାହାକୁ କ’ଣ କୁହାଯାଏ ?",
+      "options": [
+        "କଂକର",
+        "ଲୋଏସ୍",
+        "ମଟାଳ",
+        "ଦୋରସା"
+      ],
+      "answerIndex": 1,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଖ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Verified per TB p.18."
+    },
+    {
+      "id": "geo-ch1-l3-mruttika-q38",
+      "num": 38,
+      "question": "ଧାନ, ଝୋଟ, ଗହମ, କପା, ଫଳ, ପନିପରିବା, ଆଖୁ — ଏସବୁ କେଉଁ ମୃତ୍ତିକାର ଅନ୍ତର୍ଗତ ?",
+      "options": [
+        "ପଟୁ",
+        "ମଟାଳ",
+        "ମରୁସ୍ଥଳୀ",
+        "ଭାବର"
+      ],
+      "answerIndex": 0,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "କ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Fixed PP typos 'ଗମହ' -> 'ଗହମ' and '‘ଳ' -> 'ଫଳ'. Verified per TB p.18."
+    },
+    {
+      "id": "geo-ch1-l3-mruttika-q39",
+      "num": 39,
+      "question": "ଲୋହିତ ମୃତ୍ତିକା ଭାରତର ସମୁଦାୟ ଆୟତନର ପ୍ରାୟ ଶତକଡ଼ା .............. ଭାଗରେ ବିସ୍ତୃତ ।",
+      "options": [
+        "୧୯.୭",
+        "୧୮.୫",
+        "୧୯.୨",
+        "୨୦.୪୧"
+      ],
+      "answerIndex": 1,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "ଖ",
+      "answerChangedFromSource": false,
+      "verificationNote": "PP printed duplicate value '୧୯.୭' for both (a) and (c); changed (c) to '୧୯.୨'. Verified red soil area ≈ 18.5% (ଖ)."
+    },
+    {
+      "id": "geo-ch1-l3-mruttika-q40",
+      "num": 40,
+      "question": "ଲୋହିତ ମୃତ୍ତିକାରେ କେଉଁ କେଉଁ ଖଣିଜ ପଦାର୍ଥ ରହିଥାଏ ?",
+      "options": [
+        "ମ୍ୟାଗ୍ନେସିଅମ୍, ପଟାସ୍, ଫସ୍‌ଫେଟ୍",
+        "ଗନ୍ଧକ, ଫସ୍‌ଫରସ୍, ଚୂନ",
+        "ଲୁହା, ଚୂନ, ପୋଟାସିୟମ",
+        "ବିନ୍ୟାସ, ଖଣିଜ ପଦାର୍ଥ, ମୃତ୍ତିକାର ରଙ୍ଗ"
+      ],
+      "answerIndex": 0,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "କ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Fixed legacy font corruptions in PP ('‘ସ୍‌‘ଟ୍‌' -> 'ଫସ୍‌ଫେଟ୍', '‘ସ‘ରସ୍' -> 'ଫସ୍‌ଫରସ୍'). Verified per TB p.18."
+    },
+    {
+      "id": "geo-ch1-l3-mruttika-q41",
+      "num": 41,
+      "question": "ଲୋହିତ ମୃତ୍ତିକାରେ କେଉଁ ଅଂଶ ଅଧିକ ଥିବାରୁ ଏହାର ରଙ୍ଗ ଲାଲ୍ ଦେଖାଯାଏ ?",
+      "options": [
+        "ଜୈବାଂଶ",
+        "ଫସ୍‌ଫରସ୍ ଅମ୍ଳ",
+        "କ୍ୟାଲସିୟମ",
+        "ଲୌହ"
+      ],
+      "answerIndex": 3,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "ଘ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Fixed legacy font corruption in PP ('‘ସ‘ରସ୍ ଅମ୍ଳ' -> 'ଫସ୍‌ଫରସ୍ ଅମ୍ଳ'). Verified per TB p.18."
+    },
+    {
+      "id": "geo-ch1-l3-mruttika-q42",
+      "num": 42,
+      "question": "କୃଷ୍ଣ ମୃତ୍ତିକାକୁ ସ୍ଥାନୀୟ ଭାବେ କ’ଣ କୁହାଯାଏ ?",
+      "options": [
+        "ରେଗୁର",
+        "ଚେର୍ଣ୍ଣୋଜେମ୍",
+        "ଶ୍ଵେତ ଲାଟେରାଇଟ୍",
+        "ପୀତ"
+      ],
+      "answerIndex": 0,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "କ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Verified per TB p.18."
+    },
+    {
+      "id": "geo-ch1-l3-mruttika-q43",
+      "num": 43,
+      "question": "ଆନ୍ତର୍ଜାତିକ ସ୍ତରରେ କୃଷ୍ଣ ମୃତ୍ତିକାକୁ କ’ଣ କୁହାଯାଏ ?",
+      "options": [
+        "ପୀତ",
+        "ଶ୍ଵେତ ଲାଟେରାଇଟ୍",
+        "ଚେର୍ଣ୍ଣୋଜେମ୍",
+        "ଭାଙ୍ଗର"
+      ],
+      "answerIndex": 2,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଗ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Verified per TB p.18."
+    },
+    {
+      "id": "geo-ch1-l3-mruttika-q44",
+      "num": 44,
+      "question": "ଲାଟେରାଇଟ୍ ମୃତ୍ତିକାର ରଙ୍ଗ କିପରି ହୋଇଥାଏ ?",
+      "options": [
+        "ଲାଲ୍",
+        "ହଳଦିଆ",
+        "ମାଟିଆ",
+        "ପୀତ"
+      ],
+      "answerIndex": 0,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "କ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Fixed truncated PP option ଘ ('ପି' -> 'ପୀତ'). Verified per TB p.19."
+    },
+    {
+      "id": "geo-ch1-l3-mruttika-q45",
+      "num": 45,
+      "question": "ଲାଟେରାଇଟ୍ ମୃତ୍ତିକାରେ କେଉଁ ଅଂଶ କମିଗଲେ ଅଧିକ ଶୁଷ୍କ ହୋଇଯାଏ ?",
+      "options": [
+        "ବାୟୁ",
+        "ଜଳ",
+        "କ୍ଷାର",
+        "ପୋଟାସ"
+      ],
+      "answerIndex": 1,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଖ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Verified per TB p.18."
+    },
+    {
+      "id": "geo-ch1-l3-mruttika-q46",
+      "num": 46,
+      "question": "ପାର୍ବତ୍ୟ ମୃତ୍ତିକା ହିମାଳୟ ପର୍ବତମାଳାର .......... ମିଟରରୁ .......... ମିଟର ଉଚ୍ଚ ସ୍ଥାନରେ ଅବସ୍ଥିତ ନଦୀ ଉପତ୍ୟକା ଓ ପର୍ବତ ଶିଖରାଞ୍ଚଳରେ ଦେଖାଯାଏ ।",
+      "options": [
+        "୨୧୦୦ ରୁ ୩୦୦୦",
+        "୨୫୦୦ ରୁ ୪୦୦୦",
+        "୨୨୦୦ ରୁ ୨୦୦୦",
+        "୨୦୦୦ ରୁ ୨୫୦୦"
+      ],
+      "answerIndex": 0,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "କ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Fixed truncated digit in PP distractor (b) ('୪୦୦' -> '୪୦୦୦'). Verified 2100–3000 m per TB p.19."
+    },
+    {
+      "id": "geo-ch1-l3-mruttika-q47",
+      "num": 47,
+      "question": "ପାର୍ବତ୍ୟ ମୃତ୍ତିକାର ରଙ୍ଗ କିପରି ?",
+      "options": [
+        "ଧଳା",
+        "ନାଲି",
+        "ପାଉଁଶିଆ",
+        "ଘନ ଧୂସର"
+      ],
+      "answerIndex": 3,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଘ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Verified per TB p.19."
+    },
+    {
+      "id": "geo-ch1-l3-mruttika-q48",
+      "num": 48,
+      "question": "ପାର୍ବତ୍ୟ ମୃତ୍ତିକାରେ କେଉଁ ବୃକ୍ଷ ରହିଛି ?",
+      "options": [
+        "ଚିର, ଦେବଦାରୁ, ପାଇନ",
+        "ଆଖୁ, ଗହମ, ଧାନ",
+        "କଫି, ବାଲି, ମକା",
+        "ପନିପରିବା, ଫଳ, ଆଖୁ"
+      ],
+      "answerIndex": 0,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "none",
+      "answerChangedFromSource": false,
+      "verificationNote": "Fixed PP font corruptions ('କ‘ି' -> 'କଫି', '‘ଳ' -> 'ଫଳ'). PP Answer Sheet omitted Q67; verified as କ per TB p.19."
+    },
+    {
+      "id": "geo-ch1-l3-mruttika-q49",
+      "num": 49,
+      "question": "ଅରଣ୍ୟ ମୃତ୍ତିକା ସାଧାରଣତଃ ହିମାଳୟ ପର୍ବତମାଳାର .......... ମିଟରରୁ ୩୫୦୦ ମିଟର ଉଚ୍ଚ ସ୍ଥାନରେ ଅବସ୍ଥିତ ।",
+      "options": [
+        "୩୫୦୦",
+        "୩୦୦୦",
+        "୩୬୦୦",
+        "୨୮୦୦"
+      ],
+      "answerIndex": 1,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଖ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Verified 3000–3500 m per TB p.19."
+    },
+    {
+      "id": "geo-ch1-l3-mruttika-q50",
+      "num": 50,
+      "question": "ଅରଣ୍ୟ ମୃତ୍ତିକାରେ କେଉଁ ଅଂଶ ଅଧିକ ପରିମାଣରେ ଥାଏ ?",
+      "options": [
+        "ଜୈବାଂଶ",
+        "ଜଳୀୟ ଅଂଶ",
+        "ଅମ୍ଳ ଅଂଶ",
+        "କ୍ଷାରୀୟ ଅଂଶ"
+      ],
+      "answerIndex": 0,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "ଖ",
+      "answerChangedFromSource": true,
+      "verificationNote": "PP Answer Sheet wrongly printed B (ଜଳୀୟ ଅଂଶ). Per TB p.19, forest soil is rich in humus/organic matter (ଜୈବାଂଶ = କ)."
+    },
+    {
+      "id": "geo-ch1-l3-mruttika-q51",
+      "num": 51,
+      "question": "ଉତ୍ତରାଖଣ୍ଡର କେଉଁ ଅଞ୍ଚଳରେ ଗହମ ଚାଷ ହୁଏ ?",
+      "options": [
+        "ଡେରାଡୁନ୍",
+        "ହରିଦ୍ଵାର",
+        "ରୁଦ୍ରପୁର",
+        "ତରାଇ"
+      ],
+      "answerIndex": 3,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "କ",
+      "answerChangedFromSource": true,
+      "verificationNote": "PP Answer Sheet wrongly printed A (ଡେରାଡୁନ୍). Per TB p.19, forest soil used for wheat/tea/etc. occurs in the Terai region of Uttarakhand (ତରାଇ = ଘ)."
+    },
+    {
+      "id": "geo-ch1-l3-mruttika-q52",
+      "num": 52,
+      "question": "ଗୁଜୁରାଟର କେଉଁଠାରେ ମରୁସ୍ଥଳୀ ମୃତ୍ତିକା ଦେଖାଯାଏ ?",
+      "options": [
+        "ହରିୟାଣା",
+        "ପଞ୍ଜାବ",
+        "ସୌରାଷ୍ଟ୍ର",
+        "ମାଲକାନଗିରି"
+      ],
+      "answerIndex": 2,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "କ",
+      "answerChangedFromSource": true,
+      "verificationNote": "PP Answer Sheet wrongly printed A (ହରିୟାଣା), which is not even in Gujarat! Fixed typo 'ପାତ୍ୟାବ' -> 'ପଞ୍ଜାବ' and verified ସୌରାଷ୍ଟ୍ର (ଗ) per TB p.19."
+    },
+    {
+      "id": "geo-ch1-l3-mruttika-q53",
+      "num": 53,
+      "question": "କେଉଁ ମୃତ୍ତିକା ସମୁଦାୟ ଆୟତନର ପ୍ରାୟ ଶତକଡ଼ା ୧୫ ଭାଗରେ ଦେଖାଯାଏ ?",
+      "options": [
+        "ଭାବର",
+        "ଭାଙ୍ଗର",
+        "ଖାଦର",
+        "ମରୁସ୍ଥଳୀ"
+      ],
+      "answerIndex": 3,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "ଗ",
+      "answerChangedFromSource": true,
+      "verificationNote": "PP Answer Sheet wrongly printed C (ଖାଦର). Per TB p.19, desert soil (ମରୁସ୍ଥଳୀ = ଘ) covers about 15% of India's total area."
+    },
+    {
+      "id": "geo-ch1-l3-mruttika-q54",
+      "num": 54,
+      "question": "ରାଜସ୍ଥାନର ଗଙ୍ଗାନଗର ଜିଲ୍ଲାରେ .................. ଗାନ୍ଧୀ କେନାଲ ରହିଛି ।",
+      "options": [
+        "ଇନ୍ଦିରା",
+        "ମହାତ୍ମା",
+        "ବୁଦ୍ଧ",
+        "ଇକୋ"
+      ],
+      "answerIndex": 0,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "ଘ",
+      "answerChangedFromSource": true,
+      "verificationNote": "PP Answer Sheet wrongly printed D (ଇକୋ). Per TB p.21, it is the Indira Gandhi Canal (ଇନ୍ଦିରା = କ)."
+    },
+    {
+      "id": "geo-ch1-l3-mruttika-q55",
+      "num": 55,
+      "question": "ମରୁସ୍ଥଳୀ ମୃତ୍ତିକାକୁ .................. କୁହାଯାଏ ।",
+      "options": [
+        "ରୋଗୋଲିଥ୍",
+        "ଲିଥୋଜଲିକ୍",
+        "କେଉଁଟି ନୁହେଁ",
+        "ଉଭୟ (କ) ଓ (ଖ)"
+      ],
+      "answerIndex": 3,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "none",
+      "answerChangedFromSource": false,
+      "verificationNote": "Fixed PP typo 'ଲିଥୋଡଲିକ' -> 'ଲିଥୋଜଲିକ୍' and normalized 'ଉଭୟ A & B' -> 'ଉଭୟ (କ) ଓ (ଖ)'. PP Answer Sheet omitted Q75; verified as ଘ per TB p.21."
+    },
+    {
+      "id": "geo-ch1-l3-mruttika-q56",
+      "num": 56,
+      "question": "ଲୁଣା ଓ କ୍ଷାରୀୟ ମୃତ୍ତିକାକୁ ଆଉ କ’ଣ କୁହାଯାଏ ?",
+      "options": [
+        "ଉସର",
+        "ତରାଇ",
+        "ପୀତ",
+        "ଲୋଏସ୍"
+      ],
+      "answerIndex": 0,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "କ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Verified per TB p.21."
+    },
+    {
+      "id": "geo-ch1-l3-mruttika-q57",
+      "num": 57,
+      "question": "ପିଟ୍ ଓ ଜଳାଭୂମି ମୃତ୍ତିକାର ରଙ୍ଗ କିପରି ?",
+      "options": [
+        "ଧଳା",
+        "କଳା",
+        "ହଳଦିଆ",
+        "ନାଲି"
+      ],
+      "answerIndex": 1,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଖ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Verified per TB p.21."
+    },
+    {
+      "id": "geo-ch1-l3-mruttika-q58",
+      "num": 58,
+      "question": "ଭାରତର ସମୁଦାୟ ଆୟତନର ଶତକଡ଼ା ପ୍ରାୟ .................. ଭାଗ ଅଞ୍ଚଳରେ ପ୍ରତିବର୍ଷ ମୃତ୍ତିକା କ୍ଷୟ ହୋଇଥାଏ ।",
+      "options": [
+        "୨୫",
+        "୨୧",
+        "୨୨",
+        "୨୮"
+      ],
+      "answerIndex": 1,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "none",
+      "answerChangedFromSource": false,
+      "verificationNote": "PP Answer Sheet omitted Q79. Verified as ଖ (୨୧) per TB p.22."
+    }
+  ]
+}

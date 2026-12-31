@@ -1,0 +1,453 @@
+{
+  "id": "econ-ch2-l2-khauti",
+  "number": 15,
+  "chapterNum": 2,
+  "lessonNum": 2,
+  "titleOdia": "ଖାଉଟି ସଚେତନତା",
+  "titleEn": "Consumer Awareness",
+  "categoryKey": "economics",
+  "categoryOdia": "ଅର୍ଥନୀତି",
+  "chapterLabelOdia": "ଦ୍ଵିତୀୟ ଅଧ୍ୟାୟ (ଦ୍ଵିତୀୟ ପାଠ)",
+  "authorOdia": "ଦ୍ଵିତୀୟ ଅଧ୍ୟାୟ (ଦ୍ଵିତୀୟ ପାଠ) · TB 104–107 / PP 922–925",
+  "sheetTab": "Econ - Consumer Awareness",
+  "chapterPath": "chapters/econ-ch2-l2-khauti/",
+  "chapterUrl": "https://imroshanbarik.github.io/class10-geo-econ-mcq-tests/chapters/econ-ch2-l2-khauti/",
+  "timerMinutes": 25,
+  "youtubeVideoId": "",
+  "youtubeUrl": "https://www.youtube.com/@roshanbarik",
+  "youtubeTitle": "ଖାଉଟି ସଚେତନତା (Consumer Awareness) — 25 Verified MCQs",
+  "questionCount": 25,
+  "stats": {
+    "fixedFromSource": 0,
+    "answerChangedFromSource": 0,
+    "answerFilledFromTextbook": 0,
+    "authoredFromTextbook": 25
+  },
+  "questions": [
+    {
+      "id": "econ-ch2-l2-khauti-q1",
+      "num": 1,
+      "question": "ଦ୍ରବ୍ୟ ବା ସେବାକୁ ବ୍ୟବହାର ନିମନ୍ତେ କ୍ରୟ କରି ସେଥିରୁ ପ୍ରତ୍ୟକ୍ଷ ବା ପରୋକ୍ଷଭାବେ ଆତ୍ମସନ୍ତୋଷ ଲାଭ କରୁଥିବା ବ୍ୟକ୍ତିବିଶେଷଙ୍କୁ କ’ଣ କୁହାଯାଏ ?",
+      "options": [
+        "ଉତ୍ପାଦକ",
+        "ଖାଉଟି ବା ଉପଭୋକ୍ତା",
+        "ଶ୍ରମିକ",
+        "ବିକ୍ରେତା"
+      ],
+      "answerIndex": 1,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "authored",
+      "answerChangedFromSource": false,
+      "verificationNote": "TB p.104 ଓ Model Set 1 Q24 (p-128): ଦ୍ରବ୍ୟ ଓ ସେବା କ୍ରୟ କରି ଆତ୍ମସନ୍ତୋଷ ଲାଭ କରୁଥିବା ବ୍ୟକ୍ତି ଖାଉଟି (ଉପଭୋକ୍ତା)।"
+    },
+    {
+      "id": "econ-ch2-l2-khauti-q2",
+      "num": 2,
+      "question": "ନିମ୍ନୋକ୍ତ ମଧ୍ୟରୁ କେଉଁଟି ଏକ ‘ସେବା’ର ଉଦାହରଣ ଅଟେ ?",
+      "options": [
+        "ଚାଉଳ",
+        "ସାଇକେଲ",
+        "ବ୍ୟାଙ୍କ ଓ ବୀମା",
+        "କମ୍ପ୍ୟୁଟର"
+      ],
+      "answerIndex": 2,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "authored",
+      "answerChangedFromSource": false,
+      "verificationNote": "TB p.104: ବ୍ୟାଙ୍କ, ପରିବହନ ସେବା, ବୀମା ସେବା ଆଦି ସେବାର ଅନ୍ତର୍ଭୁକ୍ତ।"
+    },
+    {
+      "id": "econ-ch2-l2-khauti-q3",
+      "num": 3,
+      "question": "ଚାଉଳରେ ଗୋଡ଼ି, ଚା’ରେ ଚମଡ଼ା ଗୁଣ୍ଡ କିମ୍ବା ପେଟ୍ରୋଲରେ କିରୋସିନ୍ ମିଶାଇ ବିକ୍ରି କରିବା କେଉଁ ପ୍ରକାରର ଖାଉଟି ଶୋଷଣ ଅଟେ ?",
+      "options": [
+        "ଅପମିଶ୍ରିତ ଦ୍ରବ୍ୟ",
+        "କମ୍ ଓଜନ",
+        "କୃତ୍ରିମ ଅଭାବ",
+        "ମିଥ୍ୟା ବିଜ୍ଞାପନ"
+      ],
+      "answerIndex": 0,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "authored",
+      "answerChangedFromSource": false,
+      "verificationNote": "TB p.105: ଏହା ଅପମିଶ୍ରିତ ଦ୍ରବ୍ୟ (Adulteration) ଜନିତ ଶୋଷଣ।"
+    },
+    {
+      "id": "econ-ch2-l2-khauti-q4",
+      "num": 4,
+      "question": "ବଜାରରେ ପ୍ରକୃତ ଗୁଣବିଶିଷ୍ଟ ଦ୍ରବ୍ୟ ବଦଳରେ ମିଳୁଥିବା ନିମ୍ନମାନର ନକଲି ଦ୍ରବ୍ୟକୁ ପାଠ୍ୟପୁସ୍ତକରେ ଅନ୍ୟ କେଉଁ ନାମରେ କୁହାଯାଇଛି ?",
+      "options": [
+        "ମୌଳିକ ଦ୍ରବ୍ୟ",
+        "ଅତ୍ୟାବଶ୍ୟକ ଦ୍ରବ୍ୟ",
+        "ସୌଖୀନ ଦ୍ରବ୍ୟ",
+        "ଦୋହରା ସାମଗ୍ରୀ"
+      ],
+      "answerIndex": 3,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "authored",
+      "answerChangedFromSource": false,
+      "verificationNote": "TB p.105 ଓ PP p.924: ନକଲି ବା ଦୋହରା ସାମଗ୍ରୀ।"
+    },
+    {
+      "id": "econ-ch2-l2-khauti-q5",
+      "num": 5,
+      "question": "ବଜାରରେ ମିଳୁଥିବା ବିଭିନ୍ନ ବସ୍ତୁର ଗୁଣ ଓ ମାନ ସୂଚାଇବା ପାଇଁ ସେଥିରେ କ’ଣ ରହିବା ବାଞ୍ଛନୀୟ ?",
+      "options": [
+        "ନିରାପତ୍ତା ଚିହ୍ନ ବା ମୋହର",
+        "ରଙ୍ଗୀନ ଚିତ୍ର",
+        "ଅଧିକ ମୂଲ୍ୟ ତାଲିକା",
+        "କେବଳ ଦୋକାନର ନାମ"
+      ],
+      "answerIndex": 0,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "authored",
+      "answerChangedFromSource": false,
+      "verificationNote": "TB p.105 ଓ PP p.923: ଦ୍ରବ୍ୟ ଉପରେ ନିରାପତ୍ତା ଜନିତ ମୋହର ବା ଚିହ୍ନ ଦ୍ରବ୍ୟର ଗୁଣ ଓ ମାନ ସୂଚିତ କରେ।"
+    },
+    {
+      "id": "econ-ch2-l2-khauti-q6",
+      "num": 6,
+      "question": "ନକଲି ଔଷଧ ସେବନ ବା ନିମ୍ନମାନର ଷ୍ଟୋଭ୍/ଗ୍ୟାସ ଚୁଲା ବ୍ୟବହାର ଦ୍ୱାରା ଖାଉଟିଙ୍କର କ’ଣ ବିପନ୍ନ ହୋଇଥାଏ ?",
+      "options": [
+        "କେବଳ ସମୟ",
+        "ବ୍ୟବସାୟ",
+        "ସ୍ୱାସ୍ଥ୍ୟ ଓ ଜୀବନ",
+        "କେବଳ ଶିକ୍ଷା"
+      ],
+      "answerIndex": 2,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "authored",
+      "answerChangedFromSource": false,
+      "verificationNote": "TB p.105: ଏପରି ନିମ୍ନମାନର ଦ୍ରବ୍ୟ ବ୍ୟବହାର ଦ୍ୱାରା ମଣିଷ ମୃତ୍ୟୁ ମୁଖରେ ପଡ଼ିବାର ସମ୍ଭାବନା ଥାଏ।"
+    },
+    {
+      "id": "econ-ch2-l2-khauti-q7",
+      "num": 7,
+      "question": "ବଜାରରେ ଅସାଧୁ ବ୍ୟବସାୟୀମାନେ ନକଲି ବଟକରା ବ୍ୟବହାର କରି ଖାଉଟିଙ୍କୁ କିପରି ଶୋଷଣ କରନ୍ତି ?",
+      "options": [
+        "ଅଧିକ ବିଜ୍ଞାପନ ଦେଇ",
+        "କମ୍ ଓଜନ ଓ ପରିମାପକ ଦେଇ",
+        "ବିକ୍ରି ପରବର୍ତ୍ତୀ ସେବା ଦେଇ",
+        "ଅଧିକ ରିହାତି ଦେଇ"
+      ],
+      "answerIndex": 1,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "authored",
+      "answerChangedFromSource": false,
+      "verificationNote": "TB p.104: ନକଲି ବଟକରା ବା ପରିମାପକ ବ୍ୟବହାର କରି କମ୍ ଓଜନର ଦ୍ରବ୍ୟ ଦିଅନ୍ତି।"
+    },
+    {
+      "id": "econ-ch2-l2-khauti-q8",
+      "num": 8,
+      "question": "ନିମ୍ନୋକ୍ତ ମଧ୍ୟରୁ କେଉଁଟି ଖାଉଟି ଶୋଷିତ ହେବାର ଏକ ମୁଖ୍ୟ କାରଣ ନୁହେଁ ?",
+      "options": [
+        "ସ୍ୱଳ୍ପ ସାକ୍ଷରତା",
+        "ସୀମିତ ତଥ୍ୟ",
+        "ସୀମିତ ଯୋଗାଣ",
+        "ଖାଉଟି ସଚେତନତା"
+      ],
+      "answerIndex": 3,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "authored",
+      "answerChangedFromSource": false,
+      "verificationNote": "TB p.105–106: ସ୍ୱଳ୍ପ ସାକ୍ଷରତା, ସୀମିତ ତଥ୍ୟ, ସୀମିତ ପ୍ରତିଯୋଗିତା ଓ ସୀମିତ ଯୋଗାଣ ଶୋଷଣର କାରଣ।"
+    },
+    {
+      "id": "econ-ch2-l2-khauti-q9",
+      "num": 9,
+      "question": "ଭାରତ ଭଳି ବିକାଶୋନ୍ମୁଖୀ ଦେଶରେ ଦ୍ରବ୍ୟ ଉତ୍ପାଦନ କ୍ଷେତ୍ରରେ ହାତଗଣତି ଉତ୍ପାଦନକାରୀ ଥିବାରୁ ବଜାରରେ କେଉଁ ବ୍ୟବସ୍ଥା ଦେଖାଯାଏ ?",
+      "options": [
+        "ଏକଚାଟିଆ ବ୍ୟବସ୍ଥା",
+        "ପୂର୍ଣ୍ଣ ପ୍ରତିଯୋଗିତା",
+        "ମୁକ୍ତ ବଣ୍ଟନ",
+        "ସରକାରୀ ନିୟନ୍ତ୍ରଣ"
+      ],
+      "answerIndex": 0,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "authored",
+      "answerChangedFromSource": false,
+      "verificationNote": "TB p.106: ସୀମିତ ପ୍ରତିଯୋଗିତା ଯୋଗୁଁ ଉତ୍ପାଦନକାରୀଙ୍କ ଏକଚାଟିଆ ବ୍ୟବସ୍ଥା ଦେଖାଯାଏ।"
+    },
+    {
+      "id": "econ-ch2-l2-khauti-q10",
+      "num": 10,
+      "question": "ପ୍ରାଚୀନ ଭାରତରେ କେଉଁ ଗ୍ରନ୍ଥରେ ଖାଉଟିମାନଙ୍କ ସୁରକ୍ଷା ସମ୍ବନ୍ଧରେ ସମ୍ୟକ୍ ଧାରଣା ମିଳେ ?",
+      "options": [
+        "ରାମାୟଣ",
+        "ମହାଭାରତ",
+        "କୌଟିଲ୍ୟଙ୍କ ଅର୍ଥଶାସ୍ତ୍ର",
+        "ଅଷ୍ଟାଧ୍ୟାୟୀ"
+      ],
+      "answerIndex": 2,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "authored",
+      "answerChangedFromSource": false,
+      "verificationNote": "TB p.106: କୌଟିଲ୍ୟଙ୍କ ଅର୍ଥଶାସ୍ତ୍ରରେ ଖାଉଟି ସୁରକ୍ଷା ବିଷୟରେ ଧାରଣା ମିଳେ।"
+    },
+    {
+      "id": "econ-ch2-l2-khauti-q11",
+      "num": 11,
+      "question": "ଆଧୁନିକ ଯୁଗରେ ଦ୍ୱିତୀୟ ବିଶ୍ୱଯୁଦ୍ଧ ପରେ ପ୍ରଥମେ କେଉଁ ଦେଶରେ ଖାଉଟି ଆନ୍ଦୋଳନ ଆରମ୍ଭ ହୋଇଥିଲା ?",
+      "options": [
+        "ଭାରତ",
+        "ଇଂଲଣ୍ଡ",
+        "ଜାପାନ",
+        "ଜର୍ମାନୀ"
+      ],
+      "answerIndex": 1,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "authored",
+      "answerChangedFromSource": false,
+      "verificationNote": "TB p.106 ଓ PP p.923: ଦ୍ୱିତୀୟ ବିଶ୍ୱଯୁଦ୍ଧ ପରେ ଇଂଲଣ୍ଡରେ ପ୍ରଥମ ଖାଉଟି ଆନ୍ଦୋଳନ ମୁଣ୍ଡ ଟେକିଥିଲା।"
+    },
+    {
+      "id": "econ-ch2-l2-khauti-q12",
+      "num": 12,
+      "question": "କେତେ ମସିହାରେ ଯୁକ୍ତରାଷ୍ଟ୍ର ଆମେରିକାରେ ଖାଉଟିମାନଙ୍କ ଅଧିକାର ସମ୍ବନ୍ଧରେ ପ୍ରଥମ ଇସ୍ତାହାର ପ୍ରକାଶ ପାଇଥିଲା ?",
+      "options": [
+        "1951",
+        "1955",
+        "1962",
+        "1986"
+      ],
+      "answerIndex": 2,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "authored",
+      "answerChangedFromSource": false,
+      "verificationNote": "TB p.106 ଓ PP p.923: 1962 ମସିହାରେ ଯୁକ୍ତରାଷ୍ଟ୍ର ଆମେରିକାରେ ପ୍ରଥମ ଖାଉଟି ଅଧିକାର ଇସ୍ତାହାର ପ୍ରକାଶ ପାଇଥିଲା।"
+    },
+    {
+      "id": "econ-ch2-l2-khauti-q13",
+      "num": 13,
+      "question": "ଖାଉଟି ମଞ୍ଚ ଓ ଖାଉଟି ଆନ୍ଦୋଳନର ଜନକ (ଜନ୍ମଦାତା) କିଏ ?",
+      "options": [
+        "ଆଡାମ୍ ସ୍ମିଥ୍",
+        "କାର୍ଲ ମାର୍କ୍ସ",
+        "ଜନ୍ ମେନାର୍ଡ କେନ୍ସ",
+        "ରାଲ୍ଫ୍ ନାଦର"
+      ],
+      "answerIndex": 3,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "authored",
+      "answerChangedFromSource": false,
+      "verificationNote": "TB p.106 ଓ PP p.923: ରାଲ୍ଫ୍ ନାଦରଙ୍କୁ ଖାଉଟି ଆନ୍ଦୋଳନର ଜନ୍ମଦାତା କୁହାଯାଏ।"
+    },
+    {
+      "id": "econ-ch2-l2-khauti-q14",
+      "num": 14,
+      "question": "ପ୍ରତିବର୍ଷ କେଉଁ ତାରିଖକୁ ‘ବିଶ୍ୱ ଖାଉଟି ଅଧିକାର ଦିବସ’ ରୂପେ ପାଳନ କରାଯାଏ ?",
+      "options": [
+        "ମାର୍ଚ୍ଚ 15",
+        "ଡିସେମ୍ବର 24",
+        "ଜୁନ୍ 5",
+        "ଜାନୁଆରୀ 26"
+      ],
+      "answerIndex": 0,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "authored",
+      "answerChangedFromSource": false,
+      "verificationNote": "TB p.106 ଓ PP p.924: ପ୍ରତିବର୍ଷ ମାର୍ଚ୍ଚ 15 ତାରିଖ ବିଶ୍ୱ ଖାଉଟି ଅଧିକାର ଦିବସ।"
+    },
+    {
+      "id": "econ-ch2-l2-khauti-q15",
+      "num": 15,
+      "question": "ଆମ ଦେଶରେ କେଉଁ ତାରିଖକୁ ‘ଜାତୀୟ ଉପଭୋକ୍ତା ଦିବସ’ ବା ‘ଜାତୀୟ ଖାଉଟି ଦିବସ’ ଭାବେ ପାଳନ କରାଯାଏ ?",
+      "options": [
+        "ମାର୍ଚ୍ଚ 15",
+        "ଅକ୍ଟୋବର 2",
+        "ଡିସେମ୍ବର 24",
+        "ନଭେମ୍ବର 14"
+      ],
+      "answerIndex": 2,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "authored",
+      "answerChangedFromSource": false,
+      "verificationNote": "TB p.107 ଓ PP p.924: 1986 ମସିହା ଡିସେମ୍ବର 24 ତାରିଖରେ ଖାଉଟି ସୁରକ୍ଷା ଆଇନ ସ୍ୱୀକୃତି ଲାଭ କରିଥିଲା।"
+    },
+    {
+      "id": "econ-ch2-l2-khauti-q16",
+      "num": 16,
+      "question": "ଭାରତର ପାର୍ଲାମେଣ୍ଟରେ ଖାଉଟି ସୁରକ୍ଷା ଆଇନ (COPRA) ପ୍ରଥମ ଥର ପାଇଁ କେତେ ମସିହାରେ ସ୍ୱୀକୃତି ଲାଭ କରିଥିଲା ?",
+      "options": [
+        "1962",
+        "1986",
+        "1991",
+        "1995"
+      ],
+      "answerIndex": 1,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "authored",
+      "answerChangedFromSource": false,
+      "verificationNote": "TB p.107 ଓ PP p.924: 1986 ମସିହା ଡିସେମ୍ବର 24 ତାରିଖରେ COPRA ସ୍ୱୀକୃତି ଲାଭ କରିଥିଲା।"
+    },
+    {
+      "id": "econ-ch2-l2-khauti-q17",
+      "num": 17,
+      "question": "ଖାଉଟିମାନଙ୍କ ସୁରକ୍ଷା ନିମନ୍ତେ ଆମ ଦେଶରେ କେତେ ସ୍ତରୀୟ ଖାଉଟି ଅଦାଲତ (ବିବାଦୀୟ ପ୍ରତିବିଧାନ ସଂସ୍ଥା) ସ୍ଥାପନ କରାଯାଇଛି ?",
+      "options": [
+        "ଏକ ସ୍ତରୀୟ",
+        "ଦ୍ୱିସ୍ତରୀୟ",
+        "ଚତୁଃସ୍ତରୀୟ",
+        "ତ୍ରିସ୍ତରୀୟ"
+      ],
+      "answerIndex": 3,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "authored",
+      "answerChangedFromSource": false,
+      "verificationNote": "TB p.106–107: ଜିଲ୍ଲା ସ୍ତର, ରାଜ୍ୟ ସ୍ତର ଓ ଜାତୀୟ ସ୍ତର — ତ୍ରିସ୍ତରୀୟ ଖାଉଟି ଅଦାଲତ।"
+    },
+    {
+      "id": "econ-ch2-l2-khauti-q18",
+      "num": 18,
+      "question": "ଜିଲ୍ଲା ସ୍ତରରେ କାର୍ଯ୍ୟ କରୁଥିବା ଖାଉଟି ଅଦାଲତକୁ କ’ଣ କୁହାଯାଏ ?",
+      "options": [
+        "ଜିଲ୍ଲା ବିଚାର ମଞ୍ଚ",
+        "ଜିଲ୍ଲା ଦୌରା ଜଜ୍",
+        "ରାଜ୍ୟ ଖାଉଟି କମିଶନ",
+        "ଜାତୀୟ ଖାଉଟି କମିଶନ"
+      ],
+      "answerIndex": 0,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "authored",
+      "answerChangedFromSource": false,
+      "verificationNote": "TB p.107: ଜିଲ୍ଲା ସ୍ତରରେ କାର୍ଯ୍ୟ କରୁଥିବା ଖାଉଟି ଅଦାଲତକୁ ଜିଲ୍ଲା ବିଚାର ମଞ୍ଚ (District Forum) କୁହାଯାଏ।"
+    },
+    {
+      "id": "econ-ch2-l2-khauti-q19",
+      "num": 19,
+      "question": "ଆମ ରାଜ୍ୟ ଓଡ଼ିଶାରେ ‘ରାଜ୍ୟ ଖାଉଟି କମିଶନ’ର ମୁଖ୍ୟ କାର୍ଯ୍ୟାଳୟ କେଉଁଠାରେ ଅବସ୍ଥିତ ?",
+      "options": [
+        "କଟକ",
+        "ସମ୍ବଲପୁର",
+        "ଭୁବନେଶ୍ୱର",
+        "ପୁରୀ"
+      ],
+      "answerIndex": 2,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "authored",
+      "answerChangedFromSource": false,
+      "verificationNote": "TB p.107 ଓ PP p.925: ଓଡ଼ିଶାର ରାଜ୍ୟ ଖାଉଟି କମିଶନ ଭୁବନେଶ୍ୱରଠାରେ ଅବସ୍ଥିତ।"
+    },
+    {
+      "id": "econ-ch2-l2-khauti-q20",
+      "num": 20,
+      "question": "ଭାରତରେ ‘ଜାତୀୟ ଖାଉଟି କମିଶନ’ର ମୁଖ୍ୟ କାର୍ଯ୍ୟାଳୟ କେଉଁଠାରେ ଅବସ୍ଥିତ ?",
+      "options": [
+        "ମୁମ୍ବାଇ",
+        "ଦିଲ୍ଲୀ",
+        "କଲିକତା",
+        "ଚେନ୍ନାଇ"
+      ],
+      "answerIndex": 1,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "authored",
+      "answerChangedFromSource": false,
+      "verificationNote": "TB p.107 ଓ PP p.923: ଜାତୀୟ ସ୍ତରର ଖାଉଟି କମିଶନର କାର୍ଯ୍ୟାଳୟ ଦିଲ୍ଲୀଠାରେ ଅବସ୍ଥିତ।"
+    },
+    {
+      "id": "econ-ch2-l2-khauti-q21",
+      "num": 21,
+      "question": "ପାଠ୍ୟପୁସ୍ତକ ଅନୁଯାୟୀ ଖାଉଟି ବିବାଦୀୟ ପ୍ରତିବିଧାନ ସଂସ୍ଥାଗୁଡ଼ିକ ଖାଉଟି ଅଭିଯୋଗର ଶୁଣାଣି କେତେ ସମୟ ମଧ୍ୟରେ ଦେବାର ବ୍ୟବସ୍ଥା ଅଛି ?",
+      "options": [
+        "ଏକ ମାସ",
+        "ଦୁଇ ମାସ",
+        "ଛଅ ମାସ",
+        "ତିନି ମାସ"
+      ],
+      "answerIndex": 3,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "authored",
+      "answerChangedFromSource": false,
+      "verificationNote": "TB p.107 ଓ PP p.924: ଅଭିଯୋଗର ଶୁଣାଣି ଓ ବିଚାର ତିନି ମାସ ମଧ୍ୟରେ ଦେବାର ବ୍ୟବସ୍ଥା ଅଛି।"
+    },
+    {
+      "id": "econ-ch2-l2-khauti-q22",
+      "num": 22,
+      "question": "କୌଣସି ଦ୍ରବ୍ୟ ବା ସେବା କ୍ରୟ କରିବା ସମୟରେ ଖାଉଟିଙ୍କର ସବୁଠାରୁ ଗୁରୁତ୍ୱପୂର୍ଣ୍ଣ କର୍ତ୍ତବ୍ୟ କ’ଣ ?",
+      "options": [
+        "ଦେୟ ପ୍ରାପ୍ତି ରସିଦ (ବିଲ୍) ମାଗିବା",
+        "ଅଧିକ ଦାମ ଦେବା",
+        "ନକଲି ଦ୍ରବ୍ୟ କିଣିବା",
+        "ଦୋକାନୀ ସହ ଝଗଡ଼ା କରିବା"
+      ],
+      "answerIndex": 0,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "authored",
+      "answerChangedFromSource": false,
+      "verificationNote": "TB p.106 ଓ PP p.925: ଦ୍ରବ୍ୟ କ୍ରୟ ସମୟରେ ଦେୟ ପ୍ରାପ୍ତି ରସିଦ ମାଗିବା ଖାଉଟିଙ୍କର ମୁଖ୍ୟ କର୍ତ୍ତବ୍ୟ।"
+    },
+    {
+      "id": "econ-ch2-l2-khauti-q23",
+      "num": 23,
+      "question": "ବ୍ୟବସାୟୀମାନଙ୍କ ଶୋଷଣ ବିରୁଦ୍ଧରେ ଖାଉଟିମାନେ କେଉଁ ସଂଗଠନ ଜରିଆରେ ନିଜର ଦାବି ଉପସ୍ଥାପନ କରିବା ଉଚିତ୍ ?",
+      "options": [
+        "ବ୍ୟବସାୟୀ ସଂଘ",
+        "ରାଜନୈତିକ ଦଳ",
+        "ଖାଉଟି ମଞ୍ଚ ବା ଖାଉଟି ସଂଗଠନ",
+        "ବ୍ୟାଙ୍କ ସଂଘ"
+      ],
+      "answerIndex": 2,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "authored",
+      "answerChangedFromSource": false,
+      "verificationNote": "TB p.106 ଓ PP p.924: ଖାଉଟି ମଞ୍ଚ ବା ଖାଉଟି ସଂଗଠନ ଜରିଆରେ ଶୋଷଣ ବିରୁଦ୍ଧରେ ସ୍ୱର ଉତ୍ତୋଳନ କରାଯାଏ।"
+    },
+    {
+      "id": "econ-ch2-l2-khauti-q24",
+      "num": 24,
+      "question": "ଖାଉଟିଙ୍କୁ ଶୋଷଣରୁ ବଞ୍ଚାଇବା ପାଇଁ କିଏ ଆଇନ ପ୍ରଣୟନ ଓ ତଦାରଖ ପଦକ୍ଷେପ ନିଅନ୍ତି ?",
+      "options": [
+        "ପୋଲିସ",
+        "ସରକାର",
+        "ବିଜ୍ଞାପନଦାତା",
+        "କଳାବଜାରୀ"
+      ],
+      "answerIndex": 1,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "authored",
+      "answerChangedFromSource": false,
+      "verificationNote": "TB p.106 ଓ Model Set 3 Q24 (p-132): ଖାଉଟି ସୁରକ୍ଷା ଆଇନ ପ୍ରଣୟନ ଓ ପ୍ରୟୋଗ ସରକାର କରନ୍ତି।"
+    },
+    {
+      "id": "econ-ch2-l2-khauti-q25",
+      "num": 25,
+      "question": "ଟେଲିଭିଜନ, କମ୍ପ୍ୟୁଟର, ଫ୍ରିଜ୍ ଓ ମୋବାଇଲ୍ ଫୋନ୍ ଭଳି ଆରାମଦାୟକ ଦ୍ରବ୍ୟ କ୍ଷେତ୍ରରେ ଖାଉଟିମାନେ ପ୍ରାୟତଃ କେଉଁ ଅସୁବିଧାର ସମ୍ମୁଖୀନ ହୁଅନ୍ତି ?",
+      "options": [
+        "ବିକ୍ରି ପରବର୍ତ୍ତୀ ଅସହଯୋଗ ଓ ଅତୃପ୍ତିକର ସେବା",
+        "କମ୍ ବିଜ୍ଞାପନ",
+        "ଅଧିକ ରସିଦ ମିଳିବା",
+        "ଅତ୍ୟଧିକ ସରକାରୀ ନିୟନ୍ତ୍ରଣ"
+      ],
+      "answerIndex": 0,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "authored",
+      "answerChangedFromSource": false,
+      "verificationNote": "TB p.105 ଓ PP p.923: ବିକ୍ରେତାମାନେ ପ୍ରତିଶ୍ରୁତି ଅନୁଯାୟୀ ବିକ୍ରି ପରବର୍ତ୍ତୀ ସେବା ଯୋଗାଇ ଦିଅନ୍ତି ନାହିଁ।"
+    }
+  ]
+}

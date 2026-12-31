@@ -1,0 +1,657 @@
+{
+  "id": "geo-ch1-l2-bhusambala",
+  "number": 2,
+  "chapterNum": 1,
+  "lessonNum": 2,
+  "titleOdia": "ଭୂସମ୍ବଳ",
+  "titleEn": "Land Resources",
+  "categoryKey": "geography",
+  "categoryOdia": "ଭୂଗୋଳ",
+  "chapterLabelOdia": "ପ୍ରଥମ ଅଧ୍ୟାୟ (ଦ୍ଵିତୀୟ ପାଠ)",
+  "authorOdia": "ପ୍ରଥମ ଅଧ୍ୟାୟ (ଦ୍ଵିତୀୟ ପାଠ) · PP 872–874",
+  "sheetTab": "Geo - Land Resources",
+  "chapterPath": "chapters/geo-ch1-l2-bhusambala/",
+  "chapterUrl": "https://imroshanbarik.github.io/class10-geo-econ-mcq-tests/chapters/geo-ch1-l2-bhusambala/",
+  "timerMinutes": 37,
+  "youtubeVideoId": "",
+  "youtubeUrl": "https://www.youtube.com/@roshanbarik",
+  "youtubeTitle": "ଭୂସମ୍ବଳ (Land Resources) — 37 Verified MCQs",
+  "questionCount": 37,
+  "stats": {
+    "fixedFromSource": 13,
+    "answerChangedFromSource": 6,
+    "answerFilledFromTextbook": 0,
+    "authoredFromTextbook": 0
+  },
+  "questions": [
+    {
+      "id": "geo-ch1-l2-bhusambala-q1",
+      "num": 1,
+      "question": "ଭାରତର ମୂଳ ଭୂଖଣ୍ଡଟି କେତେ ଡିଗ୍ରୀ ସମାକ୍ଷରେଖା ମଧ୍ୟରେ ଅବସ୍ଥିତ ?",
+      "options": [
+        "୮°୪’ଉ - ୩୭°୬’ଉ",
+        "୮°୪’ଉ - ୩୬°୮’ଉ",
+        "୮°୪’ଉ - ୩୭°୬’ଦ",
+        "୮°୪’ଦ - ୩୭°୬’ଉ"
+      ],
+      "answerIndex": 0,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "କ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Cleaned missing degree/prime punctuation in PP options (8°4'N to 37°6'N)."
+    },
+    {
+      "id": "geo-ch1-l2-bhusambala-q2",
+      "num": 2,
+      "question": "ଭାରତର ମୂଳ ଭୂଖଣ୍ଡ ________ ଉତ୍ତର ଓ ________ ଉତ୍ତର ଅକ୍ଷାଂଶ ମଧ୍ୟରେ ଅବସ୍ଥିତ ।",
+      "options": [
+        "୬୮° ୭’ପୂର୍ବ, ୯୭° ୨୫’ପୂର୍ବ ଦ୍ରାଘିମା",
+        "୮° ୪’ଉ, ୩୭° ୬’ଉ. ଅକ୍ଷାଂଶ",
+        "୮° ୪’ଉ - ୬° ୬’ଦ",
+        "୮° ୪’ଦ - ୬° ୬’ଉ"
+      ],
+      "answerIndex": 1,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଖ",
+      "answerChangedFromSource": false,
+      "verificationNote": ""
+    },
+    {
+      "id": "geo-ch1-l2-bhusambala-q3",
+      "num": 3,
+      "question": "ଭାରତର ମୂଳ ଭୂ-ଖଣ୍ଡର ଦକ୍ଷିଣତମ ସ୍ଥାନ କେଉଁ ରାଜ୍ୟରେ ଅବସ୍ଥିତ ?",
+      "options": [
+        "କେରଳ",
+        "ତାମିଲନାଡ଼ୁ",
+        "କର୍ଣ୍ଣାଟକ",
+        "ଆନ୍ଧ୍ରପ୍ରଦେଶ"
+      ],
+      "answerIndex": 1,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଖ",
+      "answerChangedFromSource": false,
+      "verificationNote": ""
+    },
+    {
+      "id": "geo-ch1-l2-bhusambala-q4",
+      "num": 4,
+      "question": "ଇନ୍ଦିରା ପଏଣ୍ଟ କେଉଁ ଦ୍ଵୀପରେ ଅବସ୍ଥିତ ?",
+      "options": [
+        "ଆଣ୍ଡାମାନ",
+        "ପିତଲି",
+        "ଲାକ୍ଷାଦ୍ଵୀପ",
+        "ନିକୋବର"
+      ],
+      "answerIndex": 3,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଘ",
+      "answerChangedFromSource": false,
+      "verificationNote": ""
+    },
+    {
+      "id": "geo-ch1-l2-bhusambala-q5",
+      "num": 5,
+      "question": "ପିଗ୍‌ମେଲିଅନ କାହାର ପୂର୍ବ ନାମ ?",
+      "options": [
+        "ଗୁହାରମୋତି",
+        "ଗିଲଗିଟ୍",
+        "ଇନ୍ଦିରା ପଏଣ୍ଟ",
+        "କନ୍ୟାକୁମାରୀ"
+      ],
+      "answerIndex": 2,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଗ",
+      "answerChangedFromSource": false,
+      "verificationNote": ""
+    },
+    {
+      "id": "geo-ch1-l2-bhusambala-q6",
+      "num": 6,
+      "question": "ଭାରତର ମୂଳ ଭୂଖଣ୍ଡର ଦକ୍ଷିଣତମ ସ୍ଥାନ କିଏ ?",
+      "options": [
+        "ଇନ୍ଦିରାକଲ୍",
+        "ଇନ୍ଦିରା ପଏଣ୍ଟ",
+        "ରାମେଶ୍ଵରମ୍",
+        "କନ୍ୟାକୁମାରୀ"
+      ],
+      "answerIndex": 3,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଘ",
+      "answerChangedFromSource": false,
+      "verificationNote": ""
+    },
+    {
+      "id": "geo-ch1-l2-bhusambala-q7",
+      "num": 7,
+      "question": "ଭାରତର ପୂର୍ବସୀମା କିଏ ନିର୍ଦ୍ଧାରଣ କରୁଛି ?",
+      "options": [
+        "ଆଉଁ",
+        "କିବିଥୁ",
+        "ଇଟାନଗର",
+        "ଟାଙ୍ଗଲଙ୍ଗ"
+      ],
+      "answerIndex": 1,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଖ",
+      "answerChangedFromSource": false,
+      "verificationNote": ""
+    },
+    {
+      "id": "geo-ch1-l2-bhusambala-q8",
+      "num": 8,
+      "question": "କେଉଁଠାରେ ଆରବ ସାଗର, ବଙ୍ଗୋପସାଗର ଓ ଭାରତ ମହାସାଗର ମିଳିତ ହୋଇଛନ୍ତି ?",
+      "options": [
+        "କନ୍ୟାକୁମାରୀ",
+        "ରାମେଶ୍ଵରମ୍",
+        "ତିରୁଅନନ୍ତପୁରମ୍",
+        "କୋଚି"
+      ],
+      "answerIndex": 0,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "କ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Cleaned minor spelling variants in distractors ('ଥୁରୁଅନନ୍ତପୁରମ୍' -> 'ତିରୁଅନନ୍ତପୁରମ୍', 'କୋନ' -> 'କୋଚି')."
+    },
+    {
+      "id": "geo-ch1-l2-bhusambala-q9",
+      "num": 9,
+      "question": "ଇନ୍ଦିରା ପଏଣ୍ଟ କେଉଁ ସମାକ୍ଷରେଖାରେ ଅବସ୍ଥିତ ?",
+      "options": [
+        "୮°୪’ଉ",
+        "୬୩°୦’ଉ",
+        "୩୭°୬’ଉ",
+        "୬°୪୫’ଉ"
+      ],
+      "answerIndex": 3,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଘ",
+      "answerChangedFromSource": false,
+      "verificationNote": ""
+    },
+    {
+      "id": "geo-ch1-l2-bhusambala-q10",
+      "num": 10,
+      "question": "କେଉଁ ସମାକ୍ଷ ରେଖାଟି ଭାରତକୁ ସମାନ ଦୁଇ ଭାଗରେ ବିଭକ୍ତ କରୁଅଛି ?",
+      "options": [
+        "୨୩°୩୦’ଉ",
+        "୩୩°୩୦’ଉ",
+        "୧୨°୩୦’ଉ",
+        "୬୨°୩୦’ଉ"
+      ],
+      "answerIndex": 0,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "ଖ",
+      "answerChangedFromSource": true,
+      "verificationNote": "PP Answer Sheet wrongly printed ଖ (33°30'N). The Tropic of Cancer (23°30'N = କ) divides India into two equal halves."
+    },
+    {
+      "id": "geo-ch1-l2-bhusambala-q11",
+      "num": 11,
+      "question": "ଭାରତର ସମୁଦାୟ ଆୟତନ କେତେ ବର୍ଗ କିଲୋମିଟର ?",
+      "options": [
+        "୩.୨୮ ହଜାର",
+        "୩.୨୮ ଲକ୍ଷ",
+        "୩.୨୮ ନିୟୁତ",
+        "୩.୨୮ କୋଟି"
+      ],
+      "answerIndex": 2,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଗ",
+      "answerChangedFromSource": false,
+      "verificationNote": ""
+    },
+    {
+      "id": "geo-ch1-l2-bhusambala-q12",
+      "num": 12,
+      "question": "ଭାରତର ସମୁଦାୟ ଆୟତନ ପୃଥିବୀର ସମୁଦାୟ ଆୟତନର ପ୍ରାୟ ଶତକଡ଼ା କେତେ ଭାଗ ?",
+      "options": [
+        "୪.୨",
+        "୬.୮",
+        "୫.୩",
+        "୨.୪"
+      ],
+      "answerIndex": 3,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଘ",
+      "answerChangedFromSource": false,
+      "verificationNote": ""
+    },
+    {
+      "id": "geo-ch1-l2-bhusambala-q13",
+      "num": 13,
+      "question": "ଆକାର ଅନୁସାରେ ଭାରତ ସମଗ୍ର ପୃଥିବୀରେ କେଉଁ ସ୍ଥାନରେ ଅଛି ?",
+      "options": [
+        "ତୃତୀୟ",
+        "ପଞ୍ଚମ",
+        "ସପ୍ତମ",
+        "ନବମ"
+      ],
+      "answerIndex": 2,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଗ",
+      "answerChangedFromSource": false,
+      "verificationNote": ""
+    },
+    {
+      "id": "geo-ch1-l2-bhusambala-q14",
+      "num": 14,
+      "question": "ଭାରତର ସ୍ଥଳ ଭାଗର ସୀମା ରେଖା ପ୍ରାୟ କେତେ କିଲୋମିଟର ?",
+      "options": [
+        "୧୫,୨୦୦",
+        "୮,୧୯୫",
+        "୬,୧୦୦",
+        "୯,୫୩୦"
+      ],
+      "answerIndex": 0,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "କ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Cleaned extra trailing zero in PP distractor ଘ ('୯, ୫୩୦୦' -> '୯,୫୩୦')."
+    },
+    {
+      "id": "geo-ch1-l2-bhusambala-q15",
+      "num": 15,
+      "question": "ଭାରତର ମୂଳ ଭୂ-ଖଣ୍ଡ, ଆଣ୍ଡାମାନ ଓ ନିକୋବର ଏବଂ ଲାକ୍ଷାଦ୍ଵୀପ ପୁଞ୍ଜକୁ ମିଶାଇ ଉପକୂଳ ରେଖା ପ୍ରାୟ କେତେ କିଲୋମିଟର ?",
+      "options": [
+        "୬,୧୦୦",
+        "୫,୬୨୫",
+        "୭,୫୧୬",
+        "୮,୧୯୫"
+      ],
+      "answerIndex": 2,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "ଘ",
+      "answerChangedFromSource": true,
+      "verificationNote": "PP printed ଗ as '୭,୨୯୫' and key as ଘ ('୮,୧୯୫'), both factually incorrect. India's total coastline including A&N and Lakshadweep is 7,516.6 km (~୭,୫୧୬ km). Fixed option ଗ and answer to ଗ."
+    },
+    {
+      "id": "geo-ch1-l2-bhusambala-q16",
+      "num": 16,
+      "question": "ଭାରତୀୟ ମୂଳ ଭୂଖଣ୍ଡର ଉପକୂଳ ରେଖା ପ୍ରାୟ କେତେ କିଲୋମିଟର ?",
+      "options": [
+        "୩,୧୦୦",
+        "୬,୧୦୦",
+        "୫,୧୦୦",
+        "୪,୧୦୦"
+      ],
+      "answerIndex": 1,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଖ",
+      "answerChangedFromSource": false,
+      "verificationNote": ""
+    },
+    {
+      "id": "geo-ch1-l2-bhusambala-q17",
+      "num": 17,
+      "question": "ବାଙ୍ଗଲାଦେଶ ଓ ମିଆଁମାର ଭାରତର କେଉଁ ଦିଗରେ ଅଛନ୍ତି ?",
+      "options": [
+        "ପୂର୍ବ",
+        "ପଶ୍ଚିମ",
+        "ଉତ୍ତର",
+        "ଦକ୍ଷିଣ"
+      ],
+      "answerIndex": 0,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "କ",
+      "answerChangedFromSource": false,
+      "verificationNote": ""
+    },
+    {
+      "id": "geo-ch1-l2-bhusambala-q18",
+      "num": 18,
+      "question": "କେଉଁଟି ଭାରତର ଉତ୍ତରରେ ଅବସ୍ଥିତ ଏକ ପଡ଼ୋଶୀ ରାଷ୍ଟ୍ର ନୁହେଁ ?",
+      "options": [
+        "ଚୀନ୍",
+        "ଭୁଟାନ୍",
+        "ନେପାଳ",
+        "ଆଫ୍‌ଗାନିସ୍ତାନ"
+      ],
+      "answerIndex": 3,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "ଘ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Fixed legacy font corruption in PP option ଘ ('ଆ‘ଗାନିସ୍ତାନ' -> 'ଆଫ୍‌ଗାନିସ୍ତାନ'). Afghanistan lies to the northwest."
+    },
+    {
+      "id": "geo-ch1-l2-bhusambala-q19",
+      "num": 19,
+      "question": "ଭାରତର ଉତ୍ତର-ଦକ୍ଷିଣ ବିସ୍ତାର କେତେ କିଲୋମିଟର ?",
+      "options": [
+        "୩,୧୦୫",
+        "୨,୮୪୪",
+        "୩,୨୧୪",
+        "୨,୯୧୫"
+      ],
+      "answerIndex": 2,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "ଖ",
+      "answerChangedFromSource": true,
+      "verificationNote": "PP Answer Sheet wrongly printed ଖ (2,844 km). India's North–South extent is 3,214 km (ଗ)."
+    },
+    {
+      "id": "geo-ch1-l2-bhusambala-q20",
+      "num": 20,
+      "question": "ଭାରତର ପୂର୍ବ-ପଶ୍ଚିମ ଦୂରତ୍ଵ ପ୍ରାୟ କେତେ କିଲୋମିଟର ?",
+      "options": [
+        "୨,୯୩୩",
+        "୨,୨୩୫",
+        "୨,୫୨୫",
+        "୨,୨୩୦"
+      ],
+      "answerIndex": 0,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "କ",
+      "answerChangedFromSource": false,
+      "verificationNote": ""
+    },
+    {
+      "id": "geo-ch1-l2-bhusambala-q21",
+      "num": 21,
+      "question": "ମଧ୍ୟମ ଉଚ୍ଚତା ବିଶିଷ୍ଟ ସମତଳ ଭୂମିକୁ କ’ଣ କୁହନ୍ତି ?",
+      "options": [
+        "ସମତଳ ଭୂମି",
+        "ମାଳ ଭୂମି",
+        "ପାର୍ବତ୍ୟ ଭୂମି",
+        "ମରୁଭୂମି"
+      ],
+      "answerIndex": 1,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଖ",
+      "answerChangedFromSource": false,
+      "verificationNote": ""
+    },
+    {
+      "id": "geo-ch1-l2-bhusambala-q22",
+      "num": 22,
+      "question": "ଭାରତର ସମୁଦାୟ ଭୂ-ସମ୍ବଳର ଆୟତନ କେତେ ବର୍ଗ କି.ମି. ?",
+      "options": [
+        "୨୫ ଲକ୍ଷ ୩୬ ହଜାର",
+        "୩୦ ଲକ୍ଷ ୬୮ ହଜାର",
+        "୩୨ ଲକ୍ଷ ୮୭ ହଜାର",
+        "୩୧ ଲକ୍ଷ ୪୬ ହଜାର"
+      ],
+      "answerIndex": 2,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "କ",
+      "answerChangedFromSource": true,
+      "verificationNote": "PP Answer Sheet wrongly printed କ. Per TB p.9, India's total land area is 32 lakh 87 thousand sq km (ଗ)."
+    },
+    {
+      "id": "geo-ch1-l2-bhusambala-q23",
+      "num": 23,
+      "question": "ଭାରତର ସମୁଦାୟ ଭୂ-ଭାଗର ଶତକଡ଼ା କେତେ ଭାଗ ସମତଳ ଭୂମି ?",
+      "options": [
+        "୫୦",
+        "୫୧",
+        "୪୩",
+        "୨୮"
+      ],
+      "answerIndex": 2,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଗ",
+      "answerChangedFromSource": false,
+      "verificationNote": ""
+    },
+    {
+      "id": "geo-ch1-l2-bhusambala-q24",
+      "num": 24,
+      "question": "ଭାରତର ମୋଟ ଭୂ-ସମ୍ବଳର ଶତକଡ଼ା କେତେ ଭାଗ ମାଳ ଭୂମି ?",
+      "options": [
+        "୨୬",
+        "୨୪",
+        "୨୫",
+        "୨୭"
+      ],
+      "answerIndex": 3,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "ଘ",
+      "answerChangedFromSource": false,
+      "verificationNote": "PP printed font-swapped digits in options କ/ଘ; verified 27% (୨୭) plateau area per TB p.9."
+    },
+    {
+      "id": "geo-ch1-l2-bhusambala-q25",
+      "num": 25,
+      "question": "ଖଣିଜ ସମ୍ବଳର ଗନ୍ତାଘର କିଏ ?",
+      "options": [
+        "ମାଳଭୂମି",
+        "ପାର୍ବତ୍ୟ ଭୂମି",
+        "ଅରଣ୍ୟ ଭୂମି",
+        "ଗୋଚର ଭୂମି"
+      ],
+      "answerIndex": 0,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "କ",
+      "answerChangedFromSource": false,
+      "verificationNote": ""
+    },
+    {
+      "id": "geo-ch1-l2-bhusambala-q26",
+      "num": 26,
+      "question": "ଭାରତର ସମୁଦାୟ ଭୂ-ଭାଗର ପ୍ରାୟ ଶତକଡ଼ା କେତେ ଭାଗରେ କୃଷିକାର୍ଯ୍ୟ କରାଯାଏ ?",
+      "options": [
+        "୫୨",
+        "୫୫",
+        "୬୧",
+        "୬୫"
+      ],
+      "answerIndex": 1,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଖ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Verified 55% per TB p.10."
+    },
+    {
+      "id": "geo-ch1-l2-bhusambala-q27",
+      "num": 27,
+      "question": "ଭୂ-ପ୍ରକୃତି, ମୃତ୍ତିକା, ଉଦ୍ଭିଦ, ଜଳବାୟୁ, ଖଣିଜ ପଦାର୍ଥ ଆଦି ଭୂ-ସମ୍ବଳ ବ୍ୟବହାରର କେଉଁ ଅବସ୍ଥା ?",
+      "options": [
+        "ପ୍ରାକୃତିକ",
+        "ରାସାୟନିକ",
+        "ମାନବୀୟ",
+        "ଜୈବିକ"
+      ],
+      "answerIndex": 0,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "କ",
+      "answerChangedFromSource": false,
+      "verificationNote": ""
+    },
+    {
+      "id": "geo-ch1-l2-bhusambala-q28",
+      "num": 28,
+      "question": "ପାଞ୍ଚ ବର୍ଷରୁ ଅଧିକ ସମୟ ଧରି ପଡ଼ିଆ ରହୁଥିବା ଭୂମିକୁ କ’ଣ କୁହନ୍ତି ?",
+      "options": [
+        "ଅଣ-କୃଷିଭୂମି",
+        "ପୁରୁଣା ପତିତ ଭୂମି",
+        "କୃଷିଯୋଗ୍ୟ ଅବ୍ୟବହୃତ ଭୂମି",
+        "ଖରଣ ଭୂମି"
+      ],
+      "answerIndex": 2,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଗ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Verified per TB p.10 (culturable waste land / 5+ years uncultivated)."
+    },
+    {
+      "id": "geo-ch1-l2-bhusambala-q29",
+      "num": 29,
+      "question": "ଜନସଂଖ୍ୟାର ଘନତ୍ଵ, ଶିକ୍ଷା, ବୈଷୟିକ ଜ୍ଞାନ, ପ୍ରୟୋଗାତ୍ମକ କୌଶଳ ଇତ୍ୟାଦି ଭୂ-ସମ୍ବଳ ବ୍ୟବହାରର କେଉଁ ଅବସ୍ଥା ?",
+      "options": [
+        "ସାଂସ୍କୃତିକ",
+        "ମାନବୀୟ",
+        "ରୂପାନ୍ତରିକ",
+        "ପ୍ରଶାସନିକ"
+      ],
+      "answerIndex": 1,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "ଖ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Fixed PP typo 'ପ୍ରୟୋଗତ୍ମକ' -> 'ପ୍ରୟୋଗାତ୍ମକ'."
+    },
+    {
+      "id": "geo-ch1-l2-bhusambala-q30",
+      "num": 30,
+      "question": "ଏକ ବର୍ଷରୁ ପାଞ୍ଚ ବର୍ଷ ପର୍ଯ୍ୟନ୍ତ କୃଷି କାର୍ଯ୍ୟ ହୋଇ ନଥିବା ଭୂମି କେଉଁ ବର୍ଗର ?",
+      "options": [
+        "ପୁରୁଣା ପତିତଭୂମି",
+        "ଚଳନ୍ତି ପତିତଭୂମି",
+        "ସ୍ଥାୟୀ ଗୋଚର",
+        "ଜଳସେଚିତ କୃଷି ଭୂମି"
+      ],
+      "answerIndex": 0,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "ଘ",
+      "answerChangedFromSource": true,
+      "verificationNote": "PP Answer Sheet wrongly printed ଘ (ଜଳସେଚିତ କୃଷି ଭୂମି). Land uncultivated for 1–5 years is fallow land other than current fallow (ପୁରୁଣା ପତିତଭୂମି = କ) per TB p.10. Also fixed typo 'ସ୍ଥାୟ1' -> 'ସ୍ଥାୟୀ'."
+    },
+    {
+      "id": "geo-ch1-l2-bhusambala-q31",
+      "num": 31,
+      "question": "ଚଳନ୍ତି କୃଷିବର୍ଷ ବା ତା’ଠାରୁ କମ୍ ସମୟ ଧରି କୃଷିକାର୍ଯ୍ୟ କରାଯାଇ ନଥିବା ଭୂମିକୁ କ’ଣ କୁହନ୍ତି ?",
+      "options": [
+        "ଚଳନ୍ତି ପତିତଭୂମି",
+        "ଚଳନ୍ତି ଖରଣଭୂମି",
+        "ଚଳନ୍ତି ଗୋଚରଭୂମି",
+        "ଚଳନ୍ତି ଶସ୍ୟଭୂମି"
+      ],
+      "answerIndex": 0,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "କ",
+      "answerChangedFromSource": false,
+      "verificationNote": ""
+    },
+    {
+      "id": "geo-ch1-l2-bhusambala-q32",
+      "num": 32,
+      "question": "ଭାରତରେ ବ୍ୟବହୃତ ମୋଟ ଚାଷ ଜମିର ଆୟତନ କେତେ ନିୟୁତ ହେକ୍ଟର ?",
+      "options": [
+        "୪୮.୫୧",
+        "୧୮୯.୭୪",
+        "୧୪୧",
+        "୮୦.୬୦"
+      ],
+      "answerIndex": 1,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "ଗ",
+      "answerChangedFromSource": true,
+      "verificationNote": "PP Answer Sheet printed ଗ (141 Mha, which is Net Sown Area). For Total Cropped/Agricultural Area (ମୋଟ ଚାଷ ଜମି), PP's own long answer p.875 gives 189.74 Mha (2018–19) and TB p.13 gives 187.56 Mha (2011–12). Fixed to ଖ (୧୮୯.୭୪)."
+    },
+    {
+      "id": "geo-ch1-l2-bhusambala-q33",
+      "num": 33,
+      "question": "ଆମ ଦେଶରେ ମୋଟ କୃଷିଭୂମି ମଧ୍ୟରୁ ଜଳସେଚିତ ଭୂମିର ଆୟତନ କେତେ ?",
+      "options": [
+        "୫୨ ହଜାର ହେକ୍ଟର",
+        "୬୮ ଲକ୍ଷ ହେକ୍ଟର",
+        "୨୦ କୋଟି ହେକ୍ଟର",
+        "୭୩ ନିୟୁତ ହେକ୍ଟର"
+      ],
+      "answerIndex": 3,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଘ",
+      "answerChangedFromSource": false,
+      "verificationNote": ""
+    },
+    {
+      "id": "geo-ch1-l2-bhusambala-q34",
+      "num": 34,
+      "question": "ଭାରତର ସମୁଦାୟ ଭୂମିର ଶତକଡ଼ା ପ୍ରାୟ କେତେ ଭାଗ ଅଞ୍ଚଳ ଅରଣ୍ୟ ଭୂମି ?",
+      "options": [
+        "୩୩",
+        "୨୪.୩୯",
+        "୩୧.୬",
+        "୪୩.୬"
+      ],
+      "answerIndex": 1,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଖ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Matches PP key (ISFR 2017 forest + tree cover = 24.39%). Note TB p.12 cites an older figure of 22.5%."
+    },
+    {
+      "id": "geo-ch1-l2-bhusambala-q35",
+      "num": 35,
+      "question": "ପାରିସ୍ଥିତିକ ସନ୍ତୁଳନ ରକ୍ଷା ପାଇଁ ଦେଶର ସମୁଦାୟ ଆୟତନର ଶତକଡ଼ା କେତେ ଭାଗ ଭୂମି ଅରଣ୍ୟ ପାଇଁ ସଂରକ୍ଷିତ ରହିବା ଆବଶ୍ୟକ ?",
+      "options": [
+        "୨୫",
+        "୨୬",
+        "୩୧",
+        "୩୩"
+      ],
+      "answerIndex": 3,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "ଘ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Fixed duplicate option label in PP ('କ) ୨୬' -> 'ଖ) ୨୬'). Verified 33% per TB p.12."
+    },
+    {
+      "id": "geo-ch1-l2-bhusambala-q36",
+      "num": 36,
+      "question": "ସମୁଦାୟ ଅରଣ୍ୟ ଭୂମିର ଶତକଡ଼ା କେତେ ଭାଗ ଅରଣ୍ୟ ପାର୍ବତ୍ୟ ଅଞ୍ଚଳରେ ରହିଲେ ପାରିସ୍ଥିତିକ ସନ୍ତୁଳନ ରକ୍ଷା କରାଯାଇପାରେ ?",
+      "options": [
+        "୬୦",
+        "୬୫",
+        "୨୧",
+        "୧୩"
+      ],
+      "answerIndex": 0,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "କ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Verified 60% per TB p.12."
+    },
+    {
+      "id": "geo-ch1-l2-bhusambala-q37",
+      "num": 37,
+      "question": "ମୋଟ ଅରଣ୍ୟ ଭୂମିର ଶତକଡ଼ା କେତେ ଭାଗ ଅରଣ୍ୟ ସମତଳ ଅଞ୍ଚଳରେ ରହିବା ଆବଶ୍ୟକ ?",
+      "options": [
+        "୧୫",
+        "୧୬",
+        "୨୦",
+        "୨୭"
+      ],
+      "answerIndex": 2,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଗ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Verified 20% per TB p.12. Note: PP Q44 was an exact word-for-word duplicate of Q43 and was omitted."
+    }
+  ]
+}

@@ -1,0 +1,878 @@
+{
+  "id": "geo-ch3-jala",
+  "number": 6,
+  "chapterNum": 3,
+  "lessonNum": 1,
+  "titleOdia": "ଜଳ ସମ୍ବଳ",
+  "titleEn": "Water Resources",
+  "categoryKey": "geography",
+  "categoryOdia": "ଭୂଗୋଳ",
+  "chapterLabelOdia": "ତୃତୀୟ ଅଧ୍ୟାୟ",
+  "authorOdia": "ତୃତୀୟ ଅଧ୍ୟାୟ · PP 892–895",
+  "sheetTab": "Geo - Water Resources",
+  "chapterPath": "chapters/geo-ch3-jala/",
+  "chapterUrl": "https://imroshanbarik.github.io/class10-geo-econ-mcq-tests/chapters/geo-ch3-jala/",
+  "timerMinutes": 50,
+  "youtubeVideoId": "",
+  "youtubeUrl": "https://www.youtube.com/@roshanbarik",
+  "youtubeTitle": "ଜଳ ସମ୍ବଳ (Water Resources) — 50 Verified MCQs",
+  "questionCount": 50,
+  "stats": {
+    "fixedFromSource": 23,
+    "answerChangedFromSource": 6,
+    "answerFilledFromTextbook": 4,
+    "authoredFromTextbook": 0
+  },
+  "questions": [
+    {
+      "id": "geo-ch3-jala-q1",
+      "num": 1,
+      "question": "କେତେ ମସିହା ସୁଦ୍ଧା ଭାରତର ଅନେକ ଭାଗ ଜଳ ସଙ୍କଟର ସମ୍ମୁଖୀନ ହେବାର ସମ୍ଭାବନା ରହିଛି ?",
+      "options": [
+        "୨୦୨୨",
+        "୨୦୨୬",
+        "୨୦୨୫",
+        "୨୦୦୬"
+      ],
+      "answerIndex": 2,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଗ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Matches TB p.40 (2025)."
+    },
+    {
+      "id": "geo-ch3-jala-q2",
+      "num": 2,
+      "question": "ପୃଥିବୀର ସମଗ୍ର ବୃଷ୍ଟିପାତର ଶତକଡ଼ା କେତେ ଭାଗ ଭାରତ ପାଇଥାଏ ?",
+      "options": [
+        "୨",
+        "୪",
+        "୧୦",
+        "୧"
+      ],
+      "answerIndex": 1,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "none",
+      "answerChangedFromSource": false,
+      "verificationNote": "PP Q2 answer was left blank on PP p.895; verified as (ଖ) ୪ per TB p.40 ('ଶତକଡ଼ା ମାତ୍ର 4 ଭାଗ ଭାରତ ପାଇଥାଏ')."
+    },
+    {
+      "id": "geo-ch3-jala-q3",
+      "num": 3,
+      "question": "ପୃଥିବୀ ପୃଷ୍ଠର ସମୁଦାୟ ଜଳର ଶତକଡ଼ା କେତେ ଭାଗ ମଧୁର ଜଳ ?",
+      "options": [
+        "୧୦",
+        "୫",
+        "୨",
+        "୩"
+      ],
+      "answerIndex": 3,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଘ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Matches TB p.40 ('ମାତ୍ର 3 ପ୍ରତିଶତ ମଧୁର ଜଳ')."
+    },
+    {
+      "id": "geo-ch3-jala-q4",
+      "num": 4,
+      "question": "ବାର୍ଷିକ ମୁଣ୍ଡପିଛା ମିଳୁଥିବା ଜଳର ପରିମାଣ ଅନୁସାରେ ପୃଥିବୀରେ ଭାରତର ସ୍ଥାନ କେତେ ?",
+      "options": [
+        "୩୩",
+        "୧୩୩",
+        "୧୦୦",
+        "୧୪୧"
+      ],
+      "answerIndex": 1,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଖ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Matches TB p.40 ('ଭାରତର ସ୍ଥାନ 133')."
+    },
+    {
+      "id": "geo-ch3-jala-q5",
+      "num": 5,
+      "question": "ମରୁଭୂମି ମଧ୍ୟରେ ଝର ଓ ତାର ଚାରିପାଖରେ ଖଜୁରୀ ଗଛ ଓ ଗୁଳ୍ମ ଆଦି ଦେଖାଯାଉଥିବା କ୍ଷୁଦ୍ର ଅଞ୍ଚଳକୁ କ’ଣ କୁହାଯାଏ ?",
+      "options": [
+        "ବରଖାନ",
+        "ବାଲୁକା ସ୍ତୂପ",
+        "ମରୁଦ୍ୟାନ",
+        "ମରୁଝର"
+      ],
+      "answerIndex": 2,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "ଗ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Fixed PP Q7 duplicate option label '(ଘ) ମରୁଦ୍ୟାନ' -> '(ଗ) ମରୁଦ୍ୟାନ'. Matches TB p.40 box."
+    },
+    {
+      "id": "geo-ch3-jala-q6",
+      "num": 6,
+      "question": "ନିମ୍ନୋକ୍ତ ମଧ୍ୟରୁ କେଉଁ ଫସଲଟି ମରୁଦ୍ୟାନରେ କରାଯାଇଥାଏ ?",
+      "options": [
+        "ଗହମ",
+        "କପା",
+        "ମକା",
+        "ଯଅ"
+      ],
+      "answerIndex": 0,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "କ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Fixed PP Q8 OCR typo 'ସଲଟି' -> 'ଫସଲଟି'. Matches TB p.40 box ('ବାଜରା ଓ ଗହମ ଆଦି ଚାଷ କରାଯାଏ')."
+    },
+    {
+      "id": "geo-ch3-jala-q7",
+      "num": 7,
+      "question": "କେଉଁ ଶାସନଙ୍କ ସମୟରେ ନଦୀବନ୍ଧ, ହ୍ରଦ ଏବଂ ଅନ୍ୟାନ୍ୟ ଜଳସେଚନ ବ୍ୟବସ୍ଥା ବିସ୍ତୃତ ଭାବେ ନିର୍ମିତ ହୋଇଥିଲା ?",
+      "options": [
+        "ଅଶୋକ",
+        "ଚନ୍ଦ୍ରଗୁପ୍ତ ମୌର୍ଯ୍ୟ",
+        "ପୃଥ୍ୱୀରାଜ ଚୌହାନ",
+        "ଆକବର"
+      ],
+      "answerIndex": 1,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "ଖ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Fixed PP Q10 duplicate option label '(ଗ) ଚନ୍ଦ୍ରଗୁପ୍ତ ମୌର୍ଯ୍ୟ' -> '(ଖ) ଚନ୍ଦ୍ରଗୁପ୍ତ ମୌର୍ଯ୍ୟ'. Matches TB p.43 box."
+    },
+    {
+      "id": "geo-ch3-jala-q8",
+      "num": 8,
+      "question": "ବିଖ୍ୟାତ ଭୋପାଳ ହ୍ରଦ କେବେ ଖୋଳା ହୋଇଥିଲା ?",
+      "options": [
+        "ଏକାଦଶ",
+        "ଦ୍ଵାଦଶ",
+        "ତ୍ରୟୋଦଶ",
+        "ଦଶମ"
+      ],
+      "answerIndex": 0,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "କ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Matches TB p.43 box (11th century)."
+    },
+    {
+      "id": "geo-ch3-jala-q9",
+      "num": 9,
+      "question": "କେଉଁ ଜଳସେଚନ ବ୍ୟବସ୍ଥାଟି ଅନ୍ୟ ତିନୋଟିଠାରୁ ଅଲଗା ?",
+      "options": [
+        "କଳିଙ୍ଗ – ଓଡ଼ିଶା",
+        "ନାଗାର୍ଜୁନ କୋଣ୍ଡା – ଆନ୍ଧ୍ରପ୍ରଦେଶ",
+        "ବେନୁର – ମଧ୍ୟପ୍ରଦେଶ",
+        "କୋହ୍ଲାପୁର – ମହାରାଷ୍ଟ୍ର"
+      ],
+      "answerIndex": 2,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "ଗ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Fixed PP Q12 typo 'ନାର୍ଗାର୍ଜୁନ' -> 'ନାଗାର୍ଜୁନ'. TB p.43 box places Benur in Karnataka, not MP."
+    },
+    {
+      "id": "geo-ch3-jala-q10",
+      "num": 10,
+      "question": "କେଉଁ ଶତାବ୍ଦୀରେ ଦିଲ୍ଲୀସ୍ଥିତ ହଜଖ୍ୟାସ ଜଳାଶୟ ନିର୍ମିତ ହୋଇଥିଲା ?",
+      "options": [
+        "ନବମ",
+        "ଚତୁର୍ଦ୍ଦଶ",
+        "ପଞ୍ଚଦଶ",
+        "ଷୋଡ଼ଶ"
+      ],
+      "answerIndex": 1,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଖ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Matches TB p.43 box (14th century, Iltutmish)."
+    },
+    {
+      "id": "geo-ch3-jala-q11",
+      "num": 11,
+      "question": "ବହୁମୁଖୀ ନଦୀବନ୍ଧ ଯୋଜନା ବିରୁଦ୍ଧରେ ଜନ ଅସନ୍ତୋଷର ପ୍ରଧାନ କାରଣଟି କ’ଣ ?",
+      "options": [
+        "କମ୍ କ୍ଷତିପୂରଣ",
+        "ବନ୍ୟାପ୍ଲାବନ",
+        "ବିସ୍ଥାପନ",
+        "ମୃତ୍ତିକା ଜଳମଗ୍ନ"
+      ],
+      "answerIndex": 2,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଗ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Matches TB p.45 ('ପ୍ରଧାନ କାରଣ ହେଲା ଯେ, ଏହାଦ୍ଵାରା ବହୁସଂଖ୍ୟାରେ ଜନସାଧାରଣ ବିସ୍ଥାପିତ ହୋଇଥା'ନ୍ତି')."
+    },
+    {
+      "id": "geo-ch3-jala-q12",
+      "num": 12,
+      "question": "ଦାମୋଦର ଉପତ୍ୟକା ଯୋଜନା ଦ୍ଵାରା କେଉଁ ଦୁଇଟି ରାଜ୍ୟ ଉପକୃତ ହେଉଛି ?",
+      "options": [
+        "ଝାଡ଼ଖଣ୍ଡ ଓ ପଶ୍ଚିମବଙ୍ଗ",
+        "ପଶ୍ଚିମବଙ୍ଗ ଓ ଛତିଶଗଡ଼",
+        "ବିହାର ଓ ଉତ୍ତରପ୍ରଦେଶ",
+        "ମଧ୍ୟପ୍ରଦେଶ ଓ ଉତ୍ତରପ୍ରଦେଶ"
+      ],
+      "answerIndex": 0,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "none",
+      "answerChangedFromSource": false,
+      "verificationNote": "PP Q16 answer key was blank on PP p.895; Damodar Valley Corporation serves Jharkhand & West Bengal."
+    },
+    {
+      "id": "geo-ch3-jala-q13",
+      "num": 13,
+      "question": "ଗୋବିନ୍ଦ ସାଗର ଜଳଭଣ୍ଡାର ନିମ୍ନୋକ୍ତ କେଉଁ ବହୁମୁଖୀ ଯୋଜନା ସହିତ ସଂପୃକ୍ତ ?",
+      "options": [
+        "ତୁଙ୍ଗଭଦ୍ରା",
+        "ଚମ୍ବଲ ଉପତ୍ୟକା",
+        "ମେଟୁର",
+        "ଭାକ୍ରାନଙ୍ଗଲ"
+      ],
+      "answerIndex": 3,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "ଘ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Removed stray word 'ରାଜ୍ୟ' from PP Q17 stem. Govind Sagar reservoir belongs to Bhakra-Nangal."
+    },
+    {
+      "id": "geo-ch3-jala-q14",
+      "num": 14,
+      "question": "ଭାକ୍ରାନଙ୍ଗଲ ଯୋଜନାଦ୍ଵାରା ନିମ୍ନୋକ୍ତ କେଉଁ ରାଜ୍ୟଟି ଉପକୃତ ହେଉନାହିଁ ?",
+      "options": [
+        "ପଞ୍ଜାବ",
+        "ଗୁଜୁରାଟ",
+        "ହରିୟାଣା",
+        "ହିମାଚଳ ପ୍ରଦେଶ"
+      ],
+      "answerIndex": 1,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଖ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Bhakra-Nangal benefits Punjab, Haryana, Rajasthan & Himachal Pradesh (not Gujarat)."
+    },
+    {
+      "id": "geo-ch3-jala-q15",
+      "num": 15,
+      "question": "କର୍ଣ୍ଣାଟକ ଓ ଆନ୍ଧ୍ରପ୍ରଦେଶ କେଉଁ ଯୋଜନା ଦ୍ଵାରା ଉପକୃତ ହେଉଛନ୍ତି ?",
+      "options": [
+        "ନାଗାର୍ଜୁନ ସାଗର",
+        "ତୁଙ୍ଗଭଦ୍ରା",
+        "କୋଏନା",
+        "କୋଶୀ"
+      ],
+      "answerIndex": 1,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଖ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Tungabhadra project serves Karnataka & Andhra Pradesh."
+    },
+    {
+      "id": "geo-ch3-jala-q16",
+      "num": 16,
+      "question": "ବିହାର ଓ ଝାଡ଼ଖଣ୍ଡ ରାଜ୍ୟଦ୍ଵୟ ନିମ୍ନୋକ୍ତ କେଉଁ ବହୁମୁଖୀ ଯୋଜନା ଦ୍ଵାରା ଉପକୃତ ହେଉଛନ୍ତି ?",
+      "options": [
+        "କୋଶୀ",
+        "ଚମ୍ବଲ ଉପତ୍ୟକା",
+        "ଇନ୍ଦିରାଗାନ୍ଧୀ କେନାଲ",
+        "କୋଏନା"
+      ],
+      "answerIndex": 0,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "କ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Among the given options, Kosi is the Bihar-region project (PP Q20)."
+    },
+    {
+      "id": "geo-ch3-jala-q17",
+      "num": 17,
+      "question": "କୃଷ୍ଣାନଦୀରେ କେଉଁ ନଦୀବନ୍ଧ ଯୋଜନା କାର୍ଯ୍ୟକାରୀ ହେଉଛି ?",
+      "options": [
+        "ତୁଙ୍ଗଭଦ୍ରା",
+        "ନାଗାର୍ଜୁନ ସାଗର",
+        "ଚମ୍ବଲ ଉପତ୍ୟକା",
+        "ରିହାନ୍ଦ"
+      ],
+      "answerIndex": 1,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "ଖ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Fixed PP Q22 option (ଘ) typo 'ରିହାବ୍' -> 'ରିହାନ୍ଦ' (Rihand)."
+    },
+    {
+      "id": "geo-ch3-jala-q18",
+      "num": 18,
+      "question": "ସର୍ଦାର ସରୋବର ଡ୍ୟାମ୍ କେଉଁ ନଦୀରେ ନିର୍ମିତ ?",
+      "options": [
+        "ଯମୁନା",
+        "ସାବରମତି",
+        "ପେରିଆର",
+        "ନର୍ମଦା"
+      ],
+      "answerIndex": 3,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଘ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Matches TB p.45 box (Narmada River)."
+    },
+    {
+      "id": "geo-ch3-jala-q19",
+      "num": 19,
+      "question": "ସତଲେଜ୍ ନଦୀରେ କେଉଁ ଯୋଜନାଟି କାର୍ଯ୍ୟକାରୀ ହେଉଛି ?",
+      "options": [
+        "ଭାକ୍ରାନଙ୍ଗଲ",
+        "ହୀରାକୁଦ",
+        "ନାଗାର୍ଜୁନ ସାଗର",
+        "ଦାମୋଦର ଉପତ୍ୟକା"
+      ],
+      "answerIndex": 0,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "କ",
+      "answerChangedFromSource": false,
+      "verificationNote": "PP Q24 accidentally copy-pasted Q25's movement options ('ଭୂ-ଦାନ', 'ଚାଷୀମୂଲିଆ', 'ନର୍ମଦା ବଂଚାଅ', 'ନଦୀସୁରକ୍ଷା'); replaced with dam project options per TB p.43 (Bhakra-Nangal on Sutlej River)."
+    },
+    {
+      "id": "geo-ch3-jala-q20",
+      "num": 20,
+      "question": "ସର୍ଦାର ସରୋବର ଡ୍ୟାମ୍ ସହ କେଉଁ ଆନ୍ଦୋଳନ ସଂଶ୍ଳିଷ୍ଟ ?",
+      "options": [
+        "ଭୂ-ଦାନ",
+        "ଚାଷୀମୂଲିଆ",
+        "ନର୍ମଦା ବଞ୍ଚାଅ",
+        "ନଦୀସୁରକ୍ଷା"
+      ],
+      "answerIndex": 2,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଗ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Matches TB p.45 box (Narmada Bachao Andolan)."
+    },
+    {
+      "id": "geo-ch3-jala-q21",
+      "num": 21,
+      "question": "ନଦୀବନ୍ଧ ଯୋଜନାଗୁଡ଼ିକୁ କିଏ 'ଆଧୁନିକ ଭାରତର ମନ୍ଦିର' ବୋଲି କହିଥିଲେ ?",
+      "options": [
+        "ସର୍ଦାର ପଟେଲ",
+        "ମହାତ୍ମା ଗାନ୍ଧୀ",
+        "ସୁନ୍ଦରଲାଲ ବହୁଗୁଣା",
+        "ଜବାହରଲାଲ ନେହେରୁ"
+      ],
+      "answerIndex": 3,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "କ",
+      "answerChangedFromSource": true,
+      "verificationNote": "PP Q27 printed wrong answer (କ) ସର୍ଦାର ପଟେଲ; corrected to (ଘ) ଜବାହରଲାଲ ନେହେରୁ per TB p.43."
+    },
+    {
+      "id": "geo-ch3-jala-q22",
+      "num": 22,
+      "question": "ନର୍ମଦା ଆନ୍ଦୋଳନ ପ୍ରଥମେ କେଉଁ ପାରିବେଶିକ ସମସ୍ୟାକୁ ଆଧାର କରି ସୂତ୍ରପାତ ହୋଇଥିଲା ?",
+      "options": [
+        "ବୃକ୍ଷ ଜଳମଗ୍ନ ହେବା",
+        "ଜନପଦ ଜଳମଗ୍ନ ହେବା",
+        "ଚାଷଜମି ଜଳମଗ୍ନ ହେବା",
+        "ଭୂମି ଜଳମଗ୍ନ ହେବା"
+      ],
+      "answerIndex": 0,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "ଘ",
+      "answerChangedFromSource": true,
+      "verificationNote": "PP Q28 printed wrong answer (ଘ) ଭୂମି ଜଳମଗ୍ନ ହେବା; corrected to (କ) ବୃକ୍ଷ ଜଳମଗ୍ନ ହେବା per TB p.45 box ('ଆରମ୍ଭରୁ ଏହି ଆନ୍ଦୋଳନ ଡ୍ୟାମ୍ ନିର୍ମାଣ ଦ୍ଵାରା ବୃକ୍ଷ ଜଳମଗ୍ନ ହେବାଭଳି ପାରିବେଶିକ ସମସ୍ୟାକୁ ଆଧାରକରି ସୂତ୍ରପାତ ହୋଇଥିଲା')."
+    },
+    {
+      "id": "geo-ch3-jala-q23",
+      "num": 23,
+      "question": "କେଉଁ ମସିହାରେ ଭାରତର ସମ୍ବିଧାନରେ ଜଳପ୍ରବାହକୁ ରାଜ୍ୟର ବିଷୟ ଭାବରେ ଗ୍ରହଣ କରାଯାଇଛି ?",
+      "options": [
+        "୧୯୫୨",
+        "୧୯୫୬",
+        "୧୯୫୦",
+        "୧୯୫୧"
+      ],
+      "answerIndex": 2,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଗ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Matches TB/PP p.897 summary (Constitution came into force in 1950 placing water on the State List) and PP Q29 key (ଗ)."
+    },
+    {
+      "id": "geo-ch3-jala-q24",
+      "num": 24,
+      "question": "ଜଳବିବାଦ ଆଇନ କେବେ ପ୍ରଣୀତ ହୋଇଥିଲା ?",
+      "options": [
+        "୧୯୫୫",
+        "୧୯୫୬",
+        "୧୯୬୧",
+        "୧୯୬୫"
+      ],
+      "answerIndex": 1,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "ଗ",
+      "answerChangedFromSource": true,
+      "verificationNote": "PP Q30 printed wrong answer (ଗ) ୧୯୬୧; corrected to (ଖ) ୧୯୫୬ (Inter-State River Water Disputes Act, 1956; also confirmed on PP p.897)."
+    },
+    {
+      "id": "geo-ch3-jala-q25",
+      "num": 25,
+      "question": "କର୍ଣ୍ଣାଟକ, କେରଳ ଓ ତାମିଲନାଡ଼ୁ ମଧ୍ୟରେ କେଉଁ ନଦୀକୁ ନେଇ ଜଳବିବାଦ ଦେଖାଦେଇଛି ?",
+      "options": [
+        "ଗୋଦାବରୀ",
+        "କୃଷ୍ଣା",
+        "ତାପ୍ତୀ",
+        "କାବେରୀ"
+      ],
+      "answerIndex": 3,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "ଗ",
+      "answerChangedFromSource": true,
+      "verificationNote": "PP Q31 printed wrong answer (ଗ) ତାପ୍ତୀ; corrected to (ଘ) କାବେରୀ (Cauvery water dispute involves Karnataka, Kerala, Tamil Nadu & Puducherry)."
+    },
+    {
+      "id": "geo-ch3-jala-q26",
+      "num": 26,
+      "question": "କେଉଁ ନଦୀକୁ ନେଇ ମହାରାଷ୍ଟ୍ର, କର୍ଣ୍ଣାଟକ ଓ ଆନ୍ଧ୍ରପ୍ରଦେଶ ମଧ୍ୟରେ ଜଳବିବାଦ ସୃଷ୍ଟି ହୋଇଛି ?",
+      "options": [
+        "କୃଷ୍ଣା",
+        "ନର୍ମଦା",
+        "ପେରିଆର",
+        "ରାବି"
+      ],
+      "answerIndex": 0,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "କ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Fixed PP Q32 typo 'ମ୍ନରେ' -> 'ମଧ୍ୟରେ'. Krishna River dispute."
+    },
+    {
+      "id": "geo-ch3-jala-q27",
+      "num": 27,
+      "question": "ପୋଲାଭରମ୍ (ଗୋଦାବରୀ) କୁ ନେଇ ନିମ୍ନୋକ୍ତ କେଉଁ ଦୁଇଟି ରାଜ୍ୟ ମଧ୍ୟରେ ଦ୍ଵନ୍ଦ୍ଵ ଦେଖାଦେଇଛି ?",
+      "options": [
+        "ତେଲେଙ୍ଗାନା ଓ ତାମିଲନାଡ଼ୁ",
+        "ଆନ୍ଧ୍ରପ୍ରଦେଶ ଓ ତେଲେଙ୍ଗାନା",
+        "ଓଡ଼ିଶା ଓ ଆନ୍ଧ୍ରପ୍ରଦେଶ",
+        "କର୍ଣ୍ଣାଟକ ଓ ତାମିଲନାଡ଼ୁ"
+      ],
+      "answerIndex": 2,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଗ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Core interstate dispute over Polavaram backwaters involves Odisha & Andhra Pradesh (also Telangana/Chhattisgarh)."
+    },
+    {
+      "id": "geo-ch3-jala-q28",
+      "num": 28,
+      "question": "ଓଡ଼ିଶା ଓ ଛତିଶଗଡ଼ ମଧ୍ୟରେ କେଉଁ ନଦୀକୁ ନେଇ ବିବାଦ ଚାଲିଛି ?",
+      "options": [
+        "ବ୍ରାହ୍ମଣୀ",
+        "ମହାନଦୀ",
+        "ସୋନ",
+        "ଅଙ୍ଗ"
+      ],
+      "answerIndex": 1,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଖ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Mahanadi River water dispute between Odisha & Chhattisgarh."
+    },
+    {
+      "id": "geo-ch3-jala-q29",
+      "num": 29,
+      "question": "ଆନ୍ଧ୍ରପ୍ରଦେଶ ଓ କର୍ଣ୍ଣାଟକ ମଧ୍ୟରେ କେଉଁ ନଦୀକୁ ନେଇ ଜଳବିବାଦ ସୃଷ୍ଟି ହୋଇଛି ?",
+      "options": [
+        "ତୁଙ୍ଗଭଦ୍ରା",
+        "ଗୋଦାବରୀ",
+        "କୃଷ୍ଣା",
+        "ବଂଶଧାରା"
+      ],
+      "answerIndex": 0,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "କ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Retained PP Q35 answer (କ) ତୁଙ୍ଗଭଦ୍ରା (tributary of Krishna shared between Karnataka & AP); note TB p.46 box highlights the broader Krishna–Godavari dispute involving Karnataka & AP."
+    },
+    {
+      "id": "geo-ch3-jala-q30",
+      "num": 30,
+      "question": "ଭାରତରେ ବନ୍ୟା ଓ ମରୁଡ଼ି ସମସ୍ୟାର ସମାଧାନ ପାଇଁ ଭାରତ ସରକାର ନିମ୍ନୋକ୍ତ କେଉଁ ଯୋଜନା ପ୍ରସ୍ତୁତ କରିଛନ୍ତି ?",
+      "options": [
+        "ନଦୀ ଉପତ୍ୟକା ସଂଯୋଗୀକରଣ",
+        "ବୃଷ୍ଟିଜଳ ଅମଳ",
+        "ଜାତୀୟ ଜଳସେଚନ",
+        "ରାଷ୍ଟ୍ରୀୟ ଜଳ ମିଶନ"
+      ],
+      "answerIndex": 0,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "କ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Interlinking of rivers (PP Q36)."
+    },
+    {
+      "id": "geo-ch3-jala-q31",
+      "num": 31,
+      "question": "କେଉଁ ରାଜ୍ୟ ସରକାରଙ୍କ ଦ୍ଵାରା କୋୟନାଠାରେ ଏକ ନଦୀବନ୍ଧ ଯୋଜନା ନିର୍ମିତ ହୋଇଛି ?",
+      "options": [
+        "କର୍ଣ୍ଣାଟକ ଓ ତାମିଲନାଡ଼ୁ",
+        "ତାମିଲନାଡ଼ୁ",
+        "ମହାରାଷ୍ଟ୍ର",
+        "ଆନ୍ଧ୍ରପ୍ରଦେଶ"
+      ],
+      "answerIndex": 2,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଗ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Matches TB p.46 box (Maharashtra built the Koyna Dam)."
+    },
+    {
+      "id": "geo-ch3-jala-q32",
+      "num": 32,
+      "question": "ନିମ୍ନୋକ୍ତ ମଧ୍ୟରୁ କେଉଁଟି ଏକ ଜାତୀୟ ଜଳ ସଂଯୋଗୀ ନୁହେଁ ?",
+      "options": [
+        "ଗଙ୍ଗା–କାବେରୀ ଲିଙ୍କ୍ କେନାଲ",
+        "ବ୍ରହ୍ମପୁତ୍ର–ସିନ୍ଧୁ ଲିଙ୍କ୍ କେନାଲ",
+        "ନର୍ମଦା ଲିଙ୍କ୍ କେନାଲ",
+        "ଚମ୍ବଲ ଲିଙ୍କ୍ କେନାଲ"
+      ],
+      "answerIndex": 1,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଖ",
+      "answerChangedFromSource": false,
+      "verificationNote": "No Brahmaputra–Indus link canal exists in India's national plan."
+    },
+    {
+      "id": "geo-ch3-jala-q33",
+      "num": 33,
+      "question": "ପଶ୍ଚିମ ହିମାଳୟରେ କୃଷିକ୍ଷେତ୍ରରେ ଜଳସେଚନ ପାଇଁ ଖୋଳା ହୋଇଥିବା ପାଣି ମାହାରାର ନାମ କ’ଣ ?",
+      "options": [
+        "କୁଲ୍",
+        "ଟନ୍‌କା",
+        "ଖାଡ଼ିନ୍",
+        "ଦୋହାବ୍"
+      ],
+      "answerIndex": 0,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "କ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Matches TB p.46 ('ଗୁଲ୍', 'କୁଲ୍')."
+    },
+    {
+      "id": "geo-ch3-jala-q34",
+      "num": 34,
+      "question": "କେଉଁ ସହରରେ ଛାତ ଉପରେ ଜଳ ଅମଳ ଏକ ସାର୍ବଜନୀନ ବ୍ୟବସ୍ଥା ?",
+      "options": [
+        "ଇଟାନଗର",
+        "ଆଇଜଲ",
+        "ଶିଲଂ",
+        "ଅଗରତାଲା"
+      ],
+      "answerIndex": 2,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଗ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Matches TB p.48 box (Shillong, Meghalaya)."
+    },
+    {
+      "id": "geo-ch3-jala-q35",
+      "num": 35,
+      "question": "ପୃଥିବୀର ସର୍ବାଧିକ ବୃଷ୍ଟିବହୁଳ ସ୍ଥାନ କେଉଁଟି ?",
+      "options": [
+        "ଗୌହାଟି",
+        "ମାଉସିନ୍‌ରାମ୍",
+        "ଡେରାଡୁନ୍",
+        "ଇମ୍ଫାଲ"
+      ],
+      "answerIndex": 1,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "ଖ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Standardized spelling 'ମାଇସିନରାମ୍' -> 'ମାଉସିନ୍‌ରାମ୍'. Matches TB p.48 box."
+    },
+    {
+      "id": "geo-ch3-jala-q36",
+      "num": 36,
+      "question": "କେଉଁ ରାଜ୍ୟରେ ବାଉଁଶ ନଳଦ୍ଵାରା କୃଷିକ୍ଷେତ୍ର ଜଳସେଚିତ ହୋଇଥାଏ ?",
+      "options": [
+        "ମେଘାଳୟ",
+        "ହରିୟାଣା",
+        "କେରଳ",
+        "ଆସାମ"
+      ],
+      "answerIndex": 0,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "କ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Matches TB p.48 (Bamboo drip irrigation in Meghalaya)."
+    },
+    {
+      "id": "geo-ch3-jala-q37",
+      "num": 37,
+      "question": "ପ୍ରତ୍ୟେକ ପରିବାର ବାଧ୍ୟତାମୂଳକ ଭାବେ ଛାତ ଉପରେ ବୃଷ୍ଟିଜଳ ସଂଗ୍ରହ ବ୍ୟବସ୍ଥା ଆଇନ୍ ଲାଗୁ କରିବାରେ କେଉଁ ରାଜ୍ୟ ପ୍ରଥମ ?",
+      "options": [
+        "ତାମିଲନାଡ଼ୁ",
+        "କର୍ଣ୍ଣାଟକ",
+        "ସିକିମ୍",
+        "ମଣିପୁର"
+      ],
+      "answerIndex": 0,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "କ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Fixed PP Q43 typo 'ବ୍ୟାତାମୂଳକ' -> 'ବାଧ୍ୟତାମୂଳକ'. Matches TB p.47 box (Tamil Nadu)."
+    },
+    {
+      "id": "geo-ch3-jala-q38",
+      "num": 38,
+      "question": "କେଉଁ ମୁଖ୍ୟ କାରଣ ଯୋଗୁଁ ଜଳ ସମ୍ବଳ ଉପରେ ଅଧିକ ଚାପ ପଡ଼ୁଛି ?",
+      "options": [
+        "କାର୍ଯ୍ୟାନୁଷ୍ଠାନ",
+        "ଶିକ୍ଷାନୁଷ୍ଠାନ",
+        "କଳାନୁଷ୍ଠାନ",
+        "ଜ୍ଞାନାନୁଷ୍ଠାନ"
+      ],
+      "answerIndex": 1,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "none",
+      "answerChangedFromSource": false,
+      "verificationNote": "PP Q44 answer was blank on PP p.895; TB p.41 explicitly cites growing industries & educational institutions ('ଏହିଭଳି ନିରନ୍ତର ବୃଦ୍ଧି ପାଉଥିବା ଶିକ୍ଷାନୁଷ୍ଠାନ ଓ କାରଖାନାଯୋଗୁଁ...')."
+    },
+    {
+      "id": "geo-ch3-jala-q39",
+      "num": 39,
+      "question": "କେଉଁ ଦେଶରେ ସର୍ବାଧିକ ପରିମାଣରେ ଭୂ-ଗର୍ଭ ଜଳ ଗଚ୍ଛିତ ହୋଇ ରହିଛି ?",
+      "options": [
+        "ଚୀନ୍",
+        "ରଷିଆ",
+        "ଭାରତ",
+        "ଯୁକ୍ତରାଷ୍ଟ୍ର ଆମେରିକା"
+      ],
+      "answerIndex": 3,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "ଗ",
+      "answerChangedFromSource": true,
+      "verificationNote": "PP Q47 printed (ଗ) ଭାରତ, which is actually #1 in groundwater EXTRACTION/USE, not reserves. Per FAO renewable groundwater data, United States (ଯୁକ୍ତରାଷ୍ଟ୍ର ଆମେରିକା, ~1,383 km³/yr) leads among these options (ahead of China & Russia)."
+    },
+    {
+      "id": "geo-ch3-jala-q40",
+      "num": 40,
+      "question": "ପାହାଡ଼ ଉପରିସ୍ଥ ଝରଣାରୁ ନିମ୍ନସ୍ଥ ଅଞ୍ଚଳକୁ କେଉଁ ଶକ୍ତି ସାହାଯ୍ୟରେ ବାଉଁଶ ନଳ ଦ୍ଵାରା ଜଳସେଚନ କରାଯାଏ ?",
+      "options": [
+        "ବିଦ୍ୟୁତ୍ ଶକ୍ତି",
+        "ମାଧ୍ୟାକର୍ଷଣ ଶକ୍ତି",
+        "ସୌର ଶକ୍ତି",
+        "ପବନ ଶକ୍ତି"
+      ],
+      "answerIndex": 1,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଖ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Matches TB p.47 (Gravity)."
+    },
+    {
+      "id": "geo-ch3-jala-q41",
+      "num": 41,
+      "question": "ଟନ୍‌କାରେ ସଂଗୃହୀତ ବୃଷ୍ଟିଜଳକୁ କ’ଣ କୁହାଯାଏ ?",
+      "options": [
+        "ବିଶୁଦ୍ଧ ଜଳ",
+        "ପଲାରପାନି",
+        "ଭୂତଳ ଜଳ",
+        "ସଞ୍ଚିତ ଜଳ"
+      ],
+      "answerIndex": 1,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଖ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Matches TB p.47 (Palar pani)."
+    },
+    {
+      "id": "geo-ch3-jala-q42",
+      "num": 42,
+      "question": "ଶୁଷ୍କ ଓ ଅର୍ଦ୍ଧଶୁଷ୍କ ଅଞ୍ଚଳରେ କୃଷିକ୍ଷେତ୍ରରେ ବୃଷ୍ଟିଜଳ ସଂଗ୍ରହ ପାଇଁ ନିର୍ମିତ ସଂରଚନାକୁ ଜୈସାଲମାରରେ କ’ଣ କୁହନ୍ତି ?",
+      "options": [
+        "ଖାଡ଼ିନ୍",
+        "ଗୁଲ୍",
+        "ଜୋହାଦ୍",
+        "ଟନ୍‌କା"
+      ],
+      "answerIndex": 0,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "କ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Matches TB p.46 (Khadins in Jaisalmer)."
+    },
+    {
+      "id": "geo-ch3-jala-q43",
+      "num": 43,
+      "question": "ଭାରତର ସୁପ୍ରିମକୋର୍ଟ କେତେଜଣ କାର୍ଯ୍ୟରତ ବିଚାରପତିଙ୍କୁ ନେଇ ଏକ ଟ୍ରିବ୍ୟୁନାଲ୍ ଗଠନ କରି ନଦୀଜଳ ବିବାଦ ସମାଧାନ କରିପାରିବେ ?",
+      "options": [
+        "୨",
+        "୩",
+        "୪",
+        "୫"
+      ],
+      "answerIndex": 1,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଖ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Matches PP p.897 summary (3 sitting judges)."
+    },
+    {
+      "id": "geo-ch3-jala-q44",
+      "num": 44,
+      "question": "ରାଜସ୍ଥାନର ବିଭିନ୍ନ ଅଞ୍ଚଳରେ ପାନୀୟ ଜଳ ଗଚ୍ଛିତ ରଖିବା ପାଇଁ ଘରେ ଥିବା ଭୂ-ଗର୍ଭ ଜଳାଶୟକୁ କ’ଣ କୁହନ୍ତି ?",
+      "options": [
+        "କୂପ",
+        "ଜୋହାଦ୍",
+        "ଟନ୍‌କା",
+        "ବଙ୍କର"
+      ],
+      "answerIndex": 2,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଗ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Matches TB p.47 (Tankas)."
+    },
+    {
+      "id": "geo-ch3-jala-q45",
+      "num": 45,
+      "question": "କେଉଁଟି ଟନ୍‌କା ସମ୍ପର୍କରେ ଏକ ତଥ୍ୟ ନୁହେଁ ?",
+      "options": [
+        "ଗଭୀରତା – ୬.୧ ମିଟର",
+        "ଉଚ୍ଚତା – ୫.୩ ମିଟର",
+        "ଦୈର୍ଘ୍ୟ – ୪.୨୫ ମିଟର",
+        "ପ୍ରସ୍ଥ – ୨.୪ ମିଟର"
+      ],
+      "answerIndex": 1,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଖ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Matches TB p.47 (6.1 m deep, 4.25 m long, 2.4 m wide; 5.3 m height is incorrect)."
+    },
+    {
+      "id": "geo-ch3-jala-q46",
+      "num": 46,
+      "question": "ଜୋହାଦ୍ କହିଲେ ତୁମେ କ’ଣ ବୁଝ ?",
+      "options": [
+        "ଭୂଗର୍ଭ ଜଳାଶୟ",
+        "କୃଷିକ୍ଷେତ୍ରରେ ବୃଷ୍ଟିଜଳ ସଂଗ୍ରହ ପାଇଁ ନିର୍ମିତ ସଂରଚନା",
+        "ପାଣି ମାହାରା",
+        "ବାଉଁଶ ନଳ ଦ୍ଵାରା ଜଳସେଚନ"
+      ],
+      "answerIndex": 1,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "ଖ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Cleaned PP Q55 option (ଘ) typo 'ଜଳସେଚନ ଦ୍ଵାରା'. Matches TB p.46."
+    },
+    {
+      "id": "geo-ch3-jala-q47",
+      "num": 47,
+      "question": "ପ୍ରାଣୀ ଶରୀରରେ ପ୍ରାୟ ଶତକଡ଼ା କେତେ ଭାଗ ଜଳ ଥାଏ ?",
+      "options": [
+        "୫୦",
+        "୬୫",
+        "୯୫",
+        "୨୦"
+      ],
+      "answerIndex": 1,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "none",
+      "answerChangedFromSource": false,
+      "verificationNote": "PP Q56 answer was blank on PP p.895; confirmed as (ଖ) ୬୫ (65%) per PP p.897 summary."
+    },
+    {
+      "id": "geo-ch3-jala-q48",
+      "num": 48,
+      "question": "କର୍ଣ୍ଣାଟକର ଗେଣ୍ଡାଥୁର ଗ୍ରାମରେ ପାଖାପାଖି କେତୋଟି ପରିବାର ଛାତ ଉପରେ ବର୍ଷାଜଳ ଅମଳ ବ୍ୟବସ୍ଥା କରିଛନ୍ତି ?",
+      "options": [
+        "୩୦୦",
+        "୪୫୦",
+        "୨୦୦",
+        "୫୫୦"
+      ],
+      "answerIndex": 2,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "ଗ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Fixed PP Q58 spelling 'ଗେଣ୍ଠାଥୁର' -> 'ଗେଣ୍ଡାଥୁର' per TB p.47. Matches TB p.47 (~200 households)."
+    },
+    {
+      "id": "geo-ch3-jala-q49",
+      "num": 49,
+      "question": "ନିମ୍ନୋକ୍ତ ମଧ୍ୟରୁ କେଉଁଟି ଜଳାଭାବ ପାଇଁ ଦାୟୀ ନୁହେଁ ?",
+      "options": [
+        "ଅନିଶ୍ଚିତ ବୃଷ୍ଟିପାତ",
+        "ଅସମାନ ବୃଷ୍ଟିପାତ",
+        "ଜଳସମ୍ବଳର ଅତ୍ୟଧିକ ଶୋଷଣ",
+        "ନିୟମିତ ମୌସୁମୀ ପ୍ରବାହ"
+      ],
+      "answerIndex": 3,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "ଘ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Fixed PP Q59 typo 'ଜଳଭାଗ' -> 'ଜଳାଭାବ'."
+    },
+    {
+      "id": "geo-ch3-jala-q50",
+      "num": 50,
+      "question": "ନଦୀ ଶଯ୍ୟାରେ ବନ୍ଧ କରିବା ଯୋଗୁଁ କେଉଁ ସମସ୍ୟାଟି ହେଉ ନାହିଁ ?",
+      "options": [
+        "ନଦୀର ପ୍ରାକୃତିକ ପ୍ରବାହ ପ୍ରତିହତ",
+        "ନଦୀର ଗଭୀରତା ବୃଦ୍ଧି",
+        "ଜଳଭଣ୍ଡାରରେ ଅଧିକ ପଟୁଜମା",
+        "ଜଳଜୀବମାନଙ୍କର ବଂଶବୃଦ୍ଧିରେ ବାଧା"
+      ],
+      "answerIndex": 1,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "ଗ",
+      "answerChangedFromSource": true,
+      "verificationNote": "PP Q60 printed wrong answer (ଗ) ଜଳଭଣ୍ଡାରରେ ଅଧିକ ପଟୁଜମା! TB p.43–44 clearly states dams CAUSE heavy siltation which REDUCES depth rather than increasing it; corrected to (ଖ) ନଦୀର ଗଭୀରତା ବୃଦ୍ଧି."
+    }
+  ]
+}

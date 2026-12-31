@@ -1,0 +1,861 @@
+{
+  "id": "geo-ch1-l1-sambala",
+  "number": 1,
+  "chapterNum": 1,
+  "lessonNum": 1,
+  "titleOdia": "ସମ୍ବଳ ଓ ତାହାର ବିକାଶ",
+  "titleEn": "Resources and Their Development",
+  "categoryKey": "geography",
+  "categoryOdia": "ଭୂଗୋଳ",
+  "chapterLabelOdia": "ପ୍ରଥମ ଅଧ୍ୟାୟ (ପ୍ରଥମ ପାଠ)",
+  "authorOdia": "ପ୍ରଥମ ଅଧ୍ୟାୟ (ପ୍ରଥମ ପାଠ) · PP 865–867",
+  "sheetTab": "Geo - Resources and Their Development",
+  "chapterPath": "chapters/geo-ch1-l1-sambala/",
+  "chapterUrl": "https://imroshanbarik.github.io/class10-geo-econ-mcq-tests/chapters/geo-ch1-l1-sambala/",
+  "timerMinutes": 49,
+  "youtubeVideoId": "",
+  "youtubeUrl": "https://www.youtube.com/@roshanbarik",
+  "youtubeTitle": "ସମ୍ବଳ ଓ ତାହାର ବିକାଶ (Resources and Their Development) — 49 Verified MCQs",
+  "questionCount": 49,
+  "stats": {
+    "fixedFromSource": 9,
+    "answerChangedFromSource": 1,
+    "answerFilledFromTextbook": 1,
+    "authoredFromTextbook": 0
+  },
+  "questions": [
+    {
+      "id": "geo-ch1-l1-sambala-q1",
+      "num": 1,
+      "question": "ସମ୍ବଳର ଉତ୍ପତ୍ତି ଅନୁସାରେ କେଉଁଟି ଅନ୍ୟ ତିନୋଟି ଠାରୁ ଭିନ୍ନ ?",
+      "options": [
+        "ପ୍ରାଣୀ",
+        "ଉଦ୍ଭିଦ",
+        "ଅଣୁଜୀବ",
+        "ଜଳ"
+      ],
+      "answerIndex": 3,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "ଘ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Fixed PP phrasing typo ('କେଉଁ ତିନୋଟି ଅନ୍ୟ ଠାରୁ ଭିନ୍ନ' -> 'କେଉଁଟି ଅନ୍ୟ ତିନୋଟି ଠାରୁ ଭିନ୍ନ ?'). Water is abiotic; others are biotic (TB p.2)."
+    },
+    {
+      "id": "geo-ch1-l1-sambala-q2",
+      "num": 2,
+      "question": "କେଉଁଟି ପ୍ରାକୃତିକ ସମ୍ବଳ ?",
+      "options": [
+        "ଯାନବାହନ",
+        "ବନ୍ୟପ୍ରାଣୀ",
+        "ପରିବହନ",
+        "କଳକାରଖାନା"
+      ],
+      "answerIndex": 1,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଖ",
+      "answerChangedFromSource": false,
+      "verificationNote": ""
+    },
+    {
+      "id": "geo-ch1-l1-sambala-q3",
+      "num": 3,
+      "question": "କେଉଁଟି ସାଂସ୍କୃତିକ ସମ୍ବଳ ନୁହେଁ ?",
+      "options": [
+        "ଶିଳ୍ପ",
+        "ଖଣିଜ ପଦାର୍ଥ",
+        "ଶିକ୍ଷା",
+        "ଅର୍ଥଲଗାଣ"
+      ],
+      "answerIndex": 1,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଖ",
+      "answerChangedFromSource": false,
+      "verificationNote": ""
+    },
+    {
+      "id": "geo-ch1-l1-sambala-q4",
+      "num": 4,
+      "question": "ପ୍ରକୃତି ଅନୁସାରେ କେଉଁଟି ସମ୍ବଳର ଏକ ପ୍ରକାରଭେଦ ନୁହେଁ ?",
+      "options": [
+        "ଅସରନ୍ତି ସମ୍ବଳ",
+        "ସାଂସ୍କୃତିକ ସମ୍ବଳ",
+        "ପ୍ରାକୃତିକ ସମ୍ବଳ",
+        "ମାନବ ସମ୍ବଳ"
+      ],
+      "answerIndex": 0,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "କ",
+      "answerChangedFromSource": false,
+      "verificationNote": ""
+    },
+    {
+      "id": "geo-ch1-l1-sambala-q5",
+      "num": 5,
+      "question": "ମନୁଷ୍ୟ ଏବଂ ତା’ର ପରିବେଶ ଓ ସାଂସ୍କୃତିକ ସଂଗଠନର ମିଳିତ ପ୍ରକ୍ରିୟାରେ କେଉଁଟି ସୃଷ୍ଟି ହୁଏ ?",
+      "options": [
+        "ପ୍ରାଦ୍ୟୋଗ",
+        "ପ୍ରାକୃତିକ",
+        "ସମ୍ବଳ",
+        "ଅନୁଷ୍ଠାନ"
+      ],
+      "answerIndex": 2,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଗ",
+      "answerChangedFromSource": false,
+      "verificationNote": ""
+    },
+    {
+      "id": "geo-ch1-l1-sambala-q6",
+      "num": 6,
+      "question": "ମନୁଷ୍ୟ ନିଜର ଦକ୍ଷତା ଓ କାରିଗରୀ ଜ୍ଞାନକୌଶଳ ମାଧ୍ୟମରେ ପ୍ରାକୃତିକ ସମ୍ବଳକୁ ରୂପାନ୍ତରିତ କଲେ କେଉଁ ସମ୍ବଳ ସୃଷ୍ଟି ହୁଏ ?",
+      "options": [
+        "ସାଂସ୍କୃତିକ",
+        "ମାନବୀୟ",
+        "ନବୀକରଣଯୋଗ୍ୟ",
+        "ବ୍ୟକ୍ତିଗତ"
+      ],
+      "answerIndex": 0,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "କ",
+      "answerChangedFromSource": false,
+      "verificationNote": ""
+    },
+    {
+      "id": "geo-ch1-l1-sambala-q7",
+      "num": 7,
+      "question": "ମନୁଷ୍ୟ ବ୍ୟବହାର କରୁଥିବା ସମସ୍ତ ସମ୍ବଳ କେଉଁଠାରୁ ଉପଲବ୍ଧ ହୋଇଥାଏ ?",
+      "options": [
+        "ସାଂସ୍କୃତିକ ପରିବେଶରୁ",
+        "ପ୍ରାକୃତିକ ପରିବେଶରୁ",
+        "ସମ୍ବଳ ଭଣ୍ଡାରରୁ",
+        "ବାୟୁମଣ୍ଡଳରୁ"
+      ],
+      "answerIndex": 1,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଖ",
+      "answerChangedFromSource": false,
+      "verificationNote": ""
+    },
+    {
+      "id": "geo-ch1-l1-sambala-q8",
+      "num": 8,
+      "question": "ଯେଉଁ ସମ୍ବଳ ମନୁଷ୍ୟର ବାରମ୍ବାର ବ୍ୟବହାର ସତ୍ତ୍ଵେ ସରେ ନାହିଁ ତାକୁ କେଉଁ ସମ୍ବଳ କହନ୍ତି ?",
+      "options": [
+        "ଅକ୍ଷୟ",
+        "କ୍ଷୟଶୀଳ",
+        "ଜୈବ",
+        "ଅଜୈବ"
+      ],
+      "answerIndex": 0,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "କ",
+      "answerChangedFromSource": false,
+      "verificationNote": ""
+    },
+    {
+      "id": "geo-ch1-l1-sambala-q9",
+      "num": 9,
+      "question": "ମନୁଷ୍ୟର ବ୍ୟବହାର ଦ୍ଵାରା ଶେଷ ହୋଇଯିବାର ଆଶଙ୍କା ଥିବା ସମ୍ବଳକୁ କ’ଣ କହନ୍ତି ?",
+      "options": [
+        "ସୀମିତ",
+        "ଅସରନ୍ତି",
+        "ସ୍ଥାନୀୟ",
+        "ସର୍ବତ୍ର ସୁଲଭ"
+      ],
+      "answerIndex": 0,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "କ",
+      "answerChangedFromSource": false,
+      "verificationNote": ""
+    },
+    {
+      "id": "geo-ch1-l1-sambala-q10",
+      "num": 10,
+      "question": "କେଉଁଟି ଉଭୟ ପ୍ରାକୃତିକ ଓ ଅସରନ୍ତି ସମ୍ବଳ ?",
+      "options": [
+        "ପେଟ୍ରୋଲିୟମ",
+        "କୋଇଲା",
+        "ଉଦ୍ଭିଦ",
+        "ବାୟୁ"
+      ],
+      "answerIndex": 3,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଘ",
+      "answerChangedFromSource": false,
+      "verificationNote": ""
+    },
+    {
+      "id": "geo-ch1-l1-sambala-q11",
+      "num": 11,
+      "question": "ନିମ୍ନୋକ୍ତ ମଧ୍ୟରୁ କେଉଁଟି ସମ୍ବଳର ଏକ ବିଶେଷତ୍ଵ ନୁହେଁ ?",
+      "options": [
+        "ଉପଯୋଗିତା",
+        "ଗ୍ରହଣଯୋଗ୍ୟତା",
+        "ପରିବର୍ତ୍ତନଶୀଳତା",
+        "ସୁଲଭତା"
+      ],
+      "answerIndex": 1,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଖ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Matches PP key; note TB p.2 lists Utility (ଉପଯୋଗିତା) and Functionality (କାର୍ଯ୍ୟ ଦକ୍ଷତା) as the two main characteristics, while TB p.1 mentions culturally acceptable (ଗ୍ରହଣଯୋଗ୍ୟ)."
+    },
+    {
+      "id": "geo-ch1-l1-sambala-q12",
+      "num": 12,
+      "question": "ପୂରଣୀୟ ସମ୍ବଳ ଦୃଷ୍ଟିରୁ କେଉଁଟି ଅନ୍ୟ ତିନୋଟି ଠାରୁ ଭିନ୍ନ ?",
+      "options": [
+        "ସୌରଶକ୍ତି",
+        "ଭୂ-ତାପଜ ଶକ୍ତି",
+        "ଜୁଆର ଶକ୍ତି",
+        "କୋଇଲା"
+      ],
+      "answerIndex": 3,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "none",
+      "answerChangedFromSource": false,
+      "verificationNote": "PP Q13 answer was missing from PP Answer Sheet; verified as ଘ (କୋଇଲା) per TB p.3 (solar, geothermal, tidal are flow/replenishable resources)."
+    },
+    {
+      "id": "geo-ch1-l1-sambala-q13",
+      "num": 13,
+      "question": "ପରିମାଣ ଅନୁସାରେ କେଉଁଟି ଅନ୍ୟ ତିନୋଟି ଠାରୁ ଅଲଗା ?",
+      "options": [
+        "ଖଣିଜ ପଦାର୍ଥ",
+        "ଖଣିଜ ତୈଳ",
+        "ଭୂମି",
+        "କୋଇଲା"
+      ],
+      "answerIndex": 2,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଗ",
+      "answerChangedFromSource": false,
+      "verificationNote": ""
+    },
+    {
+      "id": "geo-ch1-l1-sambala-q14",
+      "num": 14,
+      "question": "ଚକ୍ରୀୟ ପ୍ରକ୍ରିୟା ଦ୍ଵାରା କେଉଁଟି ଆଉ ଥରେ ନବୀକରଣ କରାଯାଇ ବ୍ୟବହୃତ ହୋଇ ନଥାଏ ?",
+      "options": [
+        "ଜଙ୍ଗଲଜାତ ପଦାର୍ଥ",
+        "ପ୍ରାଣୀଜାତ ପଦାର୍ଥ",
+        "କୃଷିଜାତ ପଦାର୍ଥ",
+        "ପେଟ୍ରୋଲିୟମ"
+      ],
+      "answerIndex": 3,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଘ",
+      "answerChangedFromSource": false,
+      "verificationNote": ""
+    },
+    {
+      "id": "geo-ch1-l1-sambala-q15",
+      "num": 15,
+      "question": "ଯାନ୍ତ୍ରିକ ପଦ୍ଧତିରେ ପୁନଃଚକ୍ରୀୟ ପ୍ରକ୍ରିୟା ଦ୍ଵାରା ଆଉ ଥରେ ବ୍ୟବହାରଯୋଗ୍ୟ ସମ୍ବଳକୁ କ’ଣ କହନ୍ତି ?",
+      "options": [
+        "ଅବିରାମ",
+        "ପୁନଃରୁଦ୍ଧାର ଯୋଗ୍ୟ",
+        "ନବୀକରଣ ଯୋଗ୍ୟ",
+        "ଅକ୍ଷୟ"
+      ],
+      "answerIndex": 1,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "କ",
+      "answerChangedFromSource": true,
+      "verificationNote": "PP Answer Sheet wrongly printed କ (ଅବିରାମ). Per TB p.3, recoverable resources recycled mechanically are called ପୁନଃରୁଦ୍ଧାରଯୋଗ୍ୟ ସମ୍ବଳ (ଖ). Also fixed merged label 'ଯୋଗ୍ୟଗ)'."
+    },
+    {
+      "id": "geo-ch1-l1-sambala-q16",
+      "num": 16,
+      "question": "କେଉଁଟି ପୁନଃରୁଦ୍ଧାର ଯୋଗ୍ୟ ସମ୍ବଳ ?",
+      "options": [
+        "କୋଇଲା",
+        "ଜଳ",
+        "ପେଟ୍ରୋଲିୟମ",
+        "ତମ୍ବା"
+      ],
+      "answerIndex": 3,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଘ",
+      "answerChangedFromSource": false,
+      "verificationNote": ""
+    },
+    {
+      "id": "geo-ch1-l1-sambala-q17",
+      "num": 17,
+      "question": "ବଣ୍ଟନ ଅନୁସାରେ କେଉଁ ସମ୍ବଳଟି ଅନ୍ୟ ତିନୋଟି ଠାରୁ ଅଲଗା ?",
+      "options": [
+        "ଭୂମି",
+        "ଜଳ",
+        "ଖଣିଜ ପଦାର୍ଥ",
+        "ବାୟୁ"
+      ],
+      "answerIndex": 2,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଗ",
+      "answerChangedFromSource": false,
+      "verificationNote": ""
+    },
+    {
+      "id": "geo-ch1-l1-sambala-q18",
+      "num": 18,
+      "question": "କେଉଁଟି ସର୍ବତ୍ର ସୁଲଭ ସମ୍ବଳ ନୁହେଁ ?",
+      "options": [
+        "ଭୂମି",
+        "ଖଣିଜ ପଦାର୍ଥ",
+        "ଜଳ",
+        "ବାୟୁ"
+      ],
+      "answerIndex": 1,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଖ",
+      "answerChangedFromSource": false,
+      "verificationNote": ""
+    },
+    {
+      "id": "geo-ch1-l1-sambala-q19",
+      "num": 19,
+      "question": "ସମୁଦ୍ର ତଳେ ଥିବା ଖଣିଜ ପଦାର୍ଥ କେଉଁ ସମ୍ବଳ ଅନ୍ତର୍ଭୁକ୍ତ ?",
+      "options": [
+        "ସ୍ଥାନୀୟ",
+        "ସମ୍ବଳ ଭଣ୍ଡାର",
+        "ଗଚ୍ଛିତ",
+        "ଅବିରାମ"
+      ],
+      "answerIndex": 2,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଗ",
+      "answerChangedFromSource": false,
+      "verificationNote": ""
+    },
+    {
+      "id": "geo-ch1-l1-sambala-q20",
+      "num": 20,
+      "question": "ପ୍ରକୃତିର ଗନ୍ତାଘରେ ଅବ୍ୟବହୃତ ଅବସ୍ଥାରେ ଥିବା ସମ୍ବଳକୁ କ’ଣ କହନ୍ତି ?",
+      "options": [
+        "ସର୍ବତ୍ର ସୁଲଭ",
+        "ପ୍ରଚ୍ଛନ୍ନ",
+        "ଅସରନ୍ତି",
+        "ଅପୂରଣୀୟ"
+      ],
+      "answerIndex": 1,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଖ",
+      "answerChangedFromSource": false,
+      "verificationNote": ""
+    },
+    {
+      "id": "geo-ch1-l1-sambala-q21",
+      "num": 21,
+      "question": "ଗୁଜୁରାଟ ଓ ରାଜସ୍ଥାନରେ ମହଜୁଦ୍ ଥିବା ପ୍ରଚୁର ସୌରଶକ୍ତି ଓ ପବନଶକ୍ତି କେଉଁ ସମ୍ବଳ ?",
+      "options": [
+        "ଗଚ୍ଛିତ",
+        "ସମ୍ବଳ ଭଣ୍ଡାର",
+        "ପୁନଃରୁଦ୍ଧାର ଯୋଗ୍ୟ",
+        "ସଂରକ୍ଷିତ ସମ୍ବଳ"
+      ],
+      "answerIndex": 0,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "କ",
+      "answerChangedFromSource": false,
+      "verificationNote": ""
+    },
+    {
+      "id": "geo-ch1-l1-sambala-q22",
+      "num": 22,
+      "question": "ବିକାଶ ସ୍ତର ଅନୁସାରେ କେଉଁଟି ସମ୍ବଳର ଏକ ପ୍ରକାରଭେଦ ନୁହେଁ ?",
+      "options": [
+        "ସଂରକ୍ଷିତ",
+        "ସମ୍ବଳ ଭଣ୍ଡାର",
+        "ଅକ୍ଷୟ",
+        "ବିକଶିତ"
+      ],
+      "answerIndex": 2,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଗ",
+      "answerChangedFromSource": false,
+      "verificationNote": ""
+    },
+    {
+      "id": "geo-ch1-l1-sambala-q23",
+      "num": 23,
+      "question": "ପ୍ରବାହିତ ଜଳ ଯାହା ବିଦ୍ୟୁତ ଉତ୍ପାଦନ ପାଇଁ ବ୍ୟବହାର ହୋଇପାରୁ ନାହିଁ ତାହା କେଉଁ ସମ୍ବଳ ଅନ୍ତର୍ଭୁକ୍ତ ?",
+      "options": [
+        "ବିକଶିତ",
+        "ସଂରକ୍ଷିତ",
+        "ଗଚ୍ଛିତ",
+        "ଅକ୍ଷୟ"
+      ],
+      "answerIndex": 1,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଖ",
+      "answerChangedFromSource": false,
+      "verificationNote": ""
+    },
+    {
+      "id": "geo-ch1-l1-sambala-q24",
+      "num": 24,
+      "question": "ସନ୍ଧାନ ମିଳିଛି ମାତ୍ର ବ୍ୟବହାର ଉପଯୋଗୀ ହୋଇନାହିଁ କିନ୍ତୁ ଭବିଷ୍ୟତରେ ଉପଯୋଗୀ ହେବାର ସମ୍ଭାବନା ଅଛି — ଏହା କେଉଁ ସମ୍ବଳ ଅନ୍ତର୍ଭୁକ୍ତ ?",
+      "options": [
+        "ସଂରକ୍ଷିତ",
+        "ବିକଶିତ",
+        "ଅବିରାମ",
+        "ସ୍ଥାନୀୟ"
+      ],
+      "answerIndex": 0,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "କ",
+      "answerChangedFromSource": false,
+      "verificationNote": ""
+    },
+    {
+      "id": "geo-ch1-l1-sambala-q25",
+      "num": 25,
+      "question": "ନିମ୍ନୋକ୍ତ ମଧ୍ୟରୁ କେଉଁଟି ବିକଶିତ ସମ୍ବଳ ?",
+      "options": [
+        "ପୁଷ୍କରିଣୀ",
+        "ଅରଣ୍ୟ",
+        "ଭୂମି",
+        "କୂପ"
+      ],
+      "answerIndex": 1,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଖ",
+      "answerChangedFromSource": false,
+      "verificationNote": ""
+    },
+    {
+      "id": "geo-ch1-l1-sambala-q26",
+      "num": 26,
+      "question": "ମାଲିକାନା ଅନୁସାରେ ସମ୍ବଳ କେତେ ପ୍ରକାରର ?",
+      "options": [
+        "୧",
+        "୩",
+        "୪",
+        "୬"
+      ],
+      "answerIndex": 2,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଗ",
+      "answerChangedFromSource": false,
+      "verificationNote": ""
+    },
+    {
+      "id": "geo-ch1-l1-sambala-q27",
+      "num": 27,
+      "question": "ଚିତ୍ତବିନୋଦନ କେନ୍ଦ୍ର କେଉଁ ସମ୍ବଳ ଅନ୍ତର୍ଭୁକ୍ତ ?",
+      "options": [
+        "ଗୋଷ୍ଠୀଗତ",
+        "ବ୍ୟକ୍ତିଗତ",
+        "ଜାତୀୟ",
+        "ଆନ୍ତର୍ଜାତୀୟ"
+      ],
+      "answerIndex": 0,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "କ",
+      "answerChangedFromSource": false,
+      "verificationNote": ""
+    },
+    {
+      "id": "geo-ch1-l1-sambala-q28",
+      "num": 28,
+      "question": "କେଉଁଟି ଉଭୟ ବ୍ୟକ୍ତିଗତ ଓ ଗୋଷ୍ଠୀଗତ ସମ୍ବଳ ?",
+      "options": [
+        "ଅରଣ୍ୟ",
+        "ରାସ୍ତାଘାଟ",
+        "କୂପ",
+        "କେନାଲ"
+      ],
+      "answerIndex": 2,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଗ",
+      "answerChangedFromSource": false,
+      "verificationNote": ""
+    },
+    {
+      "id": "geo-ch1-l1-sambala-q29",
+      "num": 29,
+      "question": "ସମୂହ ମାଲିକାନାରେ ଥିବା ସ୍ଥାବର ଓ ଅସ୍ଥାବର ସମ୍ପତ୍ତି କେଉଁ ସମ୍ବଳ ଅନ୍ତର୍ଭୁକ୍ତ ?",
+      "options": [
+        "ଗୋଷ୍ଠୀଗତ",
+        "ପ୍ରାକୃତିକ",
+        "ଜୈବ",
+        "ସର୍ବତ୍ର ସୁଲଭ"
+      ],
+      "answerIndex": 0,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "କ",
+      "answerChangedFromSource": false,
+      "verificationNote": ""
+    },
+    {
+      "id": "geo-ch1-l1-sambala-q30",
+      "num": 30,
+      "question": "ଏକ ନଟିକାଲ ମାଇଲ କେତେ କିଲୋମିଟର ?",
+      "options": [
+        "୨",
+        "୧.୮୫",
+        "୨.୫୫",
+        "୨.୨"
+      ],
+      "answerIndex": 1,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଖ",
+      "answerChangedFromSource": false,
+      "verificationNote": ""
+    },
+    {
+      "id": "geo-ch1-l1-sambala-q31",
+      "num": 31,
+      "question": "ଉପକୂଳଠାରୁ ସମୁଦ୍ର ଆଡ଼କୁ ପ୍ରାୟ କେତେ କିଲୋମିଟର ଦୂରତାରେ ଥିବା ଜଳଭାଗ ଜାତୀୟ ସମ୍ବଳ ଅନ୍ତର୍ଭୁକ୍ତ ?",
+      "options": [
+        "୧୦.୫",
+        "୧୨",
+        "୨୦.୩",
+        "୨୨.୨"
+      ],
+      "answerIndex": 3,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "ଘ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Fixed PP typo 'ସମୂହ' -> 'ସମୁଦ୍ର'. Verified per TB p.4 (22.2 km)."
+    },
+    {
+      "id": "geo-ch1-l1-sambala-q32",
+      "num": 32,
+      "question": "ଉପକୂଳଠାରୁ ସମୁଦ୍ର ଆଡ଼କୁ ପ୍ରାୟ କେତେ ନଟିକାଲ ମାଇଲ ଦୂରତାରେ ଥିବା ଜଳଭାଗ ଜାତୀୟ ସମ୍ବଳ ଅନ୍ତର୍ଭୁକ୍ତ ?",
+      "options": [
+        "୧୨",
+        "୨୦୦",
+        "୮୯.୯",
+        "୯୦"
+      ],
+      "answerIndex": 0,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "କ",
+      "answerChangedFromSource": false,
+      "verificationNote": ""
+    },
+    {
+      "id": "geo-ch1-l1-sambala-q33",
+      "num": 33,
+      "question": "ଦେଶର ଭୌଗୋଳିକ ସୀମାରେଖା ମଧ୍ୟରେ ଥିବା ସମସ୍ତ ପ୍ରାକୃତିକ, ସାଂସ୍କୃତିକ ଓ ମାନବ ସମ୍ବଳକୁ କ’ଣ କହନ୍ତି ?",
+      "options": [
+        "ପ୍ରାକୃତିକ",
+        "ସର୍ବତ୍ର ସୁଲଭ",
+        "ଜାତୀୟ",
+        "ସ୍ଥାନୀୟ"
+      ],
+      "answerIndex": 2,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଗ",
+      "answerChangedFromSource": false,
+      "verificationNote": ""
+    },
+    {
+      "id": "geo-ch1-l1-sambala-q34",
+      "num": 34,
+      "question": "୨୦୦ ନଟିକାଲ ମାଇଲ ................ କିଲୋମିଟର ?",
+      "options": [
+        "୨୨୦",
+        "୨୭୦",
+        "୧୮୫",
+        "୩୭୦"
+      ],
+      "answerIndex": 3,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଘ",
+      "answerChangedFromSource": false,
+      "verificationNote": ""
+    },
+    {
+      "id": "geo-ch1-l1-sambala-q35",
+      "num": 35,
+      "question": "ଆନ୍ତର୍ଜାତୀୟ ସମ୍ବଳର ମାଲିକ କିଏ ?",
+      "options": [
+        "ବିଶ୍ଵଜାତି ସଂଘ",
+        "ବିଶ୍ଵ ବାଣିଜ୍ୟ କେନ୍ଦ୍ର",
+        "ଯୁକ୍ତରାଷ୍ଟ୍ର ଆମେରିକା",
+        "ଚୀନ"
+      ],
+      "answerIndex": 0,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "କ",
+      "answerChangedFromSource": false,
+      "verificationNote": ""
+    },
+    {
+      "id": "geo-ch1-l1-sambala-q36",
+      "num": 36,
+      "question": "ସମୁଦ୍ର କୂଳରେ ଅନନ୍ୟ ଅର୍ଥନୀତିକ ଅଞ୍ଚଳ କେତେ ନଟିକାଲ ମାଇଲ ପର୍ଯ୍ୟନ୍ତ ବିସ୍ତୃତ ?",
+      "options": [
+        "୧୬୦",
+        "୨୦୦",
+        "୩୦୦",
+        "୧୮୦"
+      ],
+      "answerIndex": 1,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଖ",
+      "answerChangedFromSource": false,
+      "verificationNote": ""
+    },
+    {
+      "id": "geo-ch1-l1-sambala-q37",
+      "num": 37,
+      "question": "କେଉଁ ସମ୍ବଳ ଆନ୍ତର୍ଜାତୀୟ ଅନୁଷ୍ଠାନ ଦ୍ଵାରା ପରିଚାଳିତ ହୋଇଥାଏ ?",
+      "options": [
+        "ସଂରକ୍ଷିତ",
+        "ଗଚ୍ଛିତ",
+        "ଆନ୍ତର୍ଜାତୀୟ",
+        "ପ୍ରାକୃତିକ"
+      ],
+      "answerIndex": 2,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଗ",
+      "answerChangedFromSource": false,
+      "verificationNote": ""
+    },
+    {
+      "id": "geo-ch1-l1-sambala-q38",
+      "num": 38,
+      "question": "ନିର୍ବିକାର ସମ୍ବଳ ଉତ୍ତୋଳନ ଯୋଗୁଁ କେଉଁ ସମସ୍ୟା ସୃଷ୍ଟି ହୁଏ ନାହିଁ ?",
+      "options": [
+        "ଭୂତପ୍ତୀକରଣ",
+        "ଜନସଂଖ୍ୟା ବୃଦ୍ଧି",
+        "ପରିବେଶ ପ୍ରଦୂଷଣ",
+        "ଓଜୋନ ସ୍ତର ହ୍ରାସ"
+      ],
+      "answerIndex": 1,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "ଖ",
+      "answerChangedFromSource": false,
+      "verificationNote": "PP omitted 'ନାହିଁ' from question stem ('ସୃଷ୍ଟି ହୁଏ ?'). Per TB p.4, global warming, pollution, and ozone depletion are ecological problems caused by indiscriminate extraction; population growth is not."
+    },
+    {
+      "id": "geo-ch1-l1-sambala-q39",
+      "num": 39,
+      "question": "ମୃତ୍ତିକାର ଉର୍ବରତା ବୃଦ୍ଧିରେ କିଏ ସାହାଯ୍ୟ କରେ ?",
+      "options": [
+        "ଫସଲ ଚକ୍ର",
+        "ଭୂକ୍ଷୟ",
+        "ପୁନଃ ଚକ୍ରୀକରଣ",
+        "ଧାରଣୀୟ ବିକାଶ"
+      ],
+      "answerIndex": 0,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "କ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Fixed legacy font corruption in PP option କ ('‘ସଳ ଚକ୍ର' -> 'ଫସଲ ଚକ୍ର')."
+    },
+    {
+      "id": "geo-ch1-l1-sambala-q40",
+      "num": 40,
+      "question": "ଭାରତ ମହାସାଗରର ଇ.ଇ.ଜେଡ୍. ଅଞ୍ଚଳରୁ ଭାରତ କେଉଁ ଖଣିଜ ପିଣ୍ଡ ଉତ୍ତୋଳନ କରିବାର ଅଧିକାର ପାଇଛି ?",
+      "options": [
+        "ମାଙ୍ଗାନିଜ",
+        "ନିକେଲ",
+        "ଲୌହ",
+        "ସୁନା"
+      ],
+      "answerIndex": 0,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "କ",
+      "answerChangedFromSource": false,
+      "verificationNote": ""
+    },
+    {
+      "id": "geo-ch1-l1-sambala-q41",
+      "num": 41,
+      "question": "ସମ୍ବଳର ସଯତ୍ନ ବିନିଯୋଗ ତଥା ନବୀକରଣ ପାଇଁ ଯଥେଷ୍ଟ ସମୟ ଦେବାକୁ କ’ଣ କୁହାଯାଏ ?",
+      "options": [
+        "ଅରଣ୍ୟ ବିକାଶ",
+        "ଜୈବ ବିବିଧତାର ସଂରକ୍ଷଣ",
+        "ସମ୍ବଳ ସଂରକ୍ଷଣ",
+        "ପରିସଂସ୍ଥା"
+      ],
+      "answerIndex": 2,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଗ",
+      "answerChangedFromSource": false,
+      "verificationNote": ""
+    },
+    {
+      "id": "geo-ch1-l1-sambala-q42",
+      "num": 42,
+      "question": "କେଉଁ ରାଜ୍ୟରେ କମ୍ ପରିମାଣର ଖଣିଜ ସମ୍ବଳ ରହିଛି ?",
+      "options": [
+        "ଝାଡ଼ଖଣ୍ଡ",
+        "ଓଡ଼ିଶା",
+        "ମଧ୍ୟପ୍ରଦେଶ",
+        "ବିହାର"
+      ],
+      "answerIndex": 3,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଘ",
+      "answerChangedFromSource": false,
+      "verificationNote": ""
+    },
+    {
+      "id": "geo-ch1-l1-sambala-q43",
+      "num": 43,
+      "question": "କେଉଁ ରାଜ୍ୟରେ ସର୍ବାଧିକ ଜଳ ସମ୍ବଳ ରହିଛି ?",
+      "options": [
+        "ଉତ୍ତରପ୍ରଦେଶ",
+        "ଆନ୍ଧ୍ରପ୍ରଦେଶ",
+        "ଅରୁଣାଚଳ ପ୍ରଦେଶ",
+        "ଓଡ଼ିଶା"
+      ],
+      "answerIndex": 2,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଗ",
+      "answerChangedFromSource": false,
+      "verificationNote": ""
+    },
+    {
+      "id": "geo-ch1-l1-sambala-q44",
+      "num": 44,
+      "question": "ସମ୍ବଳ ବିନିଯୋଗର ଆବଶ୍ୟକତା ତଥା ଆଗାମୀ ବଂଶଧରଙ୍କ ପାଇଁ ତା’ର ସଂରକ୍ଷଣ ମଧ୍ୟରେ ସନ୍ତୁଳନ ରକ୍ଷା କରିବାକୁ କ’ଣ କୁହନ୍ତି ?",
+      "options": [
+        "ସମ୍ବଳ ସଂରକ୍ଷଣ",
+        "ଧାରଣୀୟ ବିକାଶ",
+        "ସମ୍ବଳ ଯୋଜନା",
+        "ସମ୍ବଳ ପ୍ରକ୍ରିୟା"
+      ],
+      "answerIndex": 1,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଖ",
+      "answerChangedFromSource": false,
+      "verificationNote": ""
+    },
+    {
+      "id": "geo-ch1-l1-sambala-q45",
+      "num": 45,
+      "question": "କେଉଁଟି ଏକ ଶୀତଳ ମରୁଭୂମି ?",
+      "options": [
+        "କାଶ୍ମୀର",
+        "ଲାଦାଖ",
+        "ଦାରିଙ୍ଗବାଡ଼ି",
+        "ଶିମଲା"
+      ],
+      "answerIndex": 1,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଖ",
+      "answerChangedFromSource": false,
+      "verificationNote": ""
+    },
+    {
+      "id": "geo-ch1-l1-sambala-q46",
+      "num": 46,
+      "question": "ନିମ୍ନୋକ୍ତ ମଧ୍ୟରୁ କେଉଁଟି ସମ୍ବଳ ସଂରକ୍ଷଣର ଉପାୟ ନୁହେଁ ?",
+      "options": [
+        "ସମ୍ବଳ ବ୍ୟବହାର ହ୍ରାସ",
+        "ପୁନଃ ଚକ୍ରୀକରଣ ବ୍ୟବସ୍ଥା ଅବଲମ୍ବନ",
+        "ସମ୍ବଳର ପୁନଃ ବ୍ୟବହାର",
+        "ଜୈବ ବିବିଧତାର ସୁରକ୍ଷା"
+      ],
+      "answerIndex": 3,
+      "verified": true,
+      "fixedFromSource": false,
+      "sourceAnswer": "ଘ",
+      "answerChangedFromSource": false,
+      "verificationNote": ""
+    },
+    {
+      "id": "geo-ch1-l1-sambala-q47",
+      "num": 47,
+      "question": "ବନ୍ୟଜନ୍ତୁ ସଂରକ୍ଷଣ ମାଧ୍ୟମରେ କେତୋଟି ପ୍ରଜାତି ପ୍ରତି ଦୃଷ୍ଟି ଦିଆଯାଉଛି ?",
+      "options": [
+        "୪",
+        "୫",
+        "୩",
+        "୧୦"
+      ],
+      "answerIndex": 1,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "ଖ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Reconstructed PP font glitch 'ପପପପପଟି ପ୍ରଜାତି' -> 'କେତୋଟି ପ୍ରଜାତି' from TB p.7 (IUCN monitors 5 categories / ପାଞ୍ଚୋଟି ଜାତି)."
+    },
+    {
+      "id": "geo-ch1-l1-sambala-q48",
+      "num": 48,
+      "question": "ଅରଣ୍ୟ ସୁରକ୍ଷା ପାଇଁ କେଉଁ ପ୍ରସଙ୍ଗ ଉପରେ ଦୃଷ୍ଟି ଦିଆଯାଉଛି ?",
+      "options": [
+        "ଜୈବ ବିବିଧତାର ସଂରକ୍ଷଣ",
+        "ମୃତ୍ତିକା ସଂରକ୍ଷଣ",
+        "ପରିବେଶ ପ୍ରଦୂଷଣ",
+        "ପ୍ରାକୃତିକ ସମ୍ବଳର ସଂରକ୍ଷଣ"
+      ],
+      "answerIndex": 0,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "କ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Reconstructed PP font glitch 'ପପପପପପ୍ରସଙ୍ଗ' -> 'କେଉଁ ପ୍ରସଙ୍ଗ' from TB p.7 ('ଅରଣ୍ୟ ସୁରକ୍ଷା ପାଇଁ ଜୈବ ବିବିଧତାର ସଂରକ୍ଷଣ ଉପରେ ଅଧିକ ଦୃଷ୍ଟି ଦିଆଯାଉଛି')."
+    },
+    {
+      "id": "geo-ch1-l1-sambala-q49",
+      "num": 49,
+      "question": "ଭାରତ କେବେ ରିଓ ଡ଼ି ଜେନେରିଓ ବିଶ୍ଵ ବୈଠକରେ ଯୋଗ ଦେଇଥିଲା ?",
+      "options": [
+        "୧୯୭୨",
+        "୧୯୮୦",
+        "୧୯୯୦",
+        "୧୯୯୨"
+      ],
+      "answerIndex": 3,
+      "verified": true,
+      "fixedFromSource": true,
+      "sourceAnswer": "ଘ",
+      "answerChangedFromSource": false,
+      "verificationNote": "Fixed duplicate option label in PP ('କ) ୧୯୯୨' -> 'ଘ) ୧୯୯୨'). Verified 1992 per TB p.7."
+    }
+  ]
+}
